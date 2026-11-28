@@ -2,6 +2,12 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+28.11.2026  Hallabit-2026-11-28-HallaTalent-v7f4
+- HallaTalentin etusivun osaamistutka vaihdettu uuteen versioon (tutka v1n). Tutka näyttää yhden roolin kerrallaan ja vaihtaa roolia kahden sekunnin välein.
+- Tutkan alarivin nimi ja lukema on siirretty 901 ja 1199 pikselin leveydellä hieman alemmas, jotta tekstin ja verkon väliin jää vähintään 4 pikseliä. Vähennetyn liikkeen asetus pysäyttää tutkan ensimmäiseen rooliin myös data-motion-merkinnällä.
+- Muutetut tiedostot: hallatalent/index.html ja MUUTOKSET.txt. Muut sivut ovat ennallaan.
+go: Ville 28.11.2026 klo 19.15
+
 28.11.2026  Hallabit-2026-11-28-HallaTalent-v7f3
 - Englanninkielisen etusivun HallaTalent-linkissä merkkijono (in Finnish) pysyy samalla rivillä (sitova välilyönti sanojen in ja Finnish välissä). Linkki vie edelleen sivulle /hallatalent/.
 - 13 HallaTalent-alasivun lähdekentästä poistettiin tiimin nimet. Kenttään jäi versio, osoite ja rakenneviite.
