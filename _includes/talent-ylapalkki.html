@@ -1,9 +1,8 @@
-{% comment %}HallaTalent v7f5 (28.11.2026): yläpalkin rakenne ja luokat kopioitu tiedostosta _includes/sport-ylapalkki.html (header.top, painike #mnav-btn, nav.m #mnav-lista). Tyylit tulevat tiedostoista shared/sport-valikko.css ja hallatalent/shared/hallatalent-palkki_v7f5.css, valikon skripti tiedostosta shared/sport-valikko.js. etusivu=true: ankkurilinkit.{% endcomment -%}
+{% comment %}HallaTalent v7f6 (28.11.2026): yläpalkin rakenne kuten v7f5. Logo on v1d P (Halla navyllä, Talent korostusvärillä) tummalle pinnalle, korkeus 36 px kuten viitesivulla.{% endcomment -%}
 <header class="top">
   <div class="wrap">
-    <a class="wm brand-link" href="{% if include.etusivu %}#alku{% else %}/hallatalent/{% endif %}" aria-label="HallaTalent etusivu">
-      <img src="/hallatalent/brand/hallabit-merkki-tummalle_v2b.svg" alt="HallaBit-merkki" width="30" height="30">
-      <span class="brand-name">Halla<span>Talent</span></span>
+    <a class="wm" href="{% if include.etusivu %}#alku{% else %}/hallatalent/{% endif %}" aria-label="HallaTalent etusivu">
+      <img src="/hallatalent/brand/HallaTalent_logo_v1d_vaaka_tumma_A_P.svg" alt="HallaTalent" width="173" height="36">
     </a>
     <button type="button" class="mnav" id="mnav-btn" aria-expanded="false" aria-controls="mnav-lista" aria-label="Valikko" hidden>
       <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
