@@ -1,0 +1,47 @@
+/* HallaTalent v7f5 (28.11.2026): ylä- ja alapalkki HallaSportin mallin mukaan.
+   Rakenne ja pohjatyylit tulevat tiedostosta shared/sport-valikko.css (ladataan ennen tätä tiedostoa).
+   Tässä tiedostossa vain HallaTalentin värit ja kaksi pientä säätöä. */
+
+/* Muuttujat samat kuin hallatalent-artikkeli_v1i.css rivit 4 ja 9 välillä, jotta etusivulla ja alasivuilla on samat arvot. */
+:root {
+  --sport-navy: #0b2a5b;
+  --sport-sininen: #0b2a5b;
+  --sport-vihrea: #7cc0ff;
+  --sport-tausta: #f3f6f5;
+  --sport-teksti: #475b73;
+  --sport-reuna: #c9d8ea;
+}
+
+/* Yläpalkki: HallaTalentin entinen korkeus 68 px ja ohut jääsininen alareuna. */
+header.top { border-bottom-color: rgba(124, 192, 255, .18); }
+header.top .wrap { min-height: 68px; }
+
+/* Logo ja nimi: samat arvot kuin entisessä .brand-link ja .brand-name -säännöissä. */
+.top .wm.brand-link { gap: 10px; }
+.top .wm.brand-link img { width: auto; height: 30px; }
+.top .wm .brand-name { font: 700 20px/1 var(--head); letter-spacing: -.02em; color: #ffffff; }
+.top .wm .brand-name span { color: var(--ice); }
+
+/* Alatunnisteen Evästeasetukset-painike: kopioitu tiedostosta hallasport/shared/hallasport_v6_evasteet.css. */
+footer.f .f-linkit button.hbs-avaa {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: #e8f0fa;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  opacity: 1;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  footer.f .f-linkit button.hbs-avaa:hover { text-decoration-thickness: 2px; }
+}
+footer.f .f-linkit button.hbs-avaa:focus-visible { outline: 2px solid white; outline-offset: 2px; border-radius: 2px; }

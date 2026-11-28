@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+28.11.2026  Hallabit-2026-11-28-HallaTalent-v7f5
+- HallaTalent on mukana HallaBitin palkeissa: tuotelinkki HallaBitin etusivujen (suomi ja englanti) yläpalkissa ja mobiilivalikossa sekä alatunnisteissa HallaBitin, HallaLinkin ja HallaSportin sivuilla, tietosuojasivuilla ja virhesivulla.
+- HallaTalent-sivujen (etusivu ja 13 alasivua) yläpalkki ja alatunniste ovat HallaSportin mallin mukaiset: mobiilivalikko, HallaBit-paluulinkki, Tietosuoja ja Evästeasetukset-painike. Evästeasetukset toimivat nyt myös HallaTalent-sivuilla.
+- Englanninkielisen etusivun valikon rivitys korjattu 861 ja 920 pikselin leveydellä, jotta uusi linkki mahtuu yhdelle riville. HallaTalentin värit, logot, tutka ja sisältö ovat ennallaan.
+- Muutetut tiedostot: 404.html, index.html, en/index.html, hallalink/index.html, en/hallalink/index.html, en/hallasport/index.html, tietosuoja/index.html, en/privacy/index.html, hallatalent/index.html, _includes/sport-alatunniste.html, _includes/talent-ylapalkki.html, _includes/talent-alatunniste.html, _layouts/hallatalent.html, _layouts/sisalto.html, uusi hallatalent/shared/hallatalent-palkki_v7f5.css ja MUUTOKSET.txt. Muut sivut ovat ennallaan.
+go: Ville 28.11.2026 klo 19.43
+
 28.11.2026  Hallabit-2026-11-28-HallaTalent-v7f4
 - HallaTalentin etusivun osaamistutka vaihdettu uuteen versioon (tutka v1n). Tutka näyttää yhden roolin kerrallaan ja vaihtaa roolia kahden sekunnin välein.
 - Tutkan alarivin nimi ja lukema on siirretty 901 ja 1199 pikselin leveydellä hieman alemmas, jotta tekstin ja verkon väliin jää vähintään 4 pikseliä. Vähennetyn liikkeen asetus pysäyttää tutkan ensimmäiseen rooliin myös data-motion-merkinnällä.

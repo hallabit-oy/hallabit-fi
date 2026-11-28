@@ -1,13 +1,23 @@
-{% comment %}HallaTalent v7f (28.11.2026): alatunniste kopioitu v1i:stä (alisivut rivit 179-190, etusivu rivit 450-461).{% endcomment -%}
-<footer class="site-foot">
-  <div class="wrap foot-in">
-    <div class="foot-brand">
-      <img src="/brand/hallabit-logo-tummalle_v2b.svg" alt="HallaBit" width="112" height="28">
-      <span>HallaTalent on HallaBit Oy:n tuote.</span>
-    </div>
-    <div class="foot-links">
-      <a href="#alku">Alkuun</a>
+{% comment %}HallaTalent v7f5 (28.11.2026): alatunniste kopioitu tiedostosta _includes/sport-alatunniste.html (footer.f, .f-linkit, Evästeasetukset-painike ja hb-suostumus_v1.js). Vasemman sarakkeen logo on virallinen HallaBit-logo, kuten HallaBitin etusivulla.{% endcomment -%}
+<footer class="f">
+  <div class="wrap">
+    <div>
+      <img class="flogo" src="/brand/hallabit-logo-tummalle_v2b.svg" alt="HallaBit" width="123" height="32">
+      <strong>HallaBit Oy</strong>
       <a href="mailto:info@hallabit.fi">info@hallabit.fi</a>
+      <span>Y-tunnus 3659867-3</span>
+      <span>Veteli</span>
+      <p>HallaTalent on HallaBit Oy:n tuote.</p>
     </div>
+    <nav class="f-linkit" aria-label="Alatunniste">
+      <a href="/#mika">Tietoa HallaBitistä</a>
+      <a href="/hallasport/">HallaSport</a>
+      <a href="/hallalink/">HallaLink</a>
+      <a href="/hallatalent/">HallaTalent</a>
+      <a href="/tietosuoja/">Tietosuoja</a>
+      <a href="/#yhteys">Yhteys</a>
+      <button type="button" class="hbs-avaa" data-hbs-avaa>Evästeasetukset</button>
+    </nav>
   </div>
 </footer>
+<script src="/shared/hb-suostumus_v1.js" data-tietosuoja="/tietosuoja/"></script>
