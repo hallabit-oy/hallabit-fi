@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-tutka-vaihtuvuus
+- HallaTalentin etusivun heron tutkassa jokaisella kolmella esimerkillä on oma tehtävä, omat vaatimukset ja oma arvio, joten tutkan muoto vaihtuu esimerkistä toiseen.
+- Esimerkit: Palveluesihenkilö 89 %, Projektipäällikkö 65 % ja Asiakkuuspäällikkö 78 %. Luvut lasketaan selaimessa funktiolla laskeSopivuus kuten ennen.
+- Vaihto, animaatio ja liikkeen vähentäminen toimivat kuten ennen. Skriptiä ei muuteta.
+- Muutetut tiedostot: hallatalent/index.html (tutkan data-kategoriat ja kommentti) ja MUUTOKSET.txt.
+go: Ville 29.11.2026 klo 19.29 (pushaa)
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-tutka-ja-lappari
 - HallaTalentin etusivulla tutkan roolin otsikko siirtyy pois tutkan yläpuolelta. Prosentin alle tulee lause, esimerkiksi Hyvä vastaavuus tehtävään Projektipäällikkö.
 - Rekrytoijan osion laite on suoraan läppäri, ilman kääntöä puhelimesta. Läppärin mitat noudattavat aiemman käännön loppuasentoa.
