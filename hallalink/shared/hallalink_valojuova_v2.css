@@ -1,0 +1,39 @@
+/*
+HallaLink valojuova v2, 29.11.2026. Luonnos, go: ei vielä.
+Lähde: hallasport/shared/hallasport_v4_hero_liike.css rivit 66 ja 98 välillä
+sekä 100 ja 113 välillä (md5 d7040a2e). Pyyhkäisyn keyframes, blur 8 px,
+screen-sekoitus, 12 s kesto ja reduced-motion (animation none, opacity 0)
+kopioitu sellaisenaan. Valitsin vaihdettu HallaLinkin aaltoihin (.v5-vyohyke).
+Maskisilmukkaa (44 s, -1600 px) ei käytetä, koska HallaLinkin valoaalto ei
+silmukoi vaakasuunnassa; juovakerros saa luokan v5-valo ja keinuu samassa
+tahdissa, jotta juova pysyy aallon muodossa.
+Värit SVG:ssä, kaikki jo HallaLink-sivulla: #C9E2FB (rivit 533, 545, 555),
+#B8D7F3 (rivit 531, 543, 553), #F4FAFF (rivit 473, 482, 533, 545, 555).
+hb4-sade-koodisateeseen ei kosketa.
+*/
+.v5-vyohyke .kerros-juova {
+  filter: blur(8px);
+  opacity: 1;
+  mix-blend-mode: screen;
+}
+.hs4-juova {
+  opacity: 0;
+  transform: translate3d(0, 0, 0);
+  will-change: transform, opacity;
+  animation: hs4-juova 12s linear infinite normal;
+}
+@keyframes hs4-juova {
+  0%      { opacity: 0;    transform: translate3d(0, 0, 0); }
+  5%      { opacity: 0.6;  transform: translate3d(375px, 0, 0); }
+  10%     { opacity: 1;    transform: translate3d(750px, 0, 0); }
+  22%     { opacity: 1;    transform: translate3d(1650px, 0, 0); }
+  27%     { opacity: 0.6;  transform: translate3d(2025px, 0, 0); }
+  31.667% { opacity: 0;    transform: translate3d(2375px, 0, 0); }
+  100%    { opacity: 0;    transform: translate3d(2375px, 0, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hs4-juova {
+    animation: none !important;
+  }
+  .hs4-juova { opacity: 0; }
+}

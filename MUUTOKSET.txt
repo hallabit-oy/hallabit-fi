@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-valojuovat-v2
+- HallaSportin etusivulla valojuova pyyhkäisee nyt myös ala-aallossa. Yläaallon juova on ennallaan, värit samat vihreät.
+- HallaLinkin etusivulla (suomi ja englanti) sama valojuova kulkee kaikissa viidessä aallossa HallaLinkin omilla vaaleansinisillä väreillä. Koodisade on ennallaan.
+- Vähennetyn liikkeen asetuksella juova on piilossa kuten HallaSportissa ennestään. HallaTalent-sivu ei ole tässä mukana.
+- Muutetut tiedostot: hallasport/index.html, en/hallasport/index.html, hallalink/index.html, en/hallalink/index.html, MUUTOKSET.txt sekä uudet hallasport/shared/hallasport_valojuova_v2.css ja hallalink/shared/hallalink_valojuova_v2.css. Muut sivut ovat ennallaan.
+go: Ville 29.11.2026 klo 11.37
+
 28.11.2026  Hallabit-2026-11-28-HallaTalent-v7f6
 - HallaTalent-sivujen yläpalkissa ja alatunnisteessa on hyväksytty logo v1d P: Halla navyllä ja Talent korostusvärillä. Merkki on hiutale vasemmalla ja T kaiverrettuna oikeaan puoliskoon. Tiedostot ovat kansiossa hallatalent/brand/, kopioitu tavu tavulta.
 - Yläpalkin logo on tumman pinnan versio, korkeus 36 px (173 x 36). Alatunnisteen logo on sama tiedosto, korkeus 32 px (154 x 32) kuten HallaSportin alatunnisteessa. Sivujen kuvake on merkin vaalea versio.
