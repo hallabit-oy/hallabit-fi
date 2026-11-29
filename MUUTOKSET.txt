@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-etusivu-liukuvari
+- Etusivun hero-otsikossa liukuväri siirtyy sanaan Ohjelmistot. Sana rekrytointiin, jää tasaväriseksi kuten muut otsikon sanat.
+- Yhteysosion otsikko on: Kerro, mitä teette ja mitä haluatte tehostaa. Tehdään se yhdessä. Liukuväri vain sanassa yhdessä, piste luokan ulkopuolella.
+- Yläotsikko Konsultointi ja yhteys poistetaan. Ankkurit #yhteys ja #konsultointi säilyvät.
+- Muutettu tiedosto: index.html. Uutta CSS:ää ei lisätä (luokka sp ennallaan).
+go: Ville 29.11.2026 klo 17.26 (pyyntö), pysyvä etusivulupa 22.11.2026
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-roolipolut-kelattava
 - HallaTalentin etusivulle lisätään kelattavat roolipolut (karuselli), laitteen kääntö puhelimesta läppäriksi, kohtaavat polut ja koodisateinen aaltovyöhyke. Oppaat ja ominaisuudet ovat tummalla pohjalla.
 - Työnantajalle- ja Toimialat-sivujen ylimpään aaltoon lisätään sama koodisade kuin etusivulla. Logolinkin hover- ja focus-visible-korostus yläpalkissa saa samat pyöristetyt reunat kuin muilla yläpalkin linkeillä.
