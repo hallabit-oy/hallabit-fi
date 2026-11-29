@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-tutka-ja-lappari
+- HallaTalentin etusivulla tutkan roolin otsikko siirtyy pois tutkan yläpuolelta. Prosentin alle tulee lause, esimerkiksi Hyvä vastaavuus tehtävään Projektipäällikkö.
+- Rekrytoijan osion laite on suoraan läppäri, ilman kääntöä puhelimesta. Läppärin mitat noudattavat aiemman käännön loppuasentoa.
+- Kääntötiedostot hallatalent-kaanto_v1.css ja .js jäävät kansioon, mutta sivulla ei ole linkkejä niihin.
+- Muutetut tiedostot: hallatalent/index.html ja MUUTOKSET.txt.
+go: Ville 29.11.2026 klo 19.04 (pushaa)
+
 29.11.2026  Hallabit-2026-11-29-etusivu-liukuvari-en
 - Englanninkielisen etusivun hero-otsikossa liukuväri siirtyy sanaan Software. Sana recruitment, jää tasaväriseksi kuten muut otsikon sanat.
 - Yhteysosion otsikko on: Tell us what you do and what you want to make more efficient. Let's do it together. Liukuväri vain sanassa together, piste luokan ulkopuolella. Let's-sanan heittomerkki on suora ASCII-merkki (U+0027).

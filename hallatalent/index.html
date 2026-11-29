@@ -27,7 +27,6 @@ talent_nimi: "Etusivu"
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-palkki_v7f5.css">
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-polut_v1.css">
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-karuselli_v1.css">
-<link rel="stylesheet" href="/hallatalent/shared/hallatalent-kaanto_v1.css">
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-kohtaavat_v1.css">
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-tummat_v1.css">
 <script src="/shared/sport-valikko.js" defer></script>
@@ -286,6 +285,13 @@ section.hero-block.ht-hero{position:relative;overflow:hidden;border-bottom:0;pad
 .vo-vastaavuus-luku strong{display:block;font-size:44px;line-height:1;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums lining-nums;color:var(--teksti)}
 .vo-vastaavuus-luku span{display:block;font-size:14px;line-height:1.2;font-weight:600;color:var(--harmaa)}
 .vo-vastaavuus-luku .vo-suositus{max-width:300px;line-height:1.45;text-wrap:balance}
+/* ajo9 (Ville 29.11. klo 17.41): roolin nimi siirretty prosentin alle lauseeseen "<arvio> tehtävään <rooli>". Lause on h2 kuten aiempi roolin otsikko (.kh-otsikko).
+   Tyyli kopioitu yllä olevasta .vo-vastaavuus-luku span -säännöstä (display, koko, rivikorkeus, paksuus, väri) ja margin 0 kuten .kh-otsikko-pino .kh-otsikko.
+   Varattu tila: kaikkien roolien lauseet samaan ruudukon soluun (grid-area 1/1 kuten .kh-otsikko-pino), muut näkymättöminä, joten korkeus on pisimmän lauseen mukainen. */
+/* Väli prosenttiin 12 px: .vo-vastaavuus-luku gap 8 px ja tässä 4 px. */
+.vo-vastaavuus-luku .vo-suositus-pino{display:grid;justify-items:center;max-width:300px;margin-top:4px}
+.vo-vastaavuus-luku .vo-suositus-pino > *{grid-area:1/1;display:block;margin:0;font-size:14px;line-height:1.45;font-weight:600;color:var(--harmaa);max-width:300px;text-wrap:balance}
+.vo-vastaavuus-luku .vo-suositus-pino > .vo-suositus-varaus{visibility:hidden}
 .vo-radar-kehys{margin:0 -16px 8px}
 .vo-selitteet{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin:0 0 16px;font-size:14px;color:var(--teksti)}
 .vo-selitteet span{display:inline-flex;align-items:center;gap:8px;min-height:24px}
@@ -448,6 +454,19 @@ section.hero-block.ht-hero{position:relative;overflow:hidden;border-bottom:0;pad
   .ht-polku .vaaka-ruutu.soi > img{visibility:visible}
 }
 
+/* ajo9 (Ville 29.11. klo 17.41): rekrytoijan osiossa ei enää kääntöä. Läppäri suoraan käännön loppuasennossa (ajo8 ja 542c63fc hallatalent-kaanto_v1.js, p = 1),
+   ilman skriptiä. Mitat samoista kaavoista laatikon leveydellä 1000 (js rivit 32 ja 36 measure, 64 ja 74 piirra, 95 varjo; rr rivit 22 ja 23):
+   laatikko kuvasuhteessa 1.35 / 1 (hallatalent-kaanto_v1.css rivi 7), kehys ja pohjaosa SVG-poluissa, ruutu 82.216 % leveydestä ja videon kuvasuhteessa 1600 / 940,
+   kamera ja varjo. Kehyksen värit #0A1B36, #C9D8EA ja #AFC1D8, kamera #1B5596 ja varjo kuten ennen. Video samoilla .vaaka-ruutu-säännöillä kuin yllä. */
+.ht-lappari{width:100%}
+.ht-lappari-alue{position:relative;aspect-ratio:1.35 / 1}
+.ht-lappari-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ht-polku .ht-lappari-ruutu{position:absolute;left:8.892%;top:14.378%;width:82.216%;height:auto;border-radius:2px;background:#0B2A5B}
+.ht-lappari-kamera{position:absolute;left:50%;top:13.101%;width:max(4px,.688%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#1B5596}
+/* Varjo: hallatalent-kaanto_v1.css rivi 20 (.ht-morph-varjo) sellaisenaan, leveys ja paikka käännön lopun arvoista (leveys 86 %, keskikohta 38.177 % laatikon korkeudesta keskeltä alas). */
+.ht-lappari-varjo{position:absolute;left:7%;top:88.177%;width:86%;height:28px;margin:-14px 0 0 0;border-radius:50%;background:radial-gradient(closest-side,rgba(11,42,91,.22),rgba(11,42,91,0))}
+@media(prefers-reduced-motion:reduce){.ht-lappari-varjo{display:none}}
+
 .final-cta .cta-tekstilinkki{
   display:inline-flex;align-items:center;min-height:44px;
   color:#FFFFFF;font:700 16px/1.3 var(--head);
@@ -526,8 +545,7 @@ nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
         <div class="ht-tutkat ht-sovellustutka kh-root kh-body"><div class="kh-tutka-main">
           <!-- HallaTalent hero v3d: sovelluksen vertailututka ilman korttia. Kolme keksittyä esimerkkiä samalle hakijalle. Luku ja vastaavuusteksti lasketaan selaimessa funktiolla laskeSopivuus esimerkin arvoista. -->
           <div class="kh-radar-kortti">
-            <div class="kh-kortti-yla"><div class="kh-otsikko-pino"><h2 class="kh-otsikko" data-ht-rooli></h2></div></div>
-            <div class="kh-radar-lohko"><div class="kh-radar-ala"><div class="vo-radar-kehys"><div class="kh-rd" role="img" aria-label="Sopivuustutka, esimerkki." data-kid="ht-hero" data-nayta="0" data-kategoriat='[{"id":"esim1","nimi":"Palveluesihenkilö","akselit":[{"nimi":"Tiimityö","rivit":["Tiimityö"],"levea":null,"oma":5,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Viestintä","rivit":["Viestintä"],"levea":null,"oma":4,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Asiakaspalvelu","rivit":["Asiakas-","palvelu"],"levea":null,"oma":5,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Johtaminen","rivit":["Johtaminen"],"levea":null,"oma":2,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Neuvottelutaito","rivit":["Neuvottelu-","taito"],"levea":null,"oma":3,"aiempi":null,"vaat":null,"yesno":false}]},{"id":"esim2","nimi":"Projektipäällikkö","akselit":[{"nimi":"Tiimityö","rivit":["Tiimityö"],"levea":null,"oma":5,"aiempi":null,"vaat":null,"yesno":false},{"nimi":"Viestintä","rivit":["Viestintä"],"levea":null,"oma":4,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Asiakaspalvelu","rivit":["Asiakas-","palvelu"],"levea":null,"oma":5,"aiempi":null,"vaat":null,"yesno":false},{"nimi":"Johtaminen","rivit":["Johtaminen"],"levea":null,"oma":2,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Neuvottelutaito","rivit":["Neuvottelu-","taito"],"levea":null,"oma":3,"aiempi":null,"vaat":5,"yesno":false}]},{"id":"esim3","nimi":"Asiakkuuspäällikkö","akselit":[{"nimi":"Tiimityö","rivit":["Tiimityö"],"levea":null,"oma":5,"aiempi":null,"vaat":null,"yesno":false},{"nimi":"Viestintä","rivit":["Viestintä"],"levea":null,"oma":4,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Asiakaspalvelu","rivit":["Asiakas-","palvelu"],"levea":null,"oma":5,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Johtaminen","rivit":["Johtaminen"],"levea":null,"oma":2,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Neuvottelutaito","rivit":["Neuvottelu-","taito"],"levea":null,"oma":3,"aiempi":null,"vaat":4,"yesno":false}]}]'></div></div><div class="vo-selitteet"><span><svg viewBox="0 0 28 14" aria-hidden="true"><rect class="s-oma" x="1" y="1" width="26" height="12" rx="2"/></svg>Oma arvio</span><span class="kh-sel-rengas"><svg viewBox="0 0 28 14" aria-hidden="true"><circle class="s-rengas" cx="14" cy="7" r="6.5"/></svg>Paikan vaatimus</span></div><div class="vo-vastaavuus-luku" role="group" aria-label="Sopivuus" data-ht-ryhma><strong data-ht-luku></strong><span class="vo-suositus" data-ht-arvio></span></div></div></div>
+            <div class="kh-radar-lohko"><div class="kh-radar-ala"><div class="vo-radar-kehys"><div class="kh-rd" role="img" aria-label="Sopivuustutka, esimerkki." data-kid="ht-hero" data-nayta="0" data-kategoriat='[{"id":"esim1","nimi":"Palveluesihenkilö","akselit":[{"nimi":"Tiimityö","rivit":["Tiimityö"],"levea":null,"oma":5,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Viestintä","rivit":["Viestintä"],"levea":null,"oma":4,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Asiakaspalvelu","rivit":["Asiakas-","palvelu"],"levea":null,"oma":5,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Johtaminen","rivit":["Johtaminen"],"levea":null,"oma":2,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Neuvottelutaito","rivit":["Neuvottelu-","taito"],"levea":null,"oma":3,"aiempi":null,"vaat":null,"yesno":false}]},{"id":"esim2","nimi":"Projektipäällikkö","akselit":[{"nimi":"Tiimityö","rivit":["Tiimityö"],"levea":null,"oma":5,"aiempi":null,"vaat":null,"yesno":false},{"nimi":"Viestintä","rivit":["Viestintä"],"levea":null,"oma":4,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Asiakaspalvelu","rivit":["Asiakas-","palvelu"],"levea":null,"oma":5,"aiempi":null,"vaat":null,"yesno":false},{"nimi":"Johtaminen","rivit":["Johtaminen"],"levea":null,"oma":2,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Neuvottelutaito","rivit":["Neuvottelu-","taito"],"levea":null,"oma":3,"aiempi":null,"vaat":5,"yesno":false}]},{"id":"esim3","nimi":"Asiakkuuspäällikkö","akselit":[{"nimi":"Tiimityö","rivit":["Tiimityö"],"levea":null,"oma":5,"aiempi":null,"vaat":null,"yesno":false},{"nimi":"Viestintä","rivit":["Viestintä"],"levea":null,"oma":4,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Asiakaspalvelu","rivit":["Asiakas-","palvelu"],"levea":null,"oma":5,"aiempi":null,"vaat":5,"yesno":false},{"nimi":"Johtaminen","rivit":["Johtaminen"],"levea":null,"oma":2,"aiempi":null,"vaat":4,"yesno":false},{"nimi":"Neuvottelutaito","rivit":["Neuvottelu-","taito"],"levea":null,"oma":3,"aiempi":null,"vaat":4,"yesno":false}]}]'></div></div><div class="vo-selitteet"><span><svg viewBox="0 0 28 14" aria-hidden="true"><rect class="s-oma" x="1" y="1" width="26" height="12" rx="2"/></svg>Oma arvio</span><span class="kh-sel-rengas"><svg viewBox="0 0 28 14" aria-hidden="true"><circle class="s-rengas" cx="14" cy="7" r="6.5"/></svg>Paikan vaatimus</span></div><div class="vo-vastaavuus-luku" role="group" aria-label="Sopivuus" data-ht-ryhma><strong data-ht-luku></strong><div class="vo-suositus-pino" data-ht-pino><h2 class="vo-suositus" data-ht-arvio></h2></div></div></div></div>
           </div>
         </div></div>
       </div>
@@ -554,7 +572,7 @@ nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
 <section class="ht-polku ht-kar-osio" id="rekrytoijan-polku" aria-labelledby="rekrytoijan-polku-otsikko">
 <div class="wrap pk-head"><span class="eyebrow">Rekrytoija</span><h2 class="title" id="rekrytoijan-polku-otsikko">Rekrytoijan polku</h2><p class="pk-johdanto">Rekrytoija vie tehtävän vaatimuslistasta valintaan viidessä vaiheessa.</p></div>
 <div class="wrap ht-kar-grid">
-<div class="ht-kar-laite" role="img" aria-label="Rekrytoijan näkymä, video"><div class="ht-kaanto"><div class="ht-kaanto-alue"><div class="ht-morph-varjo" aria-hidden="true"></div><div class="ht-morph"><svg class="ht-morph-svg" aria-hidden="true" focusable="false"><defs><linearGradient id="ht-morph-grad" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#C9D8EA"/><stop offset="1" stop-color="#AFC1D8"/></linearGradient></defs><path class="ht-morph-pohja" d="" fill="url(#ht-morph-grad)" style="opacity:0"/><path class="ht-morph-kehys" d="" fill="#0A1B36"/><path class="ht-morph-ruutu" d="" fill="#0B2A5B"/></svg><div class="ht-morph-sis ht-morph-hakija"><img src="media/hallatalent_puhelin_hakija_v2_poster.jpg" alt="" width="780" height="1688" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="780" height="1688" poster="media/hallatalent_puhelin_hakija_v2_poster.jpg"><source src="media/hallatalent_puhelin_hakija_v2.webm" type="video/webm"><source src="media/hallatalent_puhelin_hakija_v2.mp4" type="video/mp4"></video></div><div class="ht-morph-sis ht-morph-rekry"><div class="ht-morph-kaanto"><img src="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg" alt="" width="1600" height="940" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="1600" height="940" poster="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg"><source src="media/hallatalent_screenrecord_ville_logo_v2b.webm" type="video/webm"><source src="media/hallatalent_screenrecord_ville_logo_v2b.mp4" type="video/mp4"></video></div></div><svg class="ht-morph-svg ht-morph-yla" aria-hidden="true" focusable="false"><rect class="ht-morph-kamera" x="0" y="0" width="0" height="0" rx="0"/></svg></div></div></div></div>
+<div class="ht-kar-laite" role="img" aria-label="Rekrytoijan näkymä, video"><div class="ht-lappari"><div class="ht-lappari-alue"><div class="ht-lappari-varjo" aria-hidden="true"></div><svg class="ht-lappari-svg" viewBox="-500 -370.37 1000 740.74" aria-hidden="true" focusable="false"><defs><linearGradient id="ht-lappari-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D8EA"/><stop offset="1" stop-color="#AFC1D8"/></linearGradient></defs><path class="ht-lappari-pohja" d="M-471.6 245.5H471.6A18.6 18.6 0 0 1 490.2 264.2V264.2A18.6 18.6 0 0 1 471.6 282.8H-471.6A18.6 18.6 0 0 1 -490.2 264.2V264.2A18.6 18.6 0 0 1 -471.6 245.5Z" fill="url(#ht-lappari-grad)"/><path class="ht-lappari-kehys" d="M-411.1 -282.8H411.1A18.9 18.9 0 0 1 430 -263.9V234.6A18.9 18.9 0 0 1 411.1 253.5H-411.1A18.9 18.9 0 0 1 -430 234.6V-263.9A18.9 18.9 0 0 1 -411.1 -282.8Z" fill="#0A1B36"/></svg><div class="vaaka-ruutu ht-lappari-ruutu"><img src="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg" alt="" width="1600" height="940" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="1600" height="940" poster="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg"><source src="media/hallatalent_screenrecord_ville_logo_v2b.webm" type="video/webm"><source src="media/hallatalent_screenrecord_ville_logo_v2b.mp4" type="video/mp4"></video></div><span class="ht-lappari-kamera" aria-hidden="true"></span></div></div></div>
 <div class="tp-karuselli" role="group" aria-roledescription="karuselli" aria-label="Rekrytoijan polku, vaiheet">
 <div class="tp-raide" tabindex="-1">
 <article class="tp-kortti pk-step" data-s="0"><small>1 / 5</small><h3>Uusi rekrytointi ja vaatimuslista</h3><p>Uusi rekrytointi alkaa tehtävän tiedoista ja vaatimuslistasta. Vaatimukset kootaan ryhmiin Kortit, Taidot ja Kokemus. Jokaiselle kohdalle valitaan taso Pakollinen tai Eduksi.</p><a class="pk-lue" href="/hallatalent/vaatimuslista/" aria-label="Lue lisää: Vaatimuslistan rakentaminen">Lue lisää</a></article>
@@ -950,27 +968,30 @@ nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
   var SILMUKKA=true; /* true = esimerkit vaihtuvat silmukkana. false = esimerkit näytetään kerran ja viimeinen jää näkyviin. */
   var NAYTTO=4500;   /* yhden esimerkin vuoro millisekunteina, josta vaihto vie MORPH (520 ms) */
   var el=document.querySelector('.ht-sovellustutka .kh-rd'); if(!el) return;
-  var ryhmaEl=document.querySelector('[data-ht-ryhma]'), lukuEl=document.querySelector('[data-ht-luku]'), arvioEl=document.querySelector('[data-ht-arvio]'), rooliEl=document.querySelector('[data-ht-rooli]');
+  var ryhmaEl=document.querySelector('[data-ht-ryhma]'), lukuEl=document.querySelector('[data-ht-luku]'), arvioEl=document.querySelector('[data-ht-arvio]'), pinoEl=document.querySelector('[data-ht-pino]');
   var radar=new Radar(el), data=radar.data; el.__radar=radar; /* sama kytkentä kuin sovelluksessa (h6n rivi 9404), jotta korjaukset-h6i-tutka-js löytää tutkan */
   var TULOS=data.map(function(kat){
     var oma=kat.akselit.map(function(a){ return a.oma; }), vaat=kat.akselit.map(function(a){ return a.vaat; });
     var p=laskeSopivuus(oma,vaat); return {luku:p, arvio:p==null?'':tpArvio(p)};
   });
+  /* ajo9: lause prosentin alla, esimerkiksi Hyvä vastaavuus tehtävään Projektipäällikkö. Jokaisen roolin lause lisätään myös näkymättömänä varauksena samaan soluun. */
+  function lause(i){ return TULOS[i].arvio ? TULOS[i].arvio+' tehtävään '+data[i].nimi : data[i].nimi; }
+  data.forEach(function(k,i){ var v=document.createElement('span'); v.className='vo-suositus-varaus'; v.setAttribute('aria-hidden','true'); v.textContent=lause(i); pinoEl.appendChild(v); });
   var nyt=0, ajastin=0, traf=0;
   function teksti(i, luku){
     lukuEl.textContent=luku+' %';
-    arvioEl.textContent=TULOS[i].arvio; rooliEl.textContent=data[i].nimi;
+    arvioEl.textContent=lause(i);
     ryhmaEl.setAttribute('aria-label','Sopivuus '+TULOS[i].luku+' %, '+TULOS[i].arvio+', '+data[i].nimi);
   }
-  function tekstitHeti(i){ if(traf){ cancelAnimationFrame(traf); traf=0; } teksti(i,TULOS[i].luku); arvioEl.style.opacity=''; rooliEl.style.opacity=''; }
-  /* Luku laskee edellisestä uuteen samalla easingilla ja kestolla kuin tutkan alue (MORPH). Vastaavuusteksti ja tehtävän nimi ristihäivytetään puolivälissä. */
+  function tekstitHeti(i){ if(traf){ cancelAnimationFrame(traf); traf=0; } teksti(i,TULOS[i].luku); arvioEl.style.opacity=''; }
+  /* Luku laskee edellisestä uuteen samalla easingilla ja kestolla kuin tutkan alue (MORPH). Vastaavuuslause (arvio ja tehtävän nimi) ristihäivytetään puolivälissä. */
   function tekstitSiirto(from,to){
     if(traf) cancelAnimationFrame(traf);
     var a=TULOS[from].luku, b=TULOS[to].luku, t0=performance.now();
     (function f(now){
       var u=clamp((now-t0)/MORPH), e=ease(u), op=u<.5?1-2*u:2*u-1, i=u<.5?from:to;
       teksti(i, Math.round(lerp(a,b,e))); ryhmaEl.setAttribute('aria-label','Sopivuus '+TULOS[to].luku+' %, '+TULOS[to].arvio+', '+data[to].nimi);
-      arvioEl.style.opacity=op.toFixed(3); rooliEl.style.opacity=op.toFixed(3);
+      arvioEl.style.opacity=op.toFixed(3);
       if(u<1) traf=requestAnimationFrame(f); else { traf=0; tekstitHeti(to); }
     })(t0);
   }
@@ -1079,7 +1100,6 @@ nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
 <script src="/shared/hallabit-aalto_v4.js" defer></script>
 <script src="/hallatalent/shared/hallatalent-polut_v1.js"></script>
 <script src="/hallatalent/shared/hallatalent-karuselli_v1.js"></script>
-<script src="/hallatalent/shared/hallatalent-kaanto_v1.js"></script>
 <script src="/hallatalent/shared/hallatalent-kohtaavat_v1.js"></script>
 
 <script>
