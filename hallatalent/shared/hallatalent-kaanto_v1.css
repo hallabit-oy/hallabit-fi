@@ -1,0 +1,27 @@
+/* HallaTalent ajo8: rekrytoijan osion laite on puhelin, joka kääntyy vierityksen mukana läppäriksi. Tapa ja kehys kopioitu
+   hallabit.fi HallaLink -sivun päiväkulusta (hallalink/shared/pk.js ja pk.css): yksi SVG-kehys, jonka muoto muuntuu puhelimesta
+   läppäriksi samalla kun laite kääntyy rotateZ:lla 90 astetta, läppärin pohjaosa tulee esiin käännön lopussa, varjo laitteen alla.
+   Sisältö (videot) on kehyksen ruudun kohdalla HTML-kerroksina, jotka kääntyvät samassa muunnoksessa. Kehyksen mitat lasketaan
+   skriptissä laatikon koosta. Laatikon korkeus on varattu valmiiksi (kuvasuhde), joten asettelu ei muutu käännön aikana. */
+.ht-kaanto{width:100%}
+.ht-kaanto-alue{position:relative;aspect-ratio:1.35 / 1}
+.ht-morph{position:absolute;inset:0;transform-origin:50% 50%;will-change:transform}
+.ht-morph-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+/* ajo8b: ruutu ja videokerrosten pohja tumma (#0B2A5B, --navy): käännön välivaiheessa ruutu on tumma, ei vaalea. */
+.ht-morph-sis{position:absolute;left:0;top:0;width:0;height:0;overflow:hidden;visibility:hidden;background:#0B2A5B}
+.ht-morph-sis img,.ht-morph-sis video{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.ht-morph-hakija{display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr)}
+.ht-morph-hakija > video{position:absolute;inset:0;visibility:hidden}
+.ht-morph-kaanto{position:absolute;display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr);transform:rotate(90deg);transform-origin:50% 50%}
+.ht-morph-kaanto > video{position:absolute;inset:0;visibility:hidden}
+.ht-morph-sis .soi > video,.ht-morph-hakija.soi > video{visibility:inherit}
+.ht-morph-sis .soi > img,.ht-morph-hakija.soi > img{visibility:hidden}
+/* Varjo: pk.css .pk-shadow sellaisenaan (luokan nimi vaihdettu). */
+.ht-morph-varjo{position:absolute;left:50%;top:50%;width:100px;height:28px;margin:-14px 0 0 -50px;border-radius:50%;background:radial-gradient(closest-side,rgba(11,42,91,.22),rgba(11,42,91,0));will-change:transform}
+/* pk.css: kiertoon ja sen sisäkkäisiin osiin ei koskaan CSS-siirtymää tai -animaatiota */
+.ht-morph,.ht-morph *,.ht-morph-varjo{transition:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  .ht-morph-sis video{display:none}
+  .ht-morph-sis .soi > img,.ht-morph-hakija.soi > img{visibility:inherit}
+  .ht-morph-varjo{display:none}
+}

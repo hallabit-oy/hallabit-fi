@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-roolipolut-kelattava
+- HallaTalentin etusivulle lisätään kelattavat roolipolut (karuselli), laitteen kääntö puhelimesta läppäriksi, kohtaavat polut ja koodisateinen aaltovyöhyke. Oppaat ja ominaisuudet ovat tummalla pohjalla.
+- Työnantajalle- ja Toimialat-sivujen ylimpään aaltoon lisätään sama koodisade kuin etusivulla. Logolinkin hover- ja focus-visible-korostus yläpalkissa saa samat pyöristetyt reunat kuin muilla yläpalkin linkeillä.
+- Lisätyt tiedostot: hallatalent/shared/hallatalent-karuselli_v1.css ja .js, hallatalent-kaanto_v1.css ja .js, hallatalent-kohtaavat_v1.css ja .js sekä hallatalent-tummat_v1.css. Muutetut tiedostot: hallatalent/index.html, hallatalent/tyonantajalle/index.html, hallatalent/toimialat/index.html, hallatalent/shared/hallatalent-palkki_v7f5.css ja MUUTOKSET.txt.
+- Ankkurin #esittely vieritysmarginaali ja muuttuja --ht-palkki (päivitetään vain kiinnittyvästä palkista) säilyvät.
+go: Ville 29.11.2026 klo 17.33
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-roolipolut-v1
 - HallaTalentin etusivulle lisätään kelattavat roolipolut, kohtaavat polut ja hakemisto Oppaat ja ominaisuudet.
 - Yläpalkin linkit: Miten toimii vie ankkuriin #kohtaavat-polut, Hakijalle ja työnantajalle vie ankkuriin #hakijan-polku, Oppaat ja ominaisuudet vie ankkuriin #oppaat-ja-ominaisuudet.

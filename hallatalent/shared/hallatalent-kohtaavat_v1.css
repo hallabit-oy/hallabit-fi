@@ -1,0 +1,15 @@
+/* HallaTalent ajo7: kohtaavat polut. Piirto vaiheittain ja hitaammin kuin hallabit.fi #yhteys -kopiossa (polut-css A6, rivit 83 ja 88 välillä, ennallaan):
+   hakijan ja rekrytoijan viivat vuorotellen ylhäältä alas, paluuviivat ja kohtaaminen viimeisenä. Viiveet ja kestot asettaa hallatalent-kohtaavat_v1.js.
+   Kohtaamisen jälkeen Rekrytointi onnistunut -laatikon takaa nousee kerran hento ilotulitus ja serpentiinit (2,5 ja 3 s välillä). Värit sivun omat. */
+.ht-kohtaavat .vp.anim.nakyy .vp-viiva{transition:stroke-dashoffset var(--vp-kesto,1200ms) cubic-bezier(.45,0,.25,1) var(--vp-viive,0ms)}
+.vp-ilo{pointer-events:none}
+.vp-ilo .ik,.vp-ilo .ir,.vp-ilo .is{opacity:0;transform-box:fill-box;transform-origin:center}
+.vp.anim.nakyy .vp-ilo .ik{animation:vp-ilo-kipina var(--k) cubic-bezier(.2,.7,.3,1) calc(var(--vp-kohtaaminen,0ms) + var(--a)) both}
+.vp.anim.nakyy .vp-ilo .ir{animation:vp-ilo-sade var(--k) cubic-bezier(.2,.7,.3,1) calc(var(--vp-kohtaaminen,0ms) + var(--a)) both}
+.vp.anim.nakyy .vp-ilo .is{animation:vp-ilo-serp var(--k) cubic-bezier(.3,.6,.3,1) calc(var(--vp-kohtaaminen,0ms) + var(--a)) both}
+@keyframes vp-ilo-kipina{0%{opacity:0;transform:translate(0,0) scale(.4)}12%{opacity:var(--o)}70%{opacity:calc(var(--o) * .6)}100%{opacity:0;transform:translate(calc(var(--dx) * 1px),calc(var(--dy) * 1px)) scale(1)}}
+@keyframes vp-ilo-sade{0%{opacity:0;transform:translate(0,0) scale(.15)}15%{opacity:var(--o)}55%{opacity:calc(var(--o) * .7);transform:translate(calc(var(--dx) * .8px),calc(var(--dy) * .8px)) scale(1)}100%{opacity:0;transform:translate(calc(var(--dx) * 1px),calc(var(--dy) * 1px)) scale(1.15)}}
+@keyframes vp-ilo-serp{0%{opacity:0;stroke-dashoffset:1;transform:translate(0,0)}12%{opacity:var(--o)}60%{stroke-dashoffset:0;opacity:calc(var(--o) * .8)}100%{opacity:0;stroke-dashoffset:0;transform:translate(calc(var(--dx) * 1px),calc(var(--dy) * 1px))}}
+.vp-ilo-ohi .vp-ilo{display:none}
+.vp.anim.nakyy.vp-ilo-ohi .vp-ilo .ik,.vp.anim.nakyy.vp-ilo-ohi .vp-ilo .ir,.vp.anim.nakyy.vp-ilo-ohi .vp-ilo .is{animation:none}
+@media(prefers-reduced-motion:reduce){.vp-ilo{display:none}}

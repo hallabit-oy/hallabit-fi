@@ -20,6 +20,16 @@ header.top .wrap { min-height: 68px; }
 /* Logo v1d P: korkeus 36 px kuten viitesivulla ja HallaSportin yläpalkissa. */
 .top .wm img { width: auto; height: 36px; }
 
+/* ajo8c (Ville 29.11. klo 16.55): logolinkin hover- ja focus-visible-korostukselle samat pyöristetyt reunat ja vaakapadding kuin muilla yläpalkin linkeillä.
+   Arvot kopioitu tiedostosta shared/sport-valikko.css: rivit 39 ja 40 (padding 0 10px, border-radius 6px), 44 (hover-tausta #ffffff20) ja 46 (focus-visible-ääriviiva 2px valkoinen, etäisyys 2px).
+   Korostus piirretään ::before-pseudoelementtiin, joka ulottuu 10 px logon kummallekin puolelle, joten logon ja palkin sijainti ja koko eivät muutu. */
+.top .wm { position: relative; z-index: 0; }
+.top .wm::before { content: ""; position: absolute; top: 0; right: -10px; bottom: 0; left: -10px; z-index: -1; border-radius: 6px; pointer-events: none; }
+.top a.wm:hover { background-color: transparent; }
+.top a.wm:hover::before { background-color: #ffffff20; }
+.top .wm:focus-visible { outline: none; }
+.top .wm:focus-visible::before { outline: 2px solid white; outline-offset: 2px; }
+
 /* Alatunnisteen Evästeasetukset-painike: kopioitu tiedostosta hallasport/shared/hallasport_v6_evasteet.css. */
 footer.f .f-linkit button.hbs-avaa {
   display: flex;

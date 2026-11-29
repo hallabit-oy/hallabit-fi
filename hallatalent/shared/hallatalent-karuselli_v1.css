@@ -1,0 +1,38 @@
+/* HallaTalent roolipolut ajo6: polkuosio, jossa laitekehys ja vaiheiden vaakakaruselli. Karusellin säännöt (tp-*) ja nuolet (kh-ohjaus, kh-nuoli) kopioitu Työpaikat-karusellista sellaisenaan. Muuttujat asetetaan tässä sivun omiin väreihin, ei uusia värejä. */
+.ht-kar-osio{padding:clamp(56px,7vw,104px) 0}
+.ht-kar-osio .tp-karuselli{--kortti:#FFFFFF;--viiva:var(--line);--varjo-kortti:0 1px 2px rgba(11,42,91,.04);--teksti:#0B2A5B;--focus:#1B5596;--toissa:var(--ice-soft);min-width:0}
+.tp-karuselli{margin:0 0 32px}
+.tp-piste:focus-visible,.tp-seg:focus-visible,.tp-rivi:focus-visible,.tp-takaisin:focus-visible,.tp-hae:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.tp-raide{display:flex;align-items:stretch;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0;padding:0 0 4px}
+.tp-raide::-webkit-scrollbar{display:none}
+.tp-kortti{flex:0 0 calc(100% - 28px);box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;background:var(--kortti);border:1px solid var(--viiva);border-radius:20px;overflow:hidden;box-shadow:var(--varjo-kortti);cursor:pointer}
+.tp-pisteet{display:flex;justify-content:center;gap:0;margin-top:8px}
+.tp-piste{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;border-radius:22px}
+.tp-piste i{display:block;width:10px;height:10px;border-radius:50%;box-sizing:border-box;border:2px solid var(--muted);background:transparent}
+.tp-piste[aria-current="true"] i{width:24px;border-radius:5px;background:var(--teksti);border-color:var(--teksti)}
+@media (prefers-reduced-motion:reduce){.tp-raide{scroll-behavior:auto}}
+.kh-ohjaus{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 0;padding:0;position:static}
+.kh-nuoli{flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:22px;background:transparent;color:var(--teksti);display:grid;place-items:center;cursor:pointer}
+.kh-nuoli:hover{background:var(--toissa)}
+.kh-nuoli:disabled{opacity:.35;cursor:default}
+.kh-nuoli svg{width:24px;height:24px;display:block}
+/* Sivun omat tarkennukset: ei kortin napautusta, pisteiden reuna kopiossa sivun --muted (kontrasti 3:1) demon harmaan sijaan, nuolet pisteiden molemmin puolin. */
+.ht-kar-osio .tp-kortti{cursor:auto;padding:24px;overflow:visible}
+.ht-kar-osio .tp-karuselli{margin:0}
+.ht-kar-osio .kh-ohjaus{justify-content:center;gap:4px;margin-top:12px}
+.ht-kar-osio .tp-pisteet{margin-top:0}
+.ht-kar-osio .kh-nuoli:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.ht-kar-osio .tp-kortti h3{font-size:clamp(22px,2.4vw,28px)}
+.ht-kar-osio .tp-kortti p{max-width:none}
+/* ajo6b: valitsimessa osion luokka, jotta sivun .wrap{margin:0 auto} ei kumoa yläväliä (johdannosta kehykseen ja kortteihin vähintään 24 px). */
+.ht-kar-osio .ht-kar-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:40px}
+#rekrytoijan-polku .ht-kar-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.ht-kar-laite{min-width:0}
+#hakijan-polku .ht-kar-laite{width:min(280px,100%);margin-inline:auto}
+@media (max-width:860px){
+  .ht-kar-osio .ht-kar-grid,#rekrytoijan-polku .ht-kar-grid{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:24px}
+  #hakijan-polku .ht-kar-laite{width:min(240px,68%)}
+  .ht-kar-osio .tp-kortti{padding:20px}
+}
+/* ajo6b: yhdysmerkillinen sana ei katkea rivin loppuun. */
+.ht-ei-katko{white-space:nowrap}
