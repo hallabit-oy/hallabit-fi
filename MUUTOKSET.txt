@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-sivurakenne-ajo7
+- HallaTalentin etusivu käyttää hyväksyttyä sivurakennetta ajo7: sama tieto kahdessa näkymässä, täysi video kaikilla leveyksillä, esittely yrityksille ja rekrytoijille, sekä valojuova ala-aallossa HallaTalentin väreillä.
+- Yläpalkki ja alatunniste säilyvät hyväksyttyinä include-tiedostoina (logo v1d P, mobiilivalikko, Evästeasetukset). Sivun kuvake on merkin vaalea versio.
+- Lisätyt tiedostot: hallatalent/shared/laskeSopivuus.js sekä hallatalent/media/ (hakija- ja rekrytoijavideot, posterit). Muutetut tiedostot: hallatalent/index.html ja MUUTOKSET.txt. Muut sivut ovat ennallaan.
+- Ankkurille #esittely lisättiin sama vieritysmarginaali kuin ankkureille #alku ja #kaksi-nakymaa (scroll-margin-top: 85 px), jotta otsikko ei peity kiinnittyvän yläpalkin alle.
+go: Ville 29.11.2026 klo 11.44
+
 29.11.2026  Hallabit-2026-11-29-valojuovat-v2
 - HallaSportin etusivulla valojuova pyyhkäisee nyt myös ala-aallossa. Yläaallon juova on ennallaan, värit samat vihreät.
 - HallaLinkin etusivulla (suomi ja englanti) sama valojuova kulkee kaikissa viidessä aallossa HallaLinkin omilla vaaleansinisillä väreillä. Koodisade on ennallaan.
