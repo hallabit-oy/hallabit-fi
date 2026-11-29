@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-etusivu-liukuvari-en
+- Englanninkielisen etusivun hero-otsikossa liukuväri siirtyy sanaan Software. Sana recruitment, jää tasaväriseksi kuten muut otsikon sanat.
+- Yhteysosion otsikko on: Tell us what you do and what you want to make more efficient. Let's do it together. Liukuväri vain sanassa together, piste luokan ulkopuolella. Let's-sanan heittomerkki on suora ASCII-merkki (U+0027).
+- Yläotsikko Consulting and contact poistetaan. Ankkurit #yhteys ja #konsultointi säilyvät.
+- Muutettu tiedosto: en/index.html. Uutta CSS:ää ei lisätä (luokka sp ennallaan).
+go: Ville 29.11.2026 klo 18.08 (pyyntö) ja 18.57 (make more efficient), pysyvä etusivulupa 22.11.2026
+
 29.11.2026  Hallabit-2026-11-29-etusivu-liukuvari
 - Etusivun hero-otsikossa liukuväri siirtyy sanaan Ohjelmistot. Sana rekrytointiin, jää tasaväriseksi kuten muut otsikon sanat.
 - Yhteysosion otsikko on: Kerro, mitä teette ja mitä haluatte tehostaa. Tehdään se yhdessä. Liukuväri vain sanassa yhdessä, piste luokan ulkopuolella.
