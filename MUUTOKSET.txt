@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-mobiili-A
+- HallaTalentin etusivulla (suomi ja englanti) hakijan ja rekrytoijan kohtaavat polut ovat puhelimen leveydellä kompaktit, yhtä korkeat kortit.
+- Alatunnisteen linkit ovat kahdessa sarakkeessa, Evästeasetukset omalla rivillään. Lopun navy-osion ja alatunnisteen välistä tyhjää on vähennetty.
+- Muutokset koskevat vain alle 720 pikselin leveyttä ja mobiilin SVG-kuvaa. Leveä näkymä pysyy ennallaan.
+- Muutetut tiedostot: hallatalent/index.html, en/hallatalent/index.html, hallatalent/shared/hallatalent-polut_v1.css, hallatalent/shared/hallatalent-palkki_v7f5.css, hallatalent/shared/hallatalent-karuselli_v1.css ja MUUTOKSET.txt.
+go: Ville 29.11.2026 22.27 ("A")
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-eng-sivu
 - HallaTalentista on englanninkielinen etusivu osoitteessa /en/hallatalent/. Heron tutkan esimerkit, yläpalkin linkkien järjestys ja heron alla oleva aalto ovat samat kuin suomenkielisellä sivulla.
 - Suomenkielisellä HallaTalent-etusivulla on EN-painike, englanninkielisellä FI-painike, ja sivuilla on hreflang-vaihtoehdot kuten HallaSportissa.

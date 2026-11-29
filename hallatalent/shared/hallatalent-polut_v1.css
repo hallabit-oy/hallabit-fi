@@ -128,3 +128,11 @@ section.ht-kohtaavat{background:var(--bg);padding:72px 0 80px}
 .ht-hakemisto .title{font-family:var(--head);font-weight:800;letter-spacing:-.02em;color:var(--navy)}
 /* B6: ankkurit eivät jää kiinnittyvän yläpalkin alle (sama arvo kuin #esittely). */
 #hakijan-polku,#rekrytoijan-polku,#kohtaavat-polut,#oppaat-ja-ominaisuudet{scroll-margin-top:85px}
+
+/* C: HallaTalent mobiili v1 vaihtoehto A. Vain alle 720 px, levea nakyma ennallaan.
+   Katkaisuleveys 719 px on sama kuin osan A6 saanto .vp-mob (tama tiedosto, rivi 75). */
+@media (max-width:719px){
+  section.ht-kohtaavat{padding:40px 0 48px}
+  section.final-cta{padding:40px 0 24px}
+  .final-cta-in{padding-bottom:24px}
+}

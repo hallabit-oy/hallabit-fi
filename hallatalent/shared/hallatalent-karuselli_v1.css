@@ -36,3 +36,8 @@
 }
 /* ajo6b: yhdysmerkillinen sana ei katkea rivin loppuun. */
 .ht-ei-katko{white-space:nowrap}
+
+/* HallaTalent mobiili v1 vaihtoehto A: kelattavien osioiden pystymarginaali vain alle 720 px. */
+@media (max-width:719px){
+  .ht-kar-osio{padding:40px 0}
+}

@@ -53,3 +53,13 @@ footer.f .f-linkit button.hbs-avaa {
   footer.f .f-linkit button.hbs-avaa:hover { text-decoration-thickness: 2px; }
 }
 footer.f .f-linkit button.hbs-avaa:focus-visible { outline: 2px solid white; outline-offset: 2px; border-radius: 2px; }
+
+/* HallaTalent mobiili v1 vaihtoehto A: alatunniste vain alle 720 px. Levea nakyma ennallaan (shared/sport-valikko.css).
+   Kosketusalue 44 px pysyy (sport-valikko.css rivi 159 ja tama tiedosto rivit 34-51). */
+@media (max-width:719px){
+  footer.f{padding:32px 0 calc(32px + env(safe-area-inset-bottom))}
+  footer.f .flogo{margin-bottom:8px}
+  footer.f .wrap{gap:16px}
+  footer.f .f-linkit{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;width:100%}
+  footer.f .f-linkit .hbs-avaa{grid-column:1 / -1}
+}
