@@ -1,4 +1,4 @@
-{% comment %}HallaTalent roolipolut v1 (29.11.2026): Miten toimii ohjaa ankkuriin #kohtaavat-polut, Hakijalle ja työnantajalle ankkuriin #hakijan-polku, uusi linkki Oppaat ja ominaisuudet ankkuriin #oppaat-ja-ominaisuudet. HallaTalent v7f6 (28.11.2026): yläpalkin rakenne kuten v7f5. Logo on v1d P (Halla navyllä, Talent korostusvärillä) tummalle pinnalle, korkeus 36 px kuten viitesivulla.{% endcomment -%}
+{% comment %}Navi 29.11.2026 (Ville klo 19.37): linkit etusivun osioiden järjestyksessä, Hakijalle ja työnantajalle ennen Miten toimii. HallaTalent roolipolut v1 (29.11.2026): Miten toimii ohjaa ankkuriin #kohtaavat-polut, Hakijalle ja työnantajalle ankkuriin #hakijan-polku, uusi linkki Oppaat ja ominaisuudet ankkuriin #oppaat-ja-ominaisuudet. HallaTalent v7f6 (28.11.2026): yläpalkin rakenne kuten v7f5. Logo on v1d P (Halla navyllä, Talent korostusvärillä) tummalle pinnalle, korkeus 36 px kuten viitesivulla.{% endcomment -%}
 <header class="top">
   <div class="wrap">
     <a class="wm" href="{% if include.etusivu %}#alku{% else %}/hallatalent/{% endif %}" aria-label="HallaTalent etusivu">
@@ -11,8 +11,8 @@
       </svg>
     </button>
     <nav class="m" id="mnav-lista" aria-label="HallaTalentin päävalikko">
-      <a href="{% unless include.etusivu %}/hallatalent/{% endunless %}#kohtaavat-polut">Miten toimii</a>
       <a href="{% unless include.etusivu %}/hallatalent/{% endunless %}#hakijan-polku">Hakijalle ja työnantajalle</a>
+      <a href="{% unless include.etusivu %}/hallatalent/{% endunless %}#kohtaavat-polut">Miten toimii</a>
       <a href="{% unless include.etusivu %}/hallatalent/{% endunless %}#oppaat-ja-ominaisuudet">Oppaat ja ominaisuudet</a>
       <a href="#esittely">Pyydä esittely</a>
       <a href="/" class="sport-paluu">HallaBit</a>

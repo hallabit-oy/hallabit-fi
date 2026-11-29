@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-navi-ja-aalto
+- HallaTalentin yläpalkin linkit ovat etusivun osioiden järjestyksessä: Hakijalle ja työnantajalle, Miten toimii, Oppaat ja ominaisuudet, Pyydä esittely ja HallaBit. Sama järjestys mobiilivalikossa ja kaikilla HallaTalent-sivuilla.
+- Heron ja hakijan polun väliin tulee HallaBitin aalto koodisateineen, rakenne etusivun aallosta ja värit vaaleasta vaaleaan (#EEF4FB > #F3F6F5).
+- Aalto käyttää jaettuja tiedostoja /shared/hallabit-aalto_v4.css ja .js, joten liikkeen vähentäminen toimii kuten etusivulla.
+- Muutetut tiedostot: hallatalent/index.html, _includes/talent-ylapalkki.html ja MUUTOKSET.txt.
+go: Ville 29.11.2026 klo 19.50 (Pushaa)
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-tutka-vaihtuvuus
 - HallaTalentin etusivun heron tutkassa jokaisella kolmella esimerkillä on oma tehtävä, omat vaatimukset ja oma arvio, joten tutkan muoto vaihtuu esimerkistä toiseen.
 - Esimerkit: Palveluesihenkilö 89 %, Projektipäällikkö 65 % ja Asiakkuuspäällikkö 78 %. Luvut lasketaan selaimessa funktiolla laskeSopivuus kuten ennen.
