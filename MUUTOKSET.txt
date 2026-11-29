@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-eng-sivu
+- HallaTalentista on englanninkielinen etusivu osoitteessa /en/hallatalent/. Heron tutkan esimerkit, yläpalkin linkkien järjestys ja heron alla oleva aalto ovat samat kuin suomenkielisellä sivulla.
+- Suomenkielisellä HallaTalent-etusivulla on EN-painike, englanninkielisellä FI-painike, ja sivuilla on hreflang-vaihtoehdot kuten HallaSportissa.
+- Englanninkielisen HallaBit-etusivun HallaTalent-linkit vievät englanninkieliselle sivulle, ilman merkintää in Finnish.
+- Muutetut tiedostot: en/hallatalent/index.html, _includes/talent-ylapalkki-en.html, _includes/talent-alatunniste-en.html, _includes/talent-hakemisto-en.html, hallatalent/index.html, _includes/talent-ylapalkki.html, en/index.html, sitemap.xml, _data/sivustokartta.yml ja MUUTOKSET.txt.
+go: Ville 29.11.2026 klo 19.29 (pushaa EN Brändärin jälkeen) ja 19.57 (tee nyt eng sivu)
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-navi-ja-aalto
 - HallaTalentin yläpalkin linkit ovat etusivun osioiden järjestyksessä: Hakijalle ja työnantajalle, Miten toimii, Oppaat ja ominaisuudet, Pyydä esittely ja HallaBit. Sama järjestys mobiilivalikossa ja kaikilla HallaTalent-sivuilla.
 - Heron ja hakijan polun väliin tulee HallaBitin aalto koodisateineen, rakenne etusivun aallosta ja värit vaaleasta vaaleaan (#EEF4FB > #F3F6F5).

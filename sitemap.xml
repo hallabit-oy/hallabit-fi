@@ -22,6 +22,8 @@ layout: null
 {% comment %}HallaTalent v7f (28.11.2026): HallaTalent-sivut (product: HallaTalent), etusivu ja 13 alasivua.{% endcomment %}
 {% assign talent_sivut = site.pages | where: "product", "HallaTalent" | sort: "url" %}
 {% for sivu in talent_sivut %}
+  {% unless sivu.product_home %}
   <url><loc>{{ sivu.url | absolute_url | xml_escape }}</loc><lastmod>{{ sivu.lastmod }}</lastmod></url>
+  {% endunless %}
 {% endfor %}
 </urlset>

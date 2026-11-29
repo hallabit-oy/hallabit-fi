@@ -17,5 +17,8 @@
       <a href="#esittely">Pyydä esittely</a>
       <a href="/" class="sport-paluu">HallaBit</a>
     </nav>
+    {% if include.kielivalinta %}
+      <nav class="kieli" aria-label="Kieli"><span class="k-nyt" aria-current="true" lang="fi">FI</span><a href="/en/hallatalent/" hreflang="en" lang="en" aria-label="EN, in English">EN</a></nav>
+    {% endif %}
   </div>
 </header>

@@ -8,3 +8,5 @@
   en: { path: "/en/hallasport/", lastmod: "2026-11-26" }
 - fi: { path: "/tietosuoja/", lastmod: "2026-11-26" }
   en: { path: "/en/privacy/", lastmod: "2026-11-26" }
+- fi: { path: "/hallatalent/", lastmod: "2026-11-29" }
+  en: { path: "/en/hallatalent/", lastmod: "2026-11-29" }

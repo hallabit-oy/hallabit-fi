@@ -1,0 +1,24 @@
+{% comment %}Englanninkielinen Oppaat ja ominaisuudet -hakemisto. Rakenne ja grafiikat samat kuin talent-hakemisto.html. Linkit vievät suomenkielisille alasivuille, koska niistä ei ole vielä englanninkielisiä versioita.{% endcomment %}
+{% assign hk_ryhmat = "Roles|roolit|Roolit;Features|ominaisuudet|Ominaisuudet;Guides|oppaat|Oppaat;Industries|toimialat|Toimialat" | split: ";" %}
+{% assign hk_nimet = "/hallatalent/esihenkilolle/|For supervisors;/hallatalent/hakijataulu/|Applicant board;/hallatalent/kortit-ja-patevyydet/|Cards and qualifications;/hallatalent/oppaat/patevyyskortit-tyonhaussa/|Qualification cards in job search;/hallatalent/oppaat/vaatimuslistan-tekeminen/|Requirement list checklist;/hallatalent/sopivuustutka/|Fit radar;/hallatalent/toimialat/|Industries;/hallatalent/toimialat/rakentaminen-ja-asennus/|Construction and installation;/hallatalent/toimialat/ravintola-ja-palvelu/|Restaurant and services;/hallatalent/tyonantajalle/|For employers;/hallatalent/tyonhakijalle/|For job seekers;/hallatalent/urasivu/|Company career page;/hallatalent/vaatimuslista/|Building the requirement list" | split: ";" %}
+<section class="sport-hakemisto ht-hakemisto" id="oppaat-ja-ominaisuudet" aria-labelledby="oppaat-ja-ominaisuudet-otsikko">
+  <div class="wrap">
+    <h2 class="title" id="oppaat-ja-ominaisuudet-otsikko">Guides and features</h2>
+    <p>These pages are in Finnish.</p>
+    <div class="hakemisto-ryhmat">
+      {% for hk_ryhma in hk_ryhmat %}{% assign hk = hk_ryhma | split: "|" %}{% assign th_sivut = site.pages | where: "talent_ryhma", hk[2] | sort: "talent_jarjestys" %}
+      <div class="hakemisto-ryhma" id="hakemisto-{{ hk[1] }}">
+        {% assign hk_kuva = "talent_hakemisto_grafiikat/" | append: hk[1] | append: ".svg" %}{% include {{ hk_kuva }} %}
+        <h3 id="hakemisto-{{ hk[1] }}-otsikko">{{ hk[0] | escape }}</h3>
+        <ul aria-labelledby="hakemisto-{{ hk[1] }}-otsikko">
+          {% for th in th_sivut %}
+            {% assign th_en = th.talent_nimi %}
+            {% for pari in hk_nimet %}{% assign pv = pari | split: "|" %}{% if th.url == pv[0] %}{% assign th_en = pv[1] %}{% endif %}{% endfor %}
+            <li><a href="{{ th.url }}" hreflang="fi" lang="fi">{{ th_en | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
