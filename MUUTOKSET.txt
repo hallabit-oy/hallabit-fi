@@ -2,6 +2,14 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+29.11.2026  Hallabit-2026-11-29-HallaTalent-roolipolut-v1
+- HallaTalentin etusivulle lisätään kelattavat roolipolut, kohtaavat polut ja hakemisto Oppaat ja ominaisuudet.
+- Yläpalkin linkit: Miten toimii vie ankkuriin #kohtaavat-polut, Hakijalle ja työnantajalle vie ankkuriin #hakijan-polku, Oppaat ja ominaisuudet vie ankkuriin #oppaat-ja-ominaisuudet.
+- Lisätyt tiedostot: _includes/talent-hakemisto.html, _includes/talent_hakemisto_grafiikat/ (neljä SVG-tiedostoa), hallatalent/shared/hallatalent-polut_v1.css ja hallatalent-polut_v1.js. Muutetut tiedostot: hallatalent/index.html, _includes/talent-ylapalkki.html ja MUUTOKSET.txt.
+- Ankkurin #esittely vieritysmarginaali (scroll-margin-top: 85 px) säilyy.
+- hallatalent/shared/hallatalent-polut_v1.js: muuttuja --ht-palkki päivitetään vain kiinnittyvästä palkista (arvo suurempi kuin 0). Kapealla palkki on hetken staattinen, kunnes valikkoskripti on ajettu; CSS:n oletus 69 px säilyy, jotta lohkojen korkeus ei muutu latauksen aikana.
+go: Ville 29.11.2026 klo 14.24
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-sivurakenne-ajo7
 - HallaTalentin etusivu käyttää hyväksyttyä sivurakennetta ajo7: sama tieto kahdessa näkymässä, täysi video kaikilla leveyksillä, esittely yrityksille ja rekrytoijille, sekä valojuova ala-aallossa HallaTalentin väreillä.
 - Yläpalkki ja alatunniste säilyvät hyväksyttyinä include-tiedostoina (logo v1d P, mobiilivalikko, Evästeasetukset). Sivun kuvake on merkin vaalea versio.

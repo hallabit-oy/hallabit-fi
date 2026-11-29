@@ -1,0 +1,130 @@
+/* HallaTalent roolipolut v1 (29.11.2026): kaksi kelattavaa polkua, kohtaavat polut ja vaiheiden tyylit.
+   Osa A: kopio sellaisenaan tiedostosta hallasport/shared/pk.css (Päiväkulku v3r), rivit merkitty lohkoittain.
+   Värit ovat jo HallaTalentin muuttujien arvot (#0B2A5B = --navy, #1B5596 = --acc, #F3F6F5 = --bg-alt).
+   Fonttimuuttuja --body ja tekstiväri --soft vastaavat HallaSportissa eri asioita, joten ne asetetaan polkuosioille osassa B. */
+/* A1: pk.css rivit 2-6 */
+.pk{padding:clamp(56px,7vw,104px) 0 0;position:relative}
+.pk-head{display:block}
+.pk-anim{display:none}
+html.pk-on .pk-anim{display:block}
+html.pk-on .pk-static{display:none}
+/* A2: pk.css rivit 13-16 ja 18 */
+.pk{--pk-vaihevali:var(--pk-vaihevali-tp,400px)}
+@media (max-width:860px){.pk{--pk-vaihevali:var(--pk-vaihevali-mob,830px)}}
+.pk-track{position:relative;height:calc(100vh - 64px + var(--pk-vaihevali) / .29);height:calc(100svh - 64px + var(--pk-vaihevali) / .29)}
+.pk-stage{position:sticky;top:64px;height:calc(100vh - 64px);height:calc(100svh - 64px);overflow:hidden;contain:paint}
+.pk-stage{touch-action:manipulation}
+/* A3: pk.css rivit 21-36 */
+.pk-bg{position:absolute;inset:0;background:#F3F6F5}
+.pk-bg::before{content:"";position:absolute;inset:0;
+ background:
+  radial-gradient(34% 46% at 100% 100%,rgba(11,42,91,.11) 0%,rgba(11,42,91,.05) 45%,rgba(11,42,91,0) 100%),
+  radial-gradient(37% 72% at 0% 45%,#E4ECF6 0%,rgba(228,236,246,.55) 50%,rgba(228,236,246,0) 100%),
+  radial-gradient(37% 72% at 100% 40%,#E2EAF5 0%,rgba(226,234,245,.55) 50%,rgba(226,234,245,0) 100%);
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 16%,#000 84%,transparent 100%);
+ mask-image:linear-gradient(180deg,transparent 0%,#000 16%,#000 84%,transparent 100%)}
+.pk-grid{position:relative;z-index:1;height:100%;display:grid;grid-template-columns:minmax(280px,5fr) 7fr;gap:clamp(24px,4vw,64px);align-items:center;padding-bottom:56px}
+.pk-texts{display:grid}
+.pk-texts .pk-step{grid-area:1/1;opacity:0;will-change:opacity,transform}
+.pk-texts .pk-step[data-s="0"]{opacity:1}
+.pk-step small{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#1B5596}
+.pk-step h3{font-size:clamp(26px,3.2vw,42px);line-height:1.15;margin-top:0;color:#0B2A5B;text-wrap:balance}
+.pk-step p{margin-top:14px;font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:26em;text-wrap:pretty}
+.pk-devices{position:relative;height:min(76%,660px);container-type:size;perspective:1600px}
+/* A4: pk.css rivit 70-90 (vaiheosoitin) */
+.pk{--pk-dots:calc(60px + env(safe-area-inset-right))}
+.pk .pk-grid{width:auto;margin-left:max(calc(20px + env(safe-area-inset-left)),calc((100% - 1120px) / 2));margin-right:max(var(--pk-dots),calc((100% - 1120px) / 2))}
+/* v3n: pallurat pystysuunnassa näkyvän sticky-alueen keskellä kaikilla leveyksillä ja korkeuksilla. Näyttämö (.pk-stage) alkaa yläpalkin
+   alareunasta (sticky top 64px) ja päättyy näkymän alareunaan (100svh), joten 50 % sen korkeudesta on alueen keskikohta; alareunan safe area
+   vähennetään. translateY(-50%) asettaa ryhmän keskipisteen (1. ja 4. pallon keskikohtien puoliväli) täsmälleen siihen.
+   Kiertyvä laite pysyy pallurasarakkeen vasemmalla puolella (pk.js, fitK). */
+.pk-dots{position:absolute;z-index:4;right:calc(6px + env(safe-area-inset-right));top:calc((100% - env(safe-area-inset-bottom)) / 2);bottom:auto;transform:translateY(-50%)}
+.pk-dots ol{display:flex;flex-direction:column;margin:0;padding:0;list-style:none}
+.pk-dots li{margin:0;padding:0}
+.pk-dot{position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;font:inherit;color:inherit}
+.pk-dot-i{display:block;width:12px;height:12px;border-radius:50%;box-sizing:border-box;border:2px solid #0B2A5B;background:transparent;transition:background-color 200ms,transform 200ms}
+.pk-dot.on .pk-dot-i{background:#0B2A5B}
+.pk-dot:focus{outline:none}
+.pk-dot:focus-visible{outline:3px solid #1B5596;outline-offset:-4px}
+.pk-dot-tip{position:absolute;right:46px;top:50%;transform:translate(4px,-50%);padding:6px 10px;border-radius:8px;background:#0B2A5B;color:#fff;font:600 13px/1.2 var(--body);white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 150ms,transform 150ms,visibility 0s 150ms}
+.pk-dot:focus-visible .pk-dot-tip{opacity:1;visibility:visible;transform:translate(0,-50%);transition:opacity 150ms,transform 150ms}
+@media (hover:hover) and (pointer:fine){
+ .pk-dot:hover .pk-dot-i{transform:scale(1.25)}
+ .pk-dot:hover .pk-dot-tip{opacity:1;visibility:visible;transform:translate(0,-50%);transition:opacity 150ms,transform 150ms}
+}
+@media (prefers-reduced-motion:reduce){.pk-dot-i,.pk-dot-tip{transition:none}}
+/* A5: pk.css rivit 99-101, 106-112 ja 117, 120 sekä 136 (vähennetty liike ja matala näkymä) */
+.pk-static{display:grid;gap:clamp(40px,6vw,88px);padding:36px 0 clamp(56px,7vw,104px)}
+.pk-row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center}
+.pk-sdev{justify-self:center;width:100%}
+@media(max-width:860px){
+ .pk-stage{top:64px}
+ .pk-grid{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-items:stretch;gap:12px;padding-top:16px;padding-bottom:calc(52px + env(safe-area-inset-bottom))}
+ .pk-devices{height:auto;min-height:0}
+ .pk-step h3{font-size:clamp(22px,6.2vw,30px);margin-top:0}
+ .pk-step p{margin-top:8px;font-size:16px;line-height:1.5}
+ .pk-texts .pk-step small{font-size:12px}
+ .pk-row{grid-template-columns:1fr;gap:20px}
+}
+@media(max-height:560px){.pk-track{height:auto}html.pk-on .pk-anim{display:none}html.pk-on .pk-static{display:grid}}
+@media(prefers-reduced-motion:reduce){html.pk-on .pk-anim{display:none}html.pk-on .pk-static{display:grid}.pk-toast.on{animation:none}}
+/* A6: hallabit.fi index.html rivit 300-316 (#yhteys .vp), kopio sellaisenaan. Väri #4A5A64 vaihdettu HallaTalentin arvoon #475B73 (--muted). */
+.vp{margin-top:36px;max-width:1120px}
+.vp-svg{display:block;width:100%;height:auto;overflow:visible}
+.vp-mob{display:none;max-width:400px}
+@media(max-width:719px){.vp-desk{display:none}.vp-mob{display:block}}
+.vp text{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.vp-otsikko{font-weight:700;fill:#0B2A5B}
+.vp-kuvaus{font-weight:500;fill:#475B73}
+.vp-nro{font-size:13px;font-weight:600;fill:#1B5596;letter-spacing:.04em}
+.vp-silmukka{font-size:13px;font-weight:600;fill:#1B5596;letter-spacing:.02em}
+.vp-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(prefers-reduced-motion:no-preference){
+.vp.anim .vp-viiva{stroke-dasharray:1;stroke-dashoffset:1}
+.vp.anim .vp-karki{opacity:0}
+.vp.anim.nakyy .vp-viiva{stroke-dashoffset:0;transition:stroke-dashoffset .8s cubic-bezier(.16,1,.3,1)}
+.vp.anim.nakyy .vp-paluu.vp-viiva{transition-delay:.5s;transition-duration:1s}
+.vp.anim.nakyy .vp-karki{opacity:1;transition:opacity .25s .7s}
+.vp.anim.nakyy .vp-paluu.vp-karki{transition-delay:1.4s}
+}
+
+/* B: HallaTalentin säädöt polkuosioille. */
+/* B1: HallaSportin yläpalkki on 64 px, HallaTalentin 69 px. Näyttämön yläreuna tulee muuttujasta --ht-palkki, jonka polkuskripti mittaa yläpalkista. */
+.ht-polku{--body:var(--head);--soft:var(--muted);background:var(--bg-alt)}
+.ht-polku .pk-track{height:calc(100vh - var(--ht-palkki,69px) + var(--pk-vaihevali) * 5);height:calc(100svh - var(--ht-palkki,69px) + var(--pk-vaihevali) * 5)}
+.ht-polku .pk-stage{top:var(--ht-palkki,69px);height:calc(100vh - var(--ht-palkki,69px));height:calc(100svh - var(--ht-palkki,69px))}
+.ht-polku{--pk-vaihevali-tp:360px;--pk-vaihevali-mob:560px}
+.ht-polku .pk-head .title{font:800 clamp(28px,3.4vw,38px)/1.14 var(--head);letter-spacing:-.02em;color:var(--navy);margin-top:10px}
+.ht-polku .pk-head .pk-johdanto{margin-top:12px;color:var(--muted);font-size:18px;max-width:38em}
+.ht-polku .pk-step small{display:block;margin-bottom:12px}
+.ht-polku .pk-step h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em}
+.pk-lue{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font:700 16px/1.3 var(--head);color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.pk-lue:hover{text-decoration-thickness:2px}
+/* B2: laitteet pysyvät paikallaan näyttämön keskellä. Mitat lasketaan kehyksen kuvasuhteesta (puhelin 1 : 2,075, vaakakehys 1 : 0,567). */
+.ht-laite{display:flex;align-items:center;justify-content:center;min-width:0}
+.ht-polku .ht-laite .talent-puhelin{width:min(100cqw,calc(100cqh / 2.075));max-width:none;margin-inline:auto}
+.ht-polku .ht-laite .vaaka-kehys{width:min(100cqw,calc(100cqh / .567));max-width:720px}
+/* B3: staattinen versio (vähennetty liike, ei skriptiä tai matala näkymä): yksi kehys ja viisi vaihetta luettelona. */
+.ht-polku .pk-static{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+.ht-polku .pk-static .pk-sdev{position:sticky;top:calc(var(--ht-palkki,69px) + 24px)}
+.ht-polku .pk-static .talent-puhelin{max-width:260px;margin-inline:auto}
+.ht-polku .pk-static ol{list-style:none;display:grid;gap:28px}
+.ht-polku .pk-static .pk-step h3{font-size:clamp(22px,2.4vw,28px)}
+@media(max-width:860px){
+ .ht-polku .pk-static{grid-template-columns:1fr}
+ .ht-polku .pk-static .pk-sdev{position:static}
+ .ht-polku .pk-static .talent-puhelin{max-width:220px}
+}
+/* B4: kohtaavat polut */
+section.ht-kohtaavat{background:var(--bg);padding:72px 0 80px}
+.ht-kohtaavat h2{font:800 clamp(28px,3.4vw,38px)/1.14 var(--head);letter-spacing:-.02em;color:var(--navy);margin-top:10px}
+.ht-kohtaavat .ht-kohtaavat-johdanto{margin-top:12px;color:var(--muted);font-size:18px;max-width:38em}
+.ht-kohtaavat .vp{margin-inline:auto}
+.ht-kohtaavat .vp-mob{margin-inline:auto}
+@media(max-width:900px){section.ht-kohtaavat{padding:56px 0 64px}}
+/* B5: oppaat ja ominaisuudet. Rakenne ja ryhmäkortit tiedostosta shared/sport-valikko.css (.sport-hakemisto, .hakemisto-ryhma). Tässä vain grafiikka. */
+.ht-hakemisto .hakemisto-grafiikka{display:block;width:100%;height:auto;aspect-ratio:320 / 120;margin:0 0 16px;border-radius:12px;background:#EEF4FB}
+.ht-hakemisto .hakemisto-ryhma h3{font-family:var(--head)}
+.ht-hakemisto .title{font-family:var(--head);font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+/* B6: ankkurit eivät jää kiinnittyvän yläpalkin alle (sama arvo kuin #esittely). */
+#hakijan-polku,#rekrytoijan-polku,#kohtaavat-polut,#oppaat-ja-ominaisuudet{scroll-margin-top:85px}

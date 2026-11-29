@@ -1,0 +1,19 @@
+{% comment %}HallaTalent roolipolut v1 (29.11.2026): etusivun Oppaat ja ominaisuudet. Rakenne kopioitu tiedostosta _includes/linkkihakemisto.html (rivit 2-18): ryhmät site.pages-haulla, luokat sport-hakemisto, hakemisto-ryhmat ja hakemisto-ryhma. Ryhmät ja linkit HallaTalentin omista kentistä (talent_ryhma, talent_jarjestys, talent_nimi) kuten _includes/talent-linkkihakemisto.html. Jokaisella ryhmällä oma grafiikka kansiosta _includes/talent_hakemisto_grafiikat.{% endcomment %}
+{% assign hk_ryhmat = "Roolit|roolit|roolit;Ominaisuudet|ominaisuudet|ominaisuudet;Oppaat|oppaat|oppaat;Toimialat|toimialat|toimialat" | split: ";" %}
+<section class="sport-hakemisto ht-hakemisto" id="oppaat-ja-ominaisuudet" aria-labelledby="oppaat-ja-ominaisuudet-otsikko">
+  <div class="wrap">
+    <h2 class="title" id="oppaat-ja-ominaisuudet-otsikko">Oppaat ja ominaisuudet</h2>
+    <div class="hakemisto-ryhmat">
+      {% for hk_ryhma in hk_ryhmat %}{% assign hk = hk_ryhma | split: "|" %}{% assign th_sivut = site.pages | where: "talent_ryhma", hk[0] | sort: "talent_jarjestys" %}
+      <div class="hakemisto-ryhma" id="hakemisto-{{ hk[1] }}">
+        {% assign hk_kuva = "talent_hakemisto_grafiikat/" | append: hk[2] | append: ".svg" %}{% include {{ hk_kuva }} %}
+        <h3 id="hakemisto-{{ hk[1] }}-otsikko">{{ hk[0] | escape }}</h3>
+        <ul aria-labelledby="hakemisto-{{ hk[1] }}-otsikko">
+          {% for th in th_sivut %}<li><a href="{{ th.url }}">{{ th.talent_nimi | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

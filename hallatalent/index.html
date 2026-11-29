@@ -25,6 +25,7 @@ talent_nimi: "Etusivu"
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-aalto_v1e.css">
 <link rel="stylesheet" href="/shared/sport-valikko.css">
 <link rel="stylesheet" href="/hallatalent/shared/hallatalent-palkki_v7f5.css">
+<link rel="stylesheet" href="/hallatalent/shared/hallatalent-polut_v1.css">
 <script src="/shared/sport-valikko.js" defer></script>
 <style>
 :root{
@@ -354,45 +355,19 @@ section.hero-block.ht-hero{position:relative;overflow:hidden;border-bottom:0;pad
   *{transition:none !important}
 }
 
-/* Kehysten tyylit, kopio index_laitteet_v2b.html riveiltä 291-398. Valitsin #laitteet on #kaksi-nakymaa, luokkanimet laitteet- ja lait- vaihdettu (nakymat-/nakyma-/vaaka-). */
-section.nakymat-kaista{background:var(--bg-alt);padding:0 0 72px}
-.nakymat-sisalto{border-top:1px solid var(--line);padding-top:56px}
-.nakymat-kaista h2{
-  font:800 clamp(28px,3.4vw,38px)/1.14 var(--head);
-  letter-spacing:-.02em;color:var(--navy);
-}
-.nakymat-johdanto{margin-top:12px;color:var(--muted);font-size:18px;max-width:38em}
-.nakymat-ruudukko{
-  margin-top:40px;
-  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);
-  column-gap:clamp(32px,5vw,64px);row-gap:28px;
-}
-.nakyma-kuva{align-self:end;min-width:0}
-.nakyma-teksti{align-self:start;min-width:0}
-.nakyma-kuva-hakija{grid-area:1/1}
-.nakyma-teksti-hakija{grid-area:2/1}
-.nakyma-kuva-rekry{grid-area:1/2}
-.nakyma-teksti-rekry{grid-area:2/2}
-.nakyma-teksti h3{font:700 24px/1.2 var(--head);color:var(--navy)}
-.nakyma-teksti ul{list-style:none;margin-top:14px}
-.nakyma-teksti li{
-  padding:12px 0;border-top:1px solid var(--line);
-  font-size:16px;line-height:1.52;color:var(--body);
-}
-.nakyma-teksti li:last-child{border-bottom:1px solid var(--line)}
-/* Hakijan kehys: kopio etusivun #connect .talent-puhelin -säännöistä, valitsin #kaksi-nakymaa */
-#kaksi-nakymaa .talent-puhelin {
+/* Hakijan kehys: kopio etusivun #connect .talent-puhelin -säännöistä, valitsin .ht-polku */
+.ht-polku .talent-puhelin {
   width: 100%;
   container-type: inline-size;
 }
-#kaksi-nakymaa .talent-puhelin-kehys {
+.ht-polku .talent-puhelin-kehys {
   position: relative;
   padding: 4cqi;
   border-radius: 16cqi;
   background: #0A1B36;
   box-shadow: 0 0 0 1.5px rgba(255,255,255,.12) inset,0 18px 36px -22px rgba(11,42,91,.35);
 }
-#kaksi-nakymaa .talent-puhelin-saari {
+.ht-polku .talent-puhelin-saari {
   display: none;
   position: absolute;
   z-index: 2;
@@ -404,7 +379,7 @@ section.nakymat-kaista{background:var(--bg-alt);padding:0 0 72px}
   border-radius: 999px;
   background: #000;
 }
-#kaksi-nakymaa .talent-puhelin-ruutu {
+.ht-polku .talent-puhelin-ruutu {
   position: relative;
   aspect-ratio: 393 / 852;
   display: grid;
@@ -413,34 +388,33 @@ section.nakymat-kaista{background:var(--bg-alt);padding:0 0 72px}
   border-radius: 12.8cqi;
   background: #0A1B36;
 }
-#kaksi-nakymaa .talent-puhelin-ruutu > img,
-#kaksi-nakymaa .talent-puhelin-ruutu > video {
+.ht-polku .talent-puhelin-ruutu > img,
+.ht-polku .talent-puhelin-ruutu > video {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
 }
-#kaksi-nakymaa .talent-puhelin-ruutu > img {
+.ht-polku .talent-puhelin-ruutu > img {
   position: static;
   inset: auto;
 }
-#kaksi-nakymaa .talent-puhelin-ruutu > video {
+.ht-polku .talent-puhelin-ruutu > video {
   position: absolute;
   inset: 0;
   visibility: hidden;
 }
-#kaksi-nakymaa .talent-puhelin-ruutu.soi > video {
+.ht-polku .talent-puhelin-ruutu.soi > video {
   visibility: visible;
 }
-#kaksi-nakymaa .talent-puhelin-ruutu.soi > img {
+.ht-polku .talent-puhelin-ruutu.soi > img {
   visibility: hidden;
 }
 @media(prefers-reduced-motion:reduce){
-  #kaksi-nakymaa .talent-puhelin-ruutu > video { display: none; }
-  #kaksi-nakymaa .talent-puhelin-ruutu.soi > img { visibility: visible; }
+  .ht-polku .talent-puhelin-ruutu > video { display: none; }
+  .ht-polku .talent-puhelin-ruutu.soi > img { visibility: visible; }
 }
-.nakyma-kuva-hakija .talent-puhelin{max-width:260px;margin-inline:auto}
 /* Rekrytoijan kehys: neutraali CSS-kehys, ei logoa, ei merkkiä, ei lovea. Sama kehysväri ja varjo kuin hakijan kehyksessä, tasaiset värit. */
 .vaaka-kehys{container-type:inline-size;width:100%;max-width:720px;margin-inline:auto}
 .vaaka-kansi{
@@ -454,97 +428,29 @@ section.nakymat-kaista{background:var(--bg-alt);padding:0 0 72px}
   position:relative;width:100%;height:2.4cqi;background:#C9D8EA;
   border-radius:0 0 2.6cqi 2.6cqi;border-top:1px solid #AFC1D8;
 }
-.nakyma-esim{display:block;margin-top:6px;font-size:14px;line-height:1.4;font-weight:600;color:var(--muted)}
-@media(max-width:900px){
-  .nakymat-ruudukko{grid-template-columns:minmax(0,1fr);row-gap:28px}
-  .nakyma-kuva-hakija,.nakyma-teksti-hakija,.nakyma-kuva-rekry,.nakyma-teksti-rekry{grid-area:auto}
-  .nakyma-kuva-rekry{margin-top:32px}
-  .nakyma-kuva-hakija .talent-puhelin{max-width:240px}
-  section.nakymat-kaista{padding:0 0 56px}
-  .nakymat-sisalto{padding-top:44px}
-}
 
-/* Näkymät v1: videon näyttö rekrytoijan kehyksessä, sama logiikka kuin #kaksi-nakymaa .talent-puhelin-ruutu. Kuvasuhde videon oma 1600/940. */
-#kaksi-nakymaa .vaaka-ruutu{aspect-ratio:1600 / 940;position:relative;display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr)}
-#kaksi-nakymaa .vaaka-ruutu > img,
-#kaksi-nakymaa .vaaka-ruutu > video{
+/* Näkymät v1: videon näyttö rekrytoijan kehyksessä, sama logiikka kuin .ht-polku .talent-puhelin-ruutu. Kuvasuhde videon oma 1600/940. */
+.ht-polku .vaaka-ruutu{aspect-ratio:1600 / 940;position:relative;display:grid;grid-template:minmax(0,1fr) / minmax(0,1fr)}
+.ht-polku .vaaka-ruutu > img,
+.ht-polku .vaaka-ruutu > video{
   display:block;width:100%;height:100%;object-fit:cover;object-position:center;
 }
-#kaksi-nakymaa .vaaka-ruutu > img{position:static;inset:auto}
-#kaksi-nakymaa .vaaka-ruutu > video{position:absolute;inset:0;visibility:hidden}
-#kaksi-nakymaa .vaaka-ruutu.soi > video{visibility:visible}
-#kaksi-nakymaa .vaaka-ruutu.soi > img{visibility:hidden}
+.ht-polku .vaaka-ruutu > img{position:static;inset:auto}
+.ht-polku .vaaka-ruutu > video{position:absolute;inset:0;visibility:hidden}
+.ht-polku .vaaka-ruutu.soi > video{visibility:visible}
+.ht-polku .vaaka-ruutu.soi > img{visibility:hidden}
 @media(prefers-reduced-motion:reduce){
-  #kaksi-nakymaa .vaaka-ruutu > video{display:none}
-  #kaksi-nakymaa .vaaka-ruutu.soi > img{visibility:visible}
+  .ht-polku .vaaka-ruutu > video{display:none}
+  .ht-polku .vaaka-ruutu.soi > img{visibility:visible}
 }
 
-/* Rakenne v1: otsikko näkymän yläpuolella, vaalea kaista, ei toista korostuspainiketta. */
-section.nakymat-kaista#kaksi-nakymaa{background:var(--bg-alt);padding:56px 0 72px}
-#kaksi-nakymaa .nakymat-sisalto{border-top:0;padding-top:0}
-#kaksi-nakymaa .nak-otsikko{font:700 24px/1.2 var(--head);color:var(--navy);margin:0}
-#kaksi-nakymaa .nak-kappale{margin-top:12px;font-size:16px;line-height:1.52;color:var(--body);max-width:36em}
-#kaksi-nakymaa .nak-kuva{min-width:0}
 .final-cta .cta-tekstilinkki{
   display:inline-flex;align-items:center;min-height:44px;
   color:#FFFFFF;font:700 16px/1.3 var(--head);
   text-decoration:underline;text-underline-offset:3px;
 }
 .final-cta .cta-tekstilinkki:hover{color:#DCEBFF}
-@media(max-width:900px){
-  section.nakymat-kaista#kaksi-nakymaa{padding:44px 0 56px}
-}
 
-/* A: kaksi saraketta, otsikko, kehys, teksti. */
-body.rakenne-a #kaksi-nakymaa .nakymat-ruudukko{
-  margin-top:40px;
-  display:grid;
-  grid-template-columns:minmax(0,5fr) minmax(0,8fr);
-  column-gap:clamp(32px,5vw,64px);
-  row-gap:16px;
-  align-items:start;
-}
-body.rakenne-a #kaksi-nakymaa .nak-otsikko-hakija{grid-area:1/1}
-body.rakenne-a #kaksi-nakymaa .nak-kuva-hakija{grid-area:2/1}
-body.rakenne-a #kaksi-nakymaa .nak-teksti-hakija{grid-area:3/1}
-body.rakenne-a #kaksi-nakymaa .nak-otsikko-rekry{grid-area:1/2}
-body.rakenne-a #kaksi-nakymaa .nak-kuva-rekry{grid-area:2/2}
-body.rakenne-a #kaksi-nakymaa .nak-teksti-rekry{grid-area:3/2}
-@media(max-width:900px){
-  body.rakenne-a #kaksi-nakymaa .nakymat-ruudukko{grid-template-columns:minmax(0,1fr);row-gap:12px}
-  body.rakenne-a #kaksi-nakymaa .nak-otsikko-hakija,
-  body.rakenne-a #kaksi-nakymaa .nak-kuva-hakija,
-  body.rakenne-a #kaksi-nakymaa .nak-teksti-hakija,
-  body.rakenne-a #kaksi-nakymaa .nak-otsikko-rekry,
-  body.rakenne-a #kaksi-nakymaa .nak-kuva-rekry,
-  body.rakenne-a #kaksi-nakymaa .nak-teksti-rekry{grid-area:auto}
-  body.rakenne-a #kaksi-nakymaa .nak-otsikko-rekry{margin-top:36px}
-}
-
-/* B: yksi näkymä kerrallaan, tuote leveämpänä työpöydällä. */
-body.rakenne-b #kaksi-nakymaa .nak-rivi{
-  margin-top:48px;
-  display:grid;
-  grid-template-columns:minmax(0,.38fr) minmax(0,.62fr);
-  column-gap:clamp(28px,4vw,56px);
-  row-gap:16px;
-  align-items:center;
-}
-body.rakenne-b #kaksi-nakymaa .nak-rivi:first-of-type{margin-top:40px}
-body.rakenne-b #kaksi-nakymaa .nak-copy{min-width:0}
-body.rakenne-b #kaksi-nakymaa .nakyma-kuva-hakija .talent-puhelin{max-width:320px}
-@media(max-width:900px){
-  body.rakenne-b #kaksi-nakymaa .nak-rivi{
-    grid-template-columns:minmax(0,1fr);
-    margin-top:36px;
-    align-items:start;
-  }
-  body.rakenne-b #kaksi-nakymaa .nak-rivi .nak-copy{display:contents}
-  body.rakenne-b #kaksi-nakymaa .nak-rivi .nak-otsikko{order:1}
-  body.rakenne-b #kaksi-nakymaa .nak-rivi .nak-kuva{order:2}
-  body.rakenne-b #kaksi-nakymaa .nak-rivi .nak-kappale{order:3}
-  body.rakenne-b #kaksi-nakymaa .nakyma-kuva-hakija .talent-puhelin{max-width:240px;margin-inline:auto}
-}
 
 /* ajo3: yläpalkin Pyydä esittely näkyy pienellä ruudulla (v3c:n nav-cta-poikkeus), mutta ilman korostusväristä täyttöä. */
 nav.topnav a.nav-cta{
@@ -553,8 +459,7 @@ nav.topnav a.nav-cta{
 }
 nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
 
-/* ajo4 SR5: ankkuri #kaksi-nakymaa ei peity kiinnittyvän yläpalkin alle. Yläpalkin mitattu korkeus 69 px + 16 px. */
-#kaksi-nakymaa{scroll-margin-top:85px}
+/* Roolipolut v1: uusien ankkurien vieritysmarginaali on tiedostossa hallatalent-polut_v1.css (B6), sama 85 px kuin alla. */
 /* ajo5: sama vieritysmarginaali ankkurille #alku (logo ja Alkuun), jotta h1 ei peity palkin alle. */
 #alku{scroll-margin-top:85px}
 #esittely{scroll-margin-top:85px}
@@ -626,29 +531,60 @@ nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
     </div>
   </section>
 
-<section class="nakymat-kaista" id="kaksi-nakymaa" aria-labelledby="kaksi-nakymaa-otsikko">
-    <div class="wrap">
-      <div class="nakymat-sisalto">
-        <h2 id="kaksi-nakymaa-otsikko">Sama tieto, kaksi näkymää.</h2>
-        <p class="nakymat-johdanto">Osaaminen ja vaatimukset merkitään samoihin neljään ryhmään. Hakija ja rekrytoija katsovat niitä omasta näkymästään.</p>
-        <div class="nakymat-ruudukko">
-          <h3 class="nak-otsikko nak-otsikko-hakija">Hakija</h3>
-          <div class="nakyma-kuva nakyma-kuva-hakija nak-kuva nak-kuva-hakija" aria-label="Hakijan näkymä, video">
-            <div class="tuote-tausta" aria-hidden="true"><div class="talent-puhelin"><div class="talent-puhelin-kehys"><span class="talent-puhelin-saari"></span><div class="talent-puhelin-ruutu"><img src="media/hallatalent_puhelin_hakija_v2_poster.jpg" alt="" width="780" height="1688" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="780" height="1688" poster="media/hallatalent_puhelin_hakija_v2_poster.jpg"><source src="media/hallatalent_puhelin_hakija_v2.webm" type="video/webm"><source src="media/hallatalent_puhelin_hakija_v2.mp4" type="video/mp4"></video></div></div></div></div>
-          </div>
-          <p class="nak-kappale nak-teksti-hakija">Näet oman arviosi ja paikan vaatimuksen samassa tutkassa.</p>
-          <h3 class="nak-otsikko nak-otsikko-rekry">Rekrytoija</h3>
-          <div class="nakyma-kuva nakyma-kuva-rekry nak-kuva nak-kuva-rekry" aria-label="Rekrytoijan näkymä, video">
-            <div class="vaaka-kehys">
-              <div class="vaaka-kansi"><div class="vaaka-ruutu"><img src="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg" alt="" width="1600" height="940" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="1600" height="940" poster="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg"><source src="media/hallatalent_screenrecord_ville_logo_v2b.webm" type="video/webm"><source src="media/hallatalent_screenrecord_ville_logo_v2b.mp4" type="video/mp4"></video></div></div>
-              <div class="vaaka-jalka"></div>
-            </div>
-          </div>
-          <p class="nak-kappale nak-teksti-rekry">Näet paikan vaatimukset ja seuraat hakemuksia samassa näkymässä.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="pk ht-polku" id="hakijan-polku" data-malli="pk-v3r" aria-labelledby="hakijan-polku-otsikko">
+<div class="wrap pk-head"><span class="eyebrow">Hakija</span><h2 class="title" id="hakijan-polku-otsikko">Hakijan polku</h2><p class="pk-johdanto">Hakija kulkee profiilista tulokseen viidessä vaiheessa. Puhelinnäkymä pysyy paikallaan, ja vaihe vaihtuu, kun vierität.</p></div>
+<div class="pk-anim"><div class="pk-track"><div class="pk-stage">
+<div class="pk-bg" aria-hidden="true"></div>
+<div class="wrap pk-grid">
+<div class="pk-texts">
+<article class="pk-step" data-s="0"><small>1 / 5</small><h3>Profiili ja taidot</h3><p>Arvioit osaamisesi neljässä ryhmässä: Yhteistyö, Ajattelu, Ammattitaidot ja Valmiudet. Kortit merkitset Kyllä tai Ei. Arvioistasi muodostuu oma tutkasi.</p><a class="pk-lue" href="/hallatalent/kortit-ja-patevyydet/" aria-label="Lue lisää: Kortit ja pätevyydet">Lue lisää</a></article>
+<article class="pk-step" data-s="1"><small>2 / 5</small><h3>Kehity</h3><p>Kehity on oma askeleensa, jonka voit avata milloin haluat, myös hakemisen jälkeen. Siinä oma tutkasi ja kehitysvinkit ovat samassa kortissa. Vahvuudet-näkymä kertoo, miksi arviosi nousi ja milloin.</p><a class="pk-lue" href="/hallatalent/tyonhakijalle/" aria-label="Lue lisää: Työnhakijalle">Lue lisää</a></article>
+<article class="pk-step" data-s="2"><small>3 / 5</small><h3>Työpaikan löytäminen</h3><p>Työpaikat-näkymässä valitset järjestyksen Sinulle suositellut tai Lähellä. Listan rivillä näkyy sopivuus prosentteina tai etäisyys. Avatussa ilmoituksessa tutka näyttää oman arviosi ja paikan vaatimuksen.</p><a class="pk-lue" href="/hallatalent/sopivuustutka/" aria-label="Lue lisää: Sopivuustutka">Lue lisää</a></article>
+<article class="pk-step" data-s="3"><small>4 / 5</small><h3>Hakemus</h3><p>Ilmoituksen vaatimukset on jaettu ryhmiin Kortit, Taidot ja Kokemus. Pakollinen tarkoittaa, että työnantaja edellyttää kohtaa tehtävässä, ja Eduksi, että siitä on hyötyä. Haet tehtävää ilmoituksen painikkeesta Hae tehtävää.</p><a class="pk-lue" href="/hallatalent/oppaat/patevyyskortit-tyonhaussa/" aria-label="Lue lisää: Pätevyyskortit työnhaussa">Lue lisää</a></article>
+<article class="pk-step" data-s="4"><small>5 / 5</small><h3>Haastattelu ja tulos</h3><p>Hakemukset-näkymässä näet hakemuksesi tilan: Vastaanotettu, Käsittelyssä tai Haastattelu sovittu. Kun työnantaja ilmoittaa päätöksen, tilaksi vaihtuu Päätös ilmoitettu.</p><a class="pk-lue" href="/hallatalent/tyonhakijalle/" aria-label="Lue lisää: Työnhakijalle">Lue lisää</a></article>
+</div>
+<div class="pk-devices ht-laite" role="img" aria-label="Hakijan näkymä, video"><div class="talent-puhelin"><div class="talent-puhelin-kehys"><span class="talent-puhelin-saari"></span><div class="talent-puhelin-ruutu"><img src="media/hallatalent_puhelin_hakija_v2_poster.jpg" alt="" width="780" height="1688" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="780" height="1688" poster="media/hallatalent_puhelin_hakija_v2_poster.jpg"><source src="media/hallatalent_puhelin_hakija_v2.webm" type="video/webm"><source src="media/hallatalent_puhelin_hakija_v2.mp4" type="video/mp4"></video></div></div></div></div>
+</div>
+<nav class="pk-dots" aria-label="Hakijan polku"><ol><li><button type="button" class="pk-dot on" data-s="0" aria-label="Profiili ja taidot" aria-current="step"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Profiili ja taidot</span></button></li><li><button type="button" class="pk-dot" data-s="1" aria-label="Kehity"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Kehity</span></button></li><li><button type="button" class="pk-dot" data-s="2" aria-label="Työpaikan löytäminen"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Työpaikan löytäminen</span></button></li><li><button type="button" class="pk-dot" data-s="3" aria-label="Hakemus"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Hakemus</span></button></li><li><button type="button" class="pk-dot" data-s="4" aria-label="Haastattelu ja tulos"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Haastattelu ja tulos</span></button></li></ol></nav>
+</div></div></div>
+<div class="wrap pk-static">
+<div class="pk-sdev ht-laite-staattinen" role="img" aria-label="Hakijan näkymä, video"><div class="talent-puhelin"><div class="talent-puhelin-kehys"><span class="talent-puhelin-saari"></span><div class="talent-puhelin-ruutu"><img src="media/hallatalent_puhelin_hakija_v2_poster.jpg" alt="" width="780" height="1688" decoding="async" loading="lazy"></div></div></div></div>
+<ol><li><article class="pk-step"><small>1 / 5</small><h3>Profiili ja taidot</h3><p>Arvioit osaamisesi neljässä ryhmässä: Yhteistyö, Ajattelu, Ammattitaidot ja Valmiudet. Kortit merkitset Kyllä tai Ei. Arvioistasi muodostuu oma tutkasi.</p><a class="pk-lue" href="/hallatalent/kortit-ja-patevyydet/" aria-label="Lue lisää: Kortit ja pätevyydet">Lue lisää</a></article></li><li><article class="pk-step"><small>2 / 5</small><h3>Kehity</h3><p>Kehity on oma askeleensa, jonka voit avata milloin haluat, myös hakemisen jälkeen. Siinä oma tutkasi ja kehitysvinkit ovat samassa kortissa. Vahvuudet-näkymä kertoo, miksi arviosi nousi ja milloin.</p><a class="pk-lue" href="/hallatalent/tyonhakijalle/" aria-label="Lue lisää: Työnhakijalle">Lue lisää</a></article></li><li><article class="pk-step"><small>3 / 5</small><h3>Työpaikan löytäminen</h3><p>Työpaikat-näkymässä valitset järjestyksen Sinulle suositellut tai Lähellä. Listan rivillä näkyy sopivuus prosentteina tai etäisyys. Avatussa ilmoituksessa tutka näyttää oman arviosi ja paikan vaatimuksen.</p><a class="pk-lue" href="/hallatalent/sopivuustutka/" aria-label="Lue lisää: Sopivuustutka">Lue lisää</a></article></li><li><article class="pk-step"><small>4 / 5</small><h3>Hakemus</h3><p>Ilmoituksen vaatimukset on jaettu ryhmiin Kortit, Taidot ja Kokemus. Pakollinen tarkoittaa, että työnantaja edellyttää kohtaa tehtävässä, ja Eduksi, että siitä on hyötyä. Haet tehtävää ilmoituksen painikkeesta Hae tehtävää.</p><a class="pk-lue" href="/hallatalent/oppaat/patevyyskortit-tyonhaussa/" aria-label="Lue lisää: Pätevyyskortit työnhaussa">Lue lisää</a></article></li><li><article class="pk-step"><small>5 / 5</small><h3>Haastattelu ja tulos</h3><p>Hakemukset-näkymässä näet hakemuksesi tilan: Vastaanotettu, Käsittelyssä tai Haastattelu sovittu. Kun työnantaja ilmoittaa päätöksen, tilaksi vaihtuu Päätös ilmoitettu.</p><a class="pk-lue" href="/hallatalent/tyonhakijalle/" aria-label="Lue lisää: Työnhakijalle">Lue lisää</a></article></li></ol>
+</div>
+</section>
+
+<section class="pk ht-polku" id="rekrytoijan-polku" data-malli="pk-v3r" aria-labelledby="rekrytoijan-polku-otsikko">
+<div class="wrap pk-head"><span class="eyebrow">Rekrytoija</span><h2 class="title" id="rekrytoijan-polku-otsikko">Rekrytoijan polku</h2><p class="pk-johdanto">Rekrytoija vie tehtävän vaatimuslistasta valintaan viidessä vaiheessa.</p></div>
+<div class="pk-anim"><div class="pk-track"><div class="pk-stage">
+<div class="pk-bg" aria-hidden="true"></div>
+<div class="wrap pk-grid">
+<div class="pk-texts">
+<article class="pk-step" data-s="0"><small>1 / 5</small><h3>Uusi rekrytointi ja vaatimuslista</h3><p>Uusi rekrytointi alkaa tehtävän tiedoista ja vaatimuslistasta. Vaatimukset kootaan ryhmiin Kortit, Taidot ja Kokemus. Jokaiselle kohdalle valitaan taso Pakollinen tai Eduksi.</p><a class="pk-lue" href="/hallatalent/vaatimuslista/" aria-label="Lue lisää: Vaatimuslistan rakentaminen">Lue lisää</a></article>
+<article class="pk-step" data-s="1"><small>2 / 5</small><h3>Julkaisu</h3><p>Rekrytointi tallentuu ensin luonnoksena. Kun avaat haun, tehtävä tulee näkyviin yrityksen urasivulle, ja hakija voi hakea sitä suoraan sieltä.</p><a class="pk-lue" href="/hallatalent/urasivu/" aria-label="Lue lisää: Yrityksen urasivu">Lue lisää</a></article>
+<article class="pk-step" data-s="2"><small>3 / 5</small><h3>Hakemusten seuranta Hakijataulussa</h3><p>Hakijataulu kokoaa tehtävän hakemukset yhteen näkymään, ja voit suodattaa niitä hakemustilan mukaan. Hakijakortilla näet hakemuksen sekä hakijan arvion ja tehtävän vaatimuksen samassa tutkassa.</p><a class="pk-lue" href="/hallatalent/hakijataulu/" aria-label="Lue lisää: Hakijataulu">Lue lisää</a></article>
+<article class="pk-step" data-s="3"><small>4 / 5</small><h3>Siirto vaiheesta toiseen</h3><p>Hakemus etenee vaiheissa Uudet, Esikarsinta, Haastattelu, Tarjous ja Palkattu. Siirrät hakemuksen seuraavaan vaiheeseen hakijataulussa, ja hakija näkee oman tilansa Hakemukset-näkymässä.</p><a class="pk-lue" href="/hallatalent/esihenkilolle/" aria-label="Lue lisää: Esihenkilölle">Lue lisää</a></article>
+<article class="pk-step" data-s="4"><small>5 / 5</small><h3>Valinta</h3><p>Valinnasta kirjataan päätös ja sisäinen peruste. Valittu hakija siirtyy vaiheeseen Palkattu. Kun ilmoitat päätöksen, se näkyy hakijalle.</p><a class="pk-lue" href="/hallatalent/tyonantajalle/" aria-label="Lue lisää: Työnantajalle">Lue lisää</a></article>
+</div>
+<div class="pk-devices ht-laite" role="img" aria-label="Rekrytoijan näkymä, video"><div class="vaaka-kehys"><div class="vaaka-kansi"><div class="vaaka-ruutu"><img src="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg" alt="" width="1600" height="940" decoding="async"><video autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback width="1600" height="940" poster="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg"><source src="media/hallatalent_screenrecord_ville_logo_v2b.webm" type="video/webm"><source src="media/hallatalent_screenrecord_ville_logo_v2b.mp4" type="video/mp4"></video></div></div><div class="vaaka-jalka"></div></div></div>
+</div>
+<nav class="pk-dots" aria-label="Rekrytoijan polku"><ol><li><button type="button" class="pk-dot on" data-s="0" aria-label="Uusi rekrytointi ja vaatimuslista" aria-current="step"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Uusi rekrytointi ja vaatimuslista</span></button></li><li><button type="button" class="pk-dot" data-s="1" aria-label="Julkaisu"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Julkaisu</span></button></li><li><button type="button" class="pk-dot" data-s="2" aria-label="Hakemusten seuranta Hakijataulussa"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Hakemusten seuranta Hakijataulussa</span></button></li><li><button type="button" class="pk-dot" data-s="3" aria-label="Siirto vaiheesta toiseen"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Siirto vaiheesta toiseen</span></button></li><li><button type="button" class="pk-dot" data-s="4" aria-label="Valinta"><span class="pk-dot-i" aria-hidden="true"></span><span class="pk-dot-tip" aria-hidden="true">Valinta</span></button></li></ol></nav>
+</div></div></div>
+<div class="wrap pk-static">
+<div class="pk-sdev ht-laite-staattinen" role="img" aria-label="Rekrytoijan näkymä, video"><div class="vaaka-kehys"><div class="vaaka-kansi"><div class="vaaka-ruutu"><img src="media/hallatalent_screenrecord_ville_logo_v2b_poster.jpg" alt="" width="1600" height="940" decoding="async" loading="lazy"></div></div><div class="vaaka-jalka"></div></div></div>
+<ol><li><article class="pk-step"><small>1 / 5</small><h3>Uusi rekrytointi ja vaatimuslista</h3><p>Uusi rekrytointi alkaa tehtävän tiedoista ja vaatimuslistasta. Vaatimukset kootaan ryhmiin Kortit, Taidot ja Kokemus. Jokaiselle kohdalle valitaan taso Pakollinen tai Eduksi.</p><a class="pk-lue" href="/hallatalent/vaatimuslista/" aria-label="Lue lisää: Vaatimuslistan rakentaminen">Lue lisää</a></article></li><li><article class="pk-step"><small>2 / 5</small><h3>Julkaisu</h3><p>Rekrytointi tallentuu ensin luonnoksena. Kun avaat haun, tehtävä tulee näkyviin yrityksen urasivulle, ja hakija voi hakea sitä suoraan sieltä.</p><a class="pk-lue" href="/hallatalent/urasivu/" aria-label="Lue lisää: Yrityksen urasivu">Lue lisää</a></article></li><li><article class="pk-step"><small>3 / 5</small><h3>Hakemusten seuranta Hakijataulussa</h3><p>Hakijataulu kokoaa tehtävän hakemukset yhteen näkymään, ja voit suodattaa niitä hakemustilan mukaan. Hakijakortilla näet hakemuksen sekä hakijan arvion ja tehtävän vaatimuksen samassa tutkassa.</p><a class="pk-lue" href="/hallatalent/hakijataulu/" aria-label="Lue lisää: Hakijataulu">Lue lisää</a></article></li><li><article class="pk-step"><small>4 / 5</small><h3>Siirto vaiheesta toiseen</h3><p>Hakemus etenee vaiheissa Uudet, Esikarsinta, Haastattelu, Tarjous ja Palkattu. Siirrät hakemuksen seuraavaan vaiheeseen hakijataulussa, ja hakija näkee oman tilansa Hakemukset-näkymässä.</p><a class="pk-lue" href="/hallatalent/esihenkilolle/" aria-label="Lue lisää: Esihenkilölle">Lue lisää</a></article></li><li><article class="pk-step"><small>5 / 5</small><h3>Valinta</h3><p>Valinnasta kirjataan päätös ja sisäinen peruste. Valittu hakija siirtyy vaiheeseen Palkattu. Kun ilmoitat päätöksen, se näkyy hakijalle.</p><a class="pk-lue" href="/hallatalent/tyonantajalle/" aria-label="Lue lisää: Työnantajalle">Lue lisää</a></article></li></ol>
+</div>
+</section>
+
+<section class="ht-kohtaavat" id="kohtaavat-polut" aria-labelledby="kohtaavat-polut-otsikko">
+  <div class="wrap">
+    <span class="eyebrow">Miten toimii</span>
+    <h2 id="kohtaavat-polut-otsikko">Kaksi polkua, yksi rekrytointi</h2>
+    <p class="ht-kohtaavat-johdanto">Hakija etenee vasemmalla ja rekrytoija oikealla. Polut kohtaavat, kun hakemus on vaiheessa Palkattu.</p>
+    <figure class="vp vp-polut" role="group" aria-label="Hakijan ja rekrytoijan polut kohtaavat"><svg class="vp-svg vp-desk" viewBox="0 -2 1122 680" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><text x="96" y="16" class="vp-nro">HAKIJA</text><text x="1026" y="16" text-anchor="end" class="vp-nro">REKRYTOIJA</text><path class="vp-viiva" pathLength="1" d="M232,120 V148" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M890,120 V148" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M232,232 V260" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M890,232 V260" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M232,344 V372" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M890,344 V372" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M232,456 V484" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M890,456 V484" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva vp-paluu" pathLength="1" d="M232,568 V666 Q232,678 244,678 H411" fill="none" stroke="#0B2A5B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva vp-paluu" pathLength="1" d="M890,568 V666 Q890,678 878,678 H711" fill="none" stroke="#1B5596" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g class="vp-kortti"><rect x="96" y="36" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="352" y="60" text-anchor="end" class="vp-nro">01</text><text x="114" y="68" class="vp-otsikko" style="font-size:18px">Profiili ja taidot</text><text x="114" y="92" class="vp-kuvaus" style="font-size:14px">Oma tutka neljässä ryhmässä</text></g><g class="vp-kortti"><rect x="754" y="36" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="1010" y="60" text-anchor="end" class="vp-nro">01</text><text x="772" y="68" class="vp-otsikko" style="font-size:18px">Uusi rekrytointi</text><text x="772" y="92" class="vp-kuvaus" style="font-size:14px">Kortit, Taidot ja Kokemus</text></g><g class="vp-kortti"><rect x="96" y="148" width="272" height="84" rx="14" fill="#fff" stroke="#1B5596" stroke-width="1.5" stroke-dasharray="6 4"/><text x="352" y="172" text-anchor="end" class="vp-nro">02</text><text x="114" y="180" class="vp-otsikko" style="font-size:18px">Kehity</text><text x="114" y="204" class="vp-kuvaus" style="font-size:14px">Oma askel, milloin haluat</text></g><g class="vp-kortti"><rect x="754" y="148" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="1010" y="172" text-anchor="end" class="vp-nro">02</text><text x="772" y="180" class="vp-otsikko" style="font-size:18px">Julkaisu</text><text x="772" y="204" class="vp-kuvaus" style="font-size:14px">Luonnoksesta urasivulle</text></g><g class="vp-kortti"><rect x="96" y="260" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="352" y="284" text-anchor="end" class="vp-nro">03</text><text x="114" y="292" class="vp-otsikko" style="font-size:18px">Työpaikan löytäminen</text><text x="114" y="316" class="vp-kuvaus" style="font-size:14px">Suositellut ja lähellä</text></g><g class="vp-kortti"><rect x="754" y="260" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="1010" y="284" text-anchor="end" class="vp-nro">03</text><text x="772" y="292" class="vp-otsikko" style="font-size:18px">Hakemusten seuranta</text><text x="772" y="316" class="vp-kuvaus" style="font-size:14px">Hakijataulu</text></g><g class="vp-kortti"><rect x="96" y="372" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="352" y="396" text-anchor="end" class="vp-nro">04</text><text x="114" y="404" class="vp-otsikko" style="font-size:18px">Hakemus</text><text x="114" y="428" class="vp-kuvaus" style="font-size:14px">Pakollinen ja Eduksi</text></g><g class="vp-kortti"><rect x="754" y="372" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="1010" y="396" text-anchor="end" class="vp-nro">04</text><text x="772" y="404" class="vp-otsikko" style="font-size:18px">Siirto vaiheesta toiseen</text><text x="772" y="428" class="vp-kuvaus" style="font-size:14px">Uudet, Esikarsinta ja muut</text></g><g class="vp-kortti"><rect x="96" y="484" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="352" y="508" text-anchor="end" class="vp-nro">05</text><text x="114" y="516" class="vp-otsikko" style="font-size:18px">Haastattelu ja tulos</text><text x="114" y="540" class="vp-kuvaus" style="font-size:14px">Hakemuksen tila</text></g><g class="vp-kortti"><rect x="754" y="484" width="272" height="84" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="1010" y="508" text-anchor="end" class="vp-nro">05</text><text x="772" y="516" class="vp-otsikko" style="font-size:18px">Valinta</text><text x="772" y="540" class="vp-kuvaus" style="font-size:14px">Päätös ja peruste</text></g><g class="vp-kortti"><rect x="411" y="632" width="300" height="92" rx="14" fill="#fff" stroke="#0B2A5B" stroke-width="2"/><text x="429" y="672" class="vp-otsikko" style="font-size:20px">Rekrytointi onnistunut</text><text x="429" y="698" class="vp-kuvaus" style="font-size:15px">Hakemus on vaiheessa Palkattu</text></g></svg><svg class="vp-svg vp-mob" viewBox="0 -2 360 718" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><text x="0" y="14" class="vp-nro">HAKIJA</text><text x="360" y="14" text-anchor="end" class="vp-nro">REKRYTOIJA</text><path class="vp-viiva" pathLength="1" d="M82,122 V146" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M278,122 V146" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M82,238 V262" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M278,238 V262" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M82,354 V378" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M278,354 V378" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M82,470 V494" fill="none" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva" pathLength="1" d="M278,470 V494" fill="none" stroke="#1B5596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva vp-paluu" pathLength="1" d="M82,586 V630" fill="none" stroke="#0B2A5B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="vp-viiva vp-paluu" pathLength="1" d="M278,586 V630" fill="none" stroke="#1B5596" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g class="vp-kortti"><rect x="0" y="30" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="148" y="54" text-anchor="end" class="vp-nro">01</text><text x="18" y="62" class="vp-otsikko" style="font-size:15px">Profiili ja</text><text x="18" y="81" class="vp-otsikko" style="font-size:15px">taidot</text></g><g class="vp-kortti"><rect x="196" y="30" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="344" y="54" text-anchor="end" class="vp-nro">01</text><text x="214" y="62" class="vp-otsikko" style="font-size:15px">Uusi</text><text x="214" y="81" class="vp-otsikko" style="font-size:15px">rekrytointi</text></g><g class="vp-kortti"><rect x="0" y="146" width="164" height="92" rx="14" fill="#fff" stroke="#1B5596" stroke-width="1.5" stroke-dasharray="6 4"/><text x="148" y="170" text-anchor="end" class="vp-nro">02</text><text x="18" y="178" class="vp-otsikko" style="font-size:15px">Kehity</text><text x="18" y="199" class="vp-kuvaus" style="font-size:13px">oma askel</text></g><g class="vp-kortti"><rect x="196" y="146" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="344" y="170" text-anchor="end" class="vp-nro">02</text><text x="214" y="178" class="vp-otsikko" style="font-size:15px">Julkaisu</text></g><g class="vp-kortti"><rect x="0" y="262" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="148" y="286" text-anchor="end" class="vp-nro">03</text><text x="18" y="294" class="vp-otsikko" style="font-size:15px">Työpaikan</text><text x="18" y="313" class="vp-otsikko" style="font-size:15px">löytäminen</text></g><g class="vp-kortti"><rect x="196" y="262" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="344" y="286" text-anchor="end" class="vp-nro">03</text><text x="214" y="294" class="vp-otsikko" style="font-size:15px">Hakemusten</text><text x="214" y="313" class="vp-otsikko" style="font-size:15px">seuranta</text></g><g class="vp-kortti"><rect x="0" y="378" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="148" y="402" text-anchor="end" class="vp-nro">04</text><text x="18" y="410" class="vp-otsikko" style="font-size:15px">Hakemus</text></g><g class="vp-kortti"><rect x="196" y="378" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="344" y="402" text-anchor="end" class="vp-nro">04</text><text x="214" y="410" class="vp-otsikko" style="font-size:15px">Siirto</text><text x="214" y="429" class="vp-otsikko" style="font-size:15px">vaiheesta</text><text x="214" y="448" class="vp-otsikko" style="font-size:15px">toiseen</text></g><g class="vp-kortti"><rect x="0" y="494" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="148" y="518" text-anchor="end" class="vp-nro">05</text><text x="18" y="526" class="vp-otsikko" style="font-size:15px">Haastattelu</text><text x="18" y="545" class="vp-otsikko" style="font-size:15px">ja tulos</text></g><g class="vp-kortti"><rect x="196" y="494" width="164" height="92" rx="14" fill="#fff" stroke="#C9D8EA" stroke-width="1.5"/><text x="344" y="518" text-anchor="end" class="vp-nro">05</text><text x="214" y="526" class="vp-otsikko" style="font-size:15px">Valinta</text></g><g class="vp-kortti"><rect x="40" y="630" width="280" height="84" rx="14" fill="#fff" stroke="#0B2A5B" stroke-width="2"/><text x="58" y="662" class="vp-otsikko" style="font-size:17px">Rekrytointi onnistunut</text><text x="58" y="685" class="vp-kuvaus" style="font-size:13px">Hakemus on vaiheessa Palkattu</text></g></svg><div class="vp-sr"><p>Hakijan polku:</p><ol><li>Profiili ja taidot</li><li>Kehity</li><li>Työpaikan löytäminen</li><li>Hakemus</li><li>Haastattelu ja tulos</li></ol><p>Rekrytoijan polku:</p><ol><li>Uusi rekrytointi</li><li>Julkaisu</li><li>Hakemusten seuranta</li><li>Siirto vaiheesta toiseen</li><li>Valinta</li></ol><p>Polut kohtaavat, kun rekrytointi onnistuu ja hakemus on vaiheessa Palkattu.</p></div></figure>
+  </div>
+</section>
+
+{% include talent-hakemisto.html %}
 
 <div class="v5-vyohyke hl5-ala ht5-ala" aria-hidden="true">
   <div class="v5-kehys">
@@ -1169,10 +1105,11 @@ nav.topnav a.nav-cta:hover{background:rgba(124,192,255,.14);color:#FFFFFF}
 </script>
 
 <script src="/shared/hallabit-aalto_v4.js" defer></script>
+<script src="/hallatalent/shared/hallatalent-polut_v1.js"></script>
 
 <script>
-/* Näkymät v1: videon käynnistys. Pohja index_laitteet_v2b.html rivin 786 skripti, valitsin #kaksi-nakymaa video. ajo4: soi-luokka myös playing- ja timeupdate-tapahtumasta. */
-(function(){var vs=[].slice.call(document.querySelectorAll('#kaksi-nakymaa video'));if(!vs.length)return;var mq=matchMedia('(prefers-reduced-motion: reduce)'),nak=[];function aja(i){var v=vs[i];if(nak[i]&&!mq.matches&&!document.hidden){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!v.paused){v.pause()}}vs.forEach(function(v){function merkitseSoi(){if(v.parentNode)v.parentNode.classList.add('soi')}v.addEventListener('loadeddata',merkitseSoi);v.addEventListener('playing',merkitseSoi);v.addEventListener('timeupdate',merkitseSoi);v.addEventListener('error',function(){if(v.readyState>=2){merkitseSoi();return}if(v.parentNode)v.parentNode.classList.remove('soi')},true)});function kaikki(){vs.forEach(function(v,i){aja(i)})}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=vs.indexOf(e.target);nak[i]=e.isIntersecting;aja(i)})},{rootMargin:'50% 0px'});vs.forEach(function(v){io.observe(v)})}else{vs.forEach(function(v,i){nak[i]=true});kaikki()}if(mq.addEventListener)mq.addEventListener('change',kaikki);else if(mq.addListener)mq.addListener(kaikki);document.addEventListener('visibilitychange',kaikki)})();
+/* Näkymät v1: videon käynnistys. Pohja index_laitteet_v2b.html rivin 786 skripti. Roolipolut v1: valitsin .ht-polku video (ennen #kaksi-nakymaa video). ajo4: soi-luokka myös playing- ja timeupdate-tapahtumasta. */
+(function(){var vs=[].slice.call(document.querySelectorAll('.ht-polku video'));if(!vs.length)return;var mq=matchMedia('(prefers-reduced-motion: reduce)'),nak=[];function aja(i){var v=vs[i];if(nak[i]&&!mq.matches&&!document.hidden){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!v.paused){v.pause()}}vs.forEach(function(v){function merkitseSoi(){if(v.parentNode)v.parentNode.classList.add('soi')}v.addEventListener('loadeddata',merkitseSoi);v.addEventListener('playing',merkitseSoi);v.addEventListener('timeupdate',merkitseSoi);v.addEventListener('error',function(){if(v.readyState>=2){merkitseSoi();return}if(v.parentNode)v.parentNode.classList.remove('soi')},true)});function kaikki(){vs.forEach(function(v,i){aja(i)})}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=vs.indexOf(e.target);nak[i]=e.isIntersecting;aja(i)})},{rootMargin:'50% 0px'});vs.forEach(function(v){io.observe(v)})}else{vs.forEach(function(v,i){nak[i]=true});kaikki()}if(mq.addEventListener)mq.addEventListener('change',kaikki);else if(mq.addListener)mq.addListener(kaikki);document.addEventListener('visibilitychange',kaikki)})();
 </script>
 </body>
 </html>
