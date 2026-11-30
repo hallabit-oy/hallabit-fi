@@ -80,7 +80,7 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
     uk.setAttribute('aria-hidden', 'true');
     kangas.parentNode.insertBefore(uk, kangas.nextSibling);
     this.cu = uk; this.ctxU = uk.getContext('2d'); this.utuT = -1;
-    this.W = 0; this.H = 0; this.tasot = []; this.nakyy = true; this.kaynnissa = false;
+    this.W = 0; this.H = 0; this.dpr = 0; this.tasot = []; this.nakyy = true; this.kaynnissa = false;
     this.Wv = 0; this.ox = 0; /* v5: vyöhykkeen leveys ja kankaan vasen reuna vyöhykkeessä */
     /* v7c: vyöhykekohtainen utuväri ja siemen */
     this.utu = ['rgb(214,231,248)', 'rgb(230,239,250)', 'rgb(238,244,251)'];
@@ -102,9 +102,12 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
     /* v5: sarakkeet ja siemen koko vyöhykkeen leveydestä kuten v4:ssä */
     var vr = this.c.parentNode.getBoundingClientRect();
     var Wv = Math.max(W, Math.round(vr.width)), ox = Math.round(rect.left - vr.left);
-    if (W === this.W && H === this.H && Wv === this.Wv && ox === this.ox) return false;
-    this.W = W; this.H = H; this.Wv = Wv; this.ox = ox;
+    /* Zoomin aikana (visualViewport.scale !== 1) ei mitata: getBoundingClientRect voi olla visuaalisessa
+       koordinaatistossa. Kun mittakaava palaa yhteen, rakenna ajetaan uudelleen (alla zoomista). */
+    if (window.visualViewport && Math.abs(window.visualViewport.scale - 1) > 0.02) return false;
     var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    if (W === this.W && H === this.H && Wv === this.Wv && ox === this.ox && dpr === this.dpr) return false;
+    this.W = W; this.H = H; this.Wv = Wv; this.ox = ox; this.dpr = dpr;
     this.c.width = Math.round(W * dpr); this.c.height = Math.round(H * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     this.cs.width = this.c.width; this.cs.height = this.c.height;
@@ -253,12 +256,24 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
   var sateet = [];
   for (var i = 0; i < kankaat.length; i++) { var s = new Sade(kankaat[i]); s.rakenna(); sateet.push(s); }
   function kaikki() { for (var i = 0; i < sateet.length; i++) sateet[i].paivita(); }
+  function sadeUudelleen() {
+    for (var i = 0; i < sateet.length; i++) if (sateet[i].rakenna() && !sateet[i].kaynnissa) sateet[i].paivita();
+  }
   if ('ResizeObserver' in window) {
-    var ro = new ResizeObserver(function () {
-      for (var i = 0; i < sateet.length; i++) if (sateet[i].rakenna() && !sateet[i].kaynnissa) sateet[i].paivita();
-    });
+    var ro = new ResizeObserver(sadeUudelleen);
     for (i = 0; i < sateet.length; i++) { ro.observe(sateet[i].c); ro.observe(sateet[i].c.parentNode); } /* v5: myös vyöhyke, koska kankaan leveys voi pysyä samana */
   }
+  /* Zoom ja devicePixelRatio: ResizeObserver ei laukea, jos kankaan CSS-koko pysyy samana mutta tarkkuus muuttuu
+     (selaimen zoom tai Emulation). Pinch-zoomissa mittakaavan paluu 1:een laskee kankaat uudelleen. */
+  var zoomT = 0;
+  function zoomista() {
+    zoomT = 0;
+    if (window.visualViewport && Math.abs(window.visualViewport.scale - 1) > 0.02) return;
+    sadeUudelleen();
+  }
+  function zoomReq() { clearTimeout(zoomT); zoomT = setTimeout(zoomista, 120); }
+  window.addEventListener('resize', zoomReq);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', zoomReq);
   /* v7c: IntersectionObserver on nyt jokaisella Sade-oliolla omansa (konstruktorissa). */
   document.addEventListener('visibilitychange', kaikki);
   if (mq) { if (mq.addEventListener) mq.addEventListener('change', kaikki); else if (mq.addListener) mq.addListener(kaikki); }

@@ -2,6 +2,11 @@
    hakijan ja rekrytoijan viivat vuorotellen ylhäältä alas, paluuviivat ja kohtaaminen viimeisenä. Viiveet ja kestot asettaa hallatalent-kohtaavat_v1.js.
    Kohtaamisen jälkeen Rekrytointi onnistunut -laatikon takaa nousee kerran hento ilotulitus ja serpentiinit (2,5 ja 3 s välillä). Värit sivun omat. */
 .ht-kohtaavat .vp.anim.nakyy .vp-viiva{transition:stroke-dashoffset var(--vp-kesto,1200ms) cubic-bezier(.45,0,.25,1) var(--vp-viive,0ms)}
+/* Nuolenkärjen häivytys samaan suhteeseen kuin hallabit.fi #yhteys: kärki alkaa 100 ms ennen viivan loppua ja kestää 250 ms.
+   Viive tulee skriptin muuttujasta --vp-karki-viive (viivan --vp-viive + --vp-kesto miinus 100 ms).
+   Tarkempi valitsin kumoaa polut-css:n kiinteän 1,4 s viiveen paluukärjille. */
+.ht-kohtaavat .vp.anim.nakyy .vp-karki{transition:opacity var(--vp-karki-kesto,250ms) var(--vp-karki-viive,0ms)}
+.ht-kohtaavat .vp.anim.nakyy .vp-paluu.vp-karki{transition-delay:var(--vp-karki-viive,0ms);transition-duration:var(--vp-karki-kesto,250ms)}
 .vp-ilo{pointer-events:none}
 .vp-ilo .ik,.vp-ilo .ir,.vp-ilo .is{opacity:0;transform-box:fill-box;transform-origin:center}
 .vp.anim.nakyy .vp-ilo .ik{animation:vp-ilo-kipina var(--k) cubic-bezier(.2,.7,.3,1) calc(var(--vp-kohtaaminen,0ms) + var(--a)) both}

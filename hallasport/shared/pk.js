@@ -22,6 +22,8 @@ window.PK_VERSIO='v3r';
       toasts=sec.querySelectorAll('.pk-toast'), prog=sec.querySelectorAll('.pk-dots .pk-dot'),
       labels=[svg.getAttribute('data-l0'),svg.getAttribute('data-l1'),svg.getAttribute('data-l2'),svg.getAttribute('data-l3')];
   var D=null, G=null, active=false, raf=0, ps=0, lastStep=-1, st={};
+  var zoomDirty=false, lastDpr=window.devicePixelRatio||1, zoomT=0;
+  function pinchOn(){var vv=window.visualViewport; return !!(vv&&Math.abs(vv.scale-1)>0.02);}
   sec._pk=st;
   function cl(x){return x<0?0:x>1?1:x}
   function seg(p,a,b){return cl((p-a)/(b-a))}
@@ -91,7 +93,10 @@ window.PK_VERSIO='v3r';
     for(var i=0;i<4;i++)o.b[i]=L(A.b[i],B.b[i],t); return o}
   /* Radan paikka ja pituus dokumentissa (px). Luetaan vain latauksessa, leveyden muutoksessa, isossa korkeuden
      muutoksessa (kääntö) ja kun sivun sisältö muuttaa korkeuttaan. iOS:n osoitepalkin heilahdus ei muuta näitä. */
-  function geo(){var y=window.pageYOffset||document.documentElement.scrollTop||0, r=track.getBoundingClientRect();
+  function geo(){
+    /* Pinch-zoomin aikana ei tallenneta paikkaa: getBoundingClientRect voi olla visuaalisessa koordinaatistossa. */
+    if(pinchOn()){zoomDirty=true;return;}
+    var y=window.pageYOffset||document.documentElement.scrollTop||0, r=track.getBoundingClientRect();
     G={top:r.top+y, span:track.offsetHeight-stage.offsetHeight, tH:track.offsetHeight, sH:stage.offsetHeight, w:window.innerWidth, h:window.innerHeight}}
   /* Jos asettelu oikeasti muuttui (rata tai näyttämö eri korkuinen), mitat luetaan heti uudelleen, jotta kulma vastaa
      aina sitä mitä ruudulla on. Osoitepalkki ei muuta svh-mittoja, joten se ei laukaise tätä. */
@@ -183,11 +188,19 @@ window.PK_VERSIO='v3r';
   var pre=[];function predecode(){if(pre.length)return;[].forEach.call(svg.querySelectorAll('image'),function(im){var i=new Image();i.decoding='async';i.src=im.getAttribute('href');pre.push(i);if(i.decode)i.decode().catch(function(){});});}
   function reset(){geo();measure();predecode();req()}
   function onResize(){ /* osoitepalkin heilahdus: vain uusi kuva, mitat pysyvät */
+    if(pinchOn()){zoomDirty=true;return;}
+    var dpr=window.devicePixelRatio||1, dprVaihtui=dpr!==lastDpr; lastDpr=dpr;
+    if(zoomDirty||dprVaihtui){
+      clearTimeout(zoomT);
+      zoomT=setTimeout(function(){zoomDirty=false;reset();},150);
+      return;
+    }
     if(!G||window.innerWidth!==G.w||Math.abs(window.innerHeight-G.h)>160)reset(); else req()}
   geo();measure();
   if('IntersectionObserver' in window){new IntersectionObserver(function(e){active=e[0].isIntersecting; if(active)reset();},{rootMargin:'100px 0px'}).observe(track);}else{active=true;}
   window.addEventListener('scroll',req,{passive:true});
   window.addEventListener('resize',onResize);
+  if(window.visualViewport)window.visualViewport.addEventListener('resize',onResize);
   window.addEventListener('orientationchange',function(){setTimeout(reset,250)});
   window.addEventListener('load',function(){geo();req()});
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){measure();req();});  /* v3y: ilmoitusten leveys oikealla fontilla */

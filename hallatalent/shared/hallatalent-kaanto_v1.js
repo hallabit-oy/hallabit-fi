@@ -9,6 +9,8 @@
   var alue=box.querySelector('.ht-kaanto-alue'), shadow=alue.querySelector('.ht-morph-varjo'), main=osat(alue.querySelector('.ht-morph')), kopio=null;
   var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
   var D=null, G=null, raf=0, st={};
+  var zoomDirty=false, zoomT=0;
+  function pinchOn(){var vv=window.visualViewport; return !!(vv&&Math.abs(vv.scale-1)>0.02);}
   function osat(w){return {w:w, svg:w.querySelectorAll('.ht-morph-svg'), fr:w.querySelector('.ht-morph-kehys'), scr:w.querySelector('.ht-morph-ruutu'), base:w.querySelector('.ht-morph-pohja'),
     cam:w.querySelector('.ht-morph-kamera'), hak:w.querySelector('.ht-morph-hakija'), rek:w.querySelector('.ht-morph-rekry'), kr:w.querySelector('.ht-morph-kaanto')}}
   function cl(x){return x<0?0:x>1?1:x}
@@ -45,7 +47,7 @@
   function mix(A,B,t,k){var o={w:L(A.w,B.w,t),h:L(A.h,B.h,t),r:L(A.r,B.r,t),b:[],cw:L(A.cw,B.cw,k),chh:L(A.chh,B.chh,k),ins:L(A.ins,B.ins,t)};
     for(var i=0;i<4;i++)o.b[i]=L(A.b[i],B.b[i],t); return o}
   /* geo: laatikon paikka dokumentissa (ajo7). Kääntö alkaa, kun laatikon keskikohta on 92 %:n korkeudella näkymästä, ja päättyy 67 %:n korkeudella, joten läppäri on valmis ennen kuin #rekrytoijan-polku-ankkuri laskeutuu. */
-  function geo(){var y=window.pageYOffset||document.documentElement.scrollTop||0, r=alue.getBoundingClientRect(), vh=window.innerHeight;
+  function geo(){if(pinchOn()){zoomDirty=true;return;} var y=window.pageYOffset||document.documentElement.scrollTop||0, r=alue.getBoundingClientRect(), vh=window.innerHeight;
     G={top:r.top+r.height/2+y-vh*.92, span:vh*.25, w:alue.offsetWidth, h:alue.offsetHeight, dH:document.documentElement.scrollHeight}}
   function stale(){return !G||alue.offsetWidth!==G.w||alue.offsetHeight!==G.h||document.documentElement.scrollHeight!==G.dH}
   function scrollPos(){var y=window.scrollY; if(typeof y!=='number'||!isFinite(y))y=window.pageYOffset||0;
@@ -105,10 +107,17 @@
   }
   function req(){if(!raf)raf=requestAnimationFrame(frame)}
   measure(); geo(); frame();
+  function resetMitat(){if(pinchOn()){zoomDirty=true;return;} geo();measure();req();}
+  function onZoomResize(){
+    if(pinchOn()){zoomDirty=true;return;}
+    if(zoomDirty){clearTimeout(zoomT);zoomT=setTimeout(function(){zoomDirty=false;resetMitat();},150);return;}
+    resetMitat();
+  }
   window.addEventListener('scroll',req,{passive:true});
-  window.addEventListener('resize',function(){geo();measure();req()});
-  window.addEventListener('orientationchange',function(){setTimeout(function(){geo();measure();req()},250)});
-  window.addEventListener('load',function(){geo();measure();req()});
+  window.addEventListener('resize',onZoomResize);
+  window.addEventListener('orientationchange',function(){setTimeout(resetMitat,250)});
+  window.addEventListener('load',resetMitat);
+  if(window.visualViewport)window.visualViewport.addEventListener('resize',onZoomResize);
   if('ResizeObserver' in window){var lastBH=0;new ResizeObserver(function(){var h=document.body.offsetHeight; if(h!==lastBH){lastBH=h;geo();measure();req();}}).observe(document.body);}
   if(mq.addEventListener)mq.addEventListener('change',function(){geo();measure();req()});
   window.htKaanto={tila:function(){return st}, geo:function(){geo();return G}, piirra:function(){frame();return st}, D:function(){return D}};

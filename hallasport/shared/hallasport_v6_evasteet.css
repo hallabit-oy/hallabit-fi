@@ -23,3 +23,34 @@ footer.f .f-linkit button.hbs-avaa {
   footer.f .f-linkit button.hbs-avaa:hover { text-decoration-thickness: 2px; }
 }
 footer.f .f-linkit button.hbs-avaa:focus-visible { outline: 2px solid white; outline-offset: 2px; border-radius: 2px; }
+
+/* 30.11.2026: tietokoneella alatunnisteen linkkien riviväli sama kuin vasemmassa
+   sarakkeessa (16 px, rivikorkeus 26 px). Puhelimessa (enintään 600 px) säilyy
+   näkyvä 44 px korkeus (HAL-23). Kosketusalue pysyy 44 px:nä myös tietokoneella
+   päällekkäisen paddingin ja negatiivisen marginin avulla, sama malli kuin
+   hallabit.fi:n f-kosketus-v1:ssä. */
+@media (min-width: 601px) {
+  footer.f { line-height: 26px; }
+  footer.f a,
+  footer.f .f-linkit button.hbs-avaa {
+    box-sizing: border-box;
+    min-height: 44px;
+    line-height: 26px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    margin-top: -9px;
+    margin-bottom: -9px;
+  }
+  footer.f .f-linkit > *:first-child:not(:last-child) {
+    padding-top: 18px;
+    padding-bottom: 0;
+    margin-top: -18px;
+    margin-bottom: 0;
+  }
+  footer.f .f-linkit > *:last-child:not(:first-child) {
+    padding-top: 0;
+    padding-bottom: 18px;
+    margin-top: 0;
+    margin-bottom: -18px;
+  }
+}

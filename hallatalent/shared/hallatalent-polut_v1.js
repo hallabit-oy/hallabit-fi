@@ -9,6 +9,8 @@
   var root=document.documentElement;
   root.classList.add('pk-on');
   var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var zoomDirty=false, zoomT=0;
+  function pinchOn(){var vv=window.visualViewport; return !!(vv&&Math.abs(vv.scale-1)>0.02);}
   function cl(x){return x<0?0:x>1?1:x}
   function seg(p,a,b){return cl((p-a)/(b-a))}
   /* Yläpalkin korkeus näyttämön yläreunaksi. Arvo päivitetään vain kiinnittyvästä palkista. Kapealla palkki on hetken staattinen,
@@ -22,7 +24,7 @@
   var polut=secs.map(function(sec){
     var o={sec:sec, track:sec.querySelector('.pk-track'), stage:sec.querySelector('.pk-stage'),
       steps:sec.querySelectorAll('.pk-texts .pk-step'), prog:sec.querySelectorAll('.pk-dots .pk-dot'), G:null, last:-1};
-    o.geo=function(){var y=window.pageYOffset||document.documentElement.scrollTop||0, r=o.track.getBoundingClientRect();
+    o.geo=function(){if(pinchOn()){zoomDirty=true;return;} var y=window.pageYOffset||document.documentElement.scrollTop||0, r=o.track.getBoundingClientRect();
       o.G={top:r.top+y, span:o.track.offsetHeight-o.stage.offsetHeight, tH:o.track.offsetHeight, sH:o.stage.offsetHeight, w:window.innerWidth, h:window.innerHeight}};
     o.stale=function(){return !o.G||o.track.offsetHeight!==o.G.tH||o.stage.offsetHeight!==o.G.sH};
     o.progress=function(){if(o.stale())o.geo(); if(!(o.G.span>0))return 0; var p=(scrollPos()-o.G.top)/o.G.span; return isFinite(p)?cl(p):0};
@@ -47,13 +49,19 @@
   var raf=0;
   function frame(){raf=0; polut.forEach(function(o){o.frame();});}
   function req(){if(!raf)raf=requestAnimationFrame(frame)}
-  function reset(){palkki(); polut.forEach(function(o){o.geo();}); req();}
+  function reset(){if(pinchOn()){zoomDirty=true;return;} palkki(); polut.forEach(function(o){o.geo();}); req();}
+  function onZoomResize(){
+    if(pinchOn()){zoomDirty=true;return;}
+    if(zoomDirty){clearTimeout(zoomT);zoomT=setTimeout(function(){zoomDirty=false;reset();},150);return;}
+    reset();
+  }
   reset();
   window.addEventListener('scroll',req,{passive:true});
-  window.addEventListener('resize',reset);
+  window.addEventListener('resize',onZoomResize);
   window.addEventListener('orientationchange',function(){setTimeout(reset,250)});
   window.addEventListener('load',reset);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(reset);
+  if(window.visualViewport)window.visualViewport.addEventListener('resize',onZoomResize);
   /* Muutos pk.js:n riviin 194: reset ajetaan seuraavassa ruudussa, jotta tyylimuutos ei osu ResizeObserverin kierrokseen (WebKit). */
   if('ResizeObserver' in window){var lastBH=0;new ResizeObserver(function(){var h=document.body.offsetHeight; if(h!==lastBH){lastBH=h;requestAnimationFrame(reset);}}).observe(document.body);}
   if(mq.addEventListener)mq.addEventListener('change',reset);

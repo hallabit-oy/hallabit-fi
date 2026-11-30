@@ -34,6 +34,17 @@
     layout();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
     if ('ResizeObserver' in window) new ResizeObserver(layout).observe(net); else addEventListener('resize', layout);
+    /* Pinch-zoomin jälkeen solmut lasketaan uudelleen, kun mittakaava palaa yhteen. */
+    if (window.visualViewport) {
+      var nt = 0;
+      window.visualViewport.addEventListener('resize', function () {
+        clearTimeout(nt);
+        nt = setTimeout(function () {
+          if (window.visualViewport && Math.abs(window.visualViewport.scale - 1) > 0.02) return;
+          layout();
+        }, 150);
+      });
+    }
     function open(n) {
       nodes.forEach(function (o) { if (o !== n) close(o); });
       var dw = n._ow - n._w, dx = -dw / 2, pad = 26, left = n._cx - n._ow / 2, right = n._cx + n._ow / 2;

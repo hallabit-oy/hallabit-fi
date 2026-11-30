@@ -2,6 +2,14 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+30.11.2026  Hallabit-2026-11-30-yhdistetyt-korjaukset
+- HallaTalentin kohtaavien polkujen nuolenkärjet tulevat esiin vasta, kun viiva on lähes perillä: kärki alkaa 100 ms ennen viivan loppua ja häivyttyy esiin 250 ms. Koskee suomea ja englantia.
+- HallaTalentin hakijan puhelinvideo ja rekrytoijan läppärivideo looppaavat ilman taukoa: alun ja lopun paikallaanolot on leikattu pois ja videot koodattu uudelleen silmukkaa varten. Videoihin on lisätty preload auto ja webkit-playsinline.
+- Alapalkki: HallaSportin ja HallaTalentin oikean linkkisarakkeen välit ovat samat kuin muilla sivuilla ja kosketusalue pysyy 44 pikselissä. HallaLinkin, HallaSportin ja tietosuojasivun englanninkielinen HallaTalent-linkki vie englanninkieliselle sivulle.
+- HallaSportin hero on täysin paikallaan: kentän zoomi ja merkkien liike on poistettu, ja kentillä näkyy kiinteästi kahdeksan merkkiä. Lisäksi kaikkien sivujen aallot, vieritykset ja polut laskevat sijaintinsa uudelleen, kun sivua zoomataan tai loitonnetaan.
+- Muutetut tiedostot: hallatalent/shared/hallatalent-kohtaavat_v1.css ja .js, hallatalent/index.html, en/hallatalent/index.html, hallatalent/media (kuusi video- ja kansikuvatiedostoa), en/hallalink/index.html, en/hallasport/index.html, en/privacy/index.html, hallasport/shared/hallasport_v6_evasteet.css, hallatalent/shared/hallatalent-palkki_v7f5.css, hallasport/shared/hallasport_v4_hero_liike.css, shared/net.js, shared/hallabit-aalto_v5.js, hallalink/shared/net_v8.js ja pk.js, hallasport/shared/net_v9.js ja pk.js, hallatalent/shared/hallatalent-kaanto_v1.js ja hallatalent-polut_v1.js sekä MUUTOKSET.txt.
+go: Ville 30.11.2026 klo 14.53
+
 30.11.2026  Hallabit-2026-11-30-aalto-v5c2-esisumennus
 - Etusivun ja HallaTalentin aaltojen sumennus on tehty valmiiksi kuviin, joten selain ei laske sumennusta joka ruudulla. Aallot näyttävät samalta ja liikkuvat kuten ennen. Liike pysähtyy, kun aalto ei ole näkyvissä.
 - Koodisade näkyy isolla näytöllä vain sisällön levyisellä alueella keskellä ja häivyttyy pehmeästi sivuja kohti, myös HallaLinkin markkinointisivulla. Puhelimessa ja kapeassa ikkunassa sade on koko levyinen kuten ennen.
