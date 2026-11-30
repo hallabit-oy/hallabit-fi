@@ -2,6 +2,12 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+30.11.2026  Hallabit-2026-11-30-HallaTalent-mobiili-karjet
+- HallaTalentin etusivulla (suomi ja englanti) kohtaavien polkujen nuolenkärjet jäävät puhelimen leveydellä vain viivoihin, jotka tulevat Rekrytointi onnistunut -korttiin.
+- Muut kärjet on poistettu. Ilotulitteiden tila pysyy ennallaan. Leveä näkymä pysyy ennallaan.
+- Muutetut tiedostot: hallatalent/index.html, en/hallatalent/index.html ja MUUTOKSET.txt.
+go: ei vielä
+
 29.11.2026  Hallabit-2026-11-29-HallaTalent-mobiili-ilotulitteet
 - HallaTalentin etusivulla (suomi ja englanti) kohtaavien polkujen alimman Rekrytointi onnistunut -kortin yläpuolelle on lisätty tilaa puhelimen leveydellä, jotta ilotulitteet näkyvät kokonaan eivätkä peity edellisen rivin korttien alle.
 - Polkujen viivoihin on lisätty nuolenkärjet samaan ilmeeseen kuin etusivun yhteysosion kärjet. Kärjet ovat vain mobiilin SVG-kuvassa. Leveä näkymä pysyy ennallaan.
