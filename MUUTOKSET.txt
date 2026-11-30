@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+30.11.2026  Hallabit-2026-11-30-hero-ja-EN-tekstit
+- HallaSportin heron kenttäkuva pysyy paikallaan: ei zoomia eikä skaalausta. Pelimerkit liikkuvat kuten ennen, ja otsikon alalaskut (y, g, p ja j) näkyvät kokonaan.
+- HallaTalentin englanninkielisellä etusivulla kohtaavien polkujen ruutujen tekstit mahtuvat laatikoihin. Kehity-ruudun kuvaus on Your own step, whenever you want, ja rekrytoijan 04-ruudun otsikko on Moving between stages.
+- Puhelimen leveydellä rekrytoijan 04-ruutu on kahdella rivillä kuten muutkin ruudut, ei kolmella.
+- Suomenkielinen HallaTalent-sivu ja yhteiset tyylitiedostot pysyvät ennallaan. Muutetut tiedostot: hallasport/shared/hallasport_v4_hero_liike.css, hallasport/shared/hero-liukuvari_v2.css, en/hallatalent/index.html ja MUUTOKSET.txt.
+go: Ville 30.11.2026 klo 16.16
+
 30.11.2026  Hallabit-2026-11-30-siivous-2
 - HallaSportin kahden tyylitiedoston kommenteista on poistettu vanhentunut luonnosmaininta. Sivujen toimintaan ja ulkoasuun ei tule muutoksia.
 - Tämän tiedoston vanhoista merkinnöistä on poistettu tekijänimet. Asiasisältö ja päivämäärät ovat ennallaan.

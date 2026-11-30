@@ -1,29 +1,31 @@
 /*
 HallaSport v4, HAL-23 27.11.2026. Villen palaute klo 18.42: enemmän liikettä heroon ja välillä valojuova menemään.
-v4 30.11.2026: Ville, ei zoomia, täysin stabiili. Heron ja yläsiirtymän (#v1-alku) kaikki liike pois.
-Kenttä skaalassa 1, merkeistä näkyy kiinteä valikoima 8 kpl (2 per neljä kenttää), muut piilossa.
-Valikoima on sama jakauma kuin nykyisen sivun yhdessä hetkessä (noin 0,8 s, 2-2-2-2, ei päällekkäin).
-Indeksit 0, 10, 28, 39, 47, 56, 69, 81 (nth-of-type 1, 11, 29, 40, 48, 57, 70, 82), sama FI, EN, iso-d ja iso-m.
-Ei animaatiota, ei sisääntuloa. Aallot paikallaan, yläjuova piilossa. Alasiirtymä #v2-loppu ennallaan. go: Ville 30.11.2026 klo 14.53.
+v5b 30.11.2026: Ville, kenttäkuva paikallaan (ei zoomia, ei skaalausta, ei siirtymiä).
+Pelimerkit liikkuvat kuten ennen v4:ää (hs4-merkki, 16 s kierros, näkyvissä noin 13 kerrallaan).
+Yläsiirtymä #v1-alku paikallaan, yläjuova piilossa. Alasiirtymä #v2-loppu ennallaan.
+go: Ville 30.11.2026 klo 15.49.
 */
 
-/* 1. Merkit paikallaan. Oletus piilossa, alla 8 merkin kiinteä valikoima. */
-.iso-nodes .ib,
-.iso-nodes .ibd {
-  animation: none;
-  opacity: 0;
-  transform: none;
-  will-change: transform, opacity;
+/* 1. Kelluvat merkit. Alkuperäinen hs4-merkki. Viiveet tulevat merkkien
+   omasta animation-delay-arvosta, joten kerrallaan näkyy noin 13 merkkiä. */
+.herobg .iso-nodes { --hs4-nousu: 1; }
+@media (max-width: 860px) {
+  .herobg .iso-nodes { --hs4-nousu: 1.6; }
 }
-.iso-nodes > g:nth-of-type(1) .ib,
-.iso-nodes > g:nth-of-type(11) .ib,
-.iso-nodes > g:nth-of-type(29) .ib,
-.iso-nodes > g:nth-of-type(40) .ib,
-.iso-nodes > g:nth-of-type(48) .ib,
-.iso-nodes > g:nth-of-type(57) .ib,
-.iso-nodes > g:nth-of-type(70) .ib,
-.iso-nodes > g:nth-of-type(82) .ib {
-  opacity: 1;
+.iso-nodes .ib {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  will-change: transform, opacity;
+  animation: hs4-merkki 16s cubic-bezier(0.37, 0, 0.63, 1) infinite both;
+}
+@keyframes hs4-merkki {
+  0%   { opacity: 0; transform: translate3d(0, calc(var(--hs4-nousu) * 9px), 0) scale(0.82); }
+  3%   { opacity: 1; transform: translate3d(0, calc(var(--hs4-nousu) * -2px), 0) scale(1.07); }
+  5%   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  9%   { opacity: 1; transform: translate3d(0, calc(var(--hs4-nousu) * -5px), 0) scale(1.04); }
+  13%  { opacity: 1; transform: translate3d(0, calc(var(--hs4-nousu) * -1px), 0) scale(1); }
+  17%  { opacity: 0; transform: translate3d(0, calc(var(--hs4-nousu) * -10px), 0) scale(0.94); }
+  100% { opacity: 0; transform: translate3d(0, calc(var(--hs4-nousu) * -10px), 0) scale(0.94); }
 }
 
 /* 2. Kenttäkuva ja merkkikerros ilman skaalausta. */
@@ -86,7 +88,7 @@ Ei animaatiota, ei sisääntuloa. Aallot paikallaan, yläjuova piilossa. Alasiir
   100%    { opacity: 0;    transform: translate3d(2375px, 0, 0); }
 }
 
-/* 5. Vähennetty liike: sama staattinen tulos, sama 8 merkin valikoima. */
+/* 5. Vähennetty liike: merkkien liike pois, kenttä paikallaan, sama 8 merkin valikoima. */
 @media (prefers-reduced-motion: reduce) {
   .iso-nodes .ib,
   .iso-nodes .ibd,
@@ -102,13 +104,13 @@ Ei animaatiota, ei sisääntuloa. Aallot paikallaan, yläjuova piilossa. Alasiir
   .iso-nodes .ib,
   .iso-nodes .ibd { opacity: 0; transform: none; }
   .iso-nodes > g:nth-of-type(1) .ib,
-.iso-nodes > g:nth-of-type(11) .ib,
-.iso-nodes > g:nth-of-type(29) .ib,
-.iso-nodes > g:nth-of-type(40) .ib,
-.iso-nodes > g:nth-of-type(48) .ib,
-.iso-nodes > g:nth-of-type(57) .ib,
-.iso-nodes > g:nth-of-type(70) .ib,
-.iso-nodes > g:nth-of-type(82) .ib {
+  .iso-nodes > g:nth-of-type(11) .ib,
+  .iso-nodes > g:nth-of-type(29) .ib,
+  .iso-nodes > g:nth-of-type(40) .ib,
+  .iso-nodes > g:nth-of-type(48) .ib,
+  .iso-nodes > g:nth-of-type(57) .ib,
+  .iso-nodes > g:nth-of-type(70) .ib,
+  .iso-nodes > g:nth-of-type(82) .ib {
     opacity: 1;
   }
   .hs4-juova { opacity: 0; }

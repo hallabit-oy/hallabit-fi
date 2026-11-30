@@ -15,6 +15,9 @@ ja AAA normaalille tekstille 7:1.
 
 .hero h1{font-size:clamp(32px,4vw,46px)}
 
-.hero h1 .sp{font-style:normal;background:linear-gradient(100deg,#0B2A5B 0%,#154A8A 55%,#2E6FB5 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:slice;box-decoration-break:clone}
+/* v5b 30.11.2026: y, g, p ja j alaosat näkyviin. background-clip: text leikkasi alalaskut,
+   kun .h1-rivi on display:block ja line-height 1.08. Padding laajentaa leikkauslaatikon,
+   negatiivinen margin pitää asettelun ennallaan. -webkit-box-decoration-break clone, sama kuin standardi. */
+.hero h1 .sp{font-style:normal;background:linear-gradient(100deg,#0B2A5B 0%,#154A8A 55%,#2E6FB5 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;overflow:visible;padding-bottom:.22em;margin-bottom:-.22em}
 
 @media (forced-colors:active){.hero h1 .sp{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
