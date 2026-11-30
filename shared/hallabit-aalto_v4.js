@@ -9,7 +9,7 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
 - v4 (Ville 27.11.2026 klo 22.05): ylä- ja alareunassa merkit tulevat esiin ja liukenevat pehmeästi sumeina.
   Jokainen merkki jaetaan kahdelle kankaalle: terävälle ja sen alla olevalle sumealle (CSS blur).
   Osuus sumealle kasvaa yläreunaa ja alareunan aaltoutua kohti, joten merkki tarkentuu tullessaan ja sumenee lähtiessään.
-- v7c (Kehari 27.11.2026, HAL-26): kaikki canvas.hb4-sade-kankaat alustetaan (querySelectorAll), jokaisella oma
+- v7c (27.11.2026, HAL-26): kaikki canvas.hb4-sade-kankaat alustetaan (querySelectorAll), jokaisella oma
   IntersectionObserver ja oma .hb4-sade-sumea-sisarkangas. Vyöhykekohtaiset asetukset canvas-elementin data-attribuuteista:
   data-utu="r,g,b;r,g,b;r,g,b" (alareunan utuliuku, oletus vaalea #EEF4FB kuten ennen) ja data-siemen (eri sadekuvio).
   prefers-reduced-motion: reduce pysäyttää kaikki vyöhykkeet.

@@ -1,10 +1,10 @@
 /*
-HallaSport v4, HAL-23 27.11.2026 (Kehari). Villen palaute klo 18.42: enemmän liikettä heroon ja välillä valojuova menemään.
+HallaSport v4, HAL-23 27.11.2026. Villen palaute klo 18.42: enemmän liikettä heroon ja välillä valojuova menemään.
 v4 30.11.2026: Ville, ei zoomia, täysin stabiili. Heron ja yläsiirtymän (#v1-alku) kaikki liike pois.
 Kenttä skaalassa 1, merkeistä näkyy kiinteä valikoima 8 kpl (2 per neljä kenttää), muut piilossa.
 Valikoima on sama jakauma kuin nykyisen sivun yhdessä hetkessä (noin 0,8 s, 2-2-2-2, ei päällekkäin).
 Indeksit 0, 10, 28, 39, 47, 56, 69, 81 (nth-of-type 1, 11, 29, 40, 48, 57, 70, 82), sama FI, EN, iso-d ja iso-m.
-Ei animaatiota, ei sisääntuloa. Aallot paikallaan, yläjuova piilossa. Alasiirtymä #v2-loppu ennallaan. go: ei vielä.
+Ei animaatiota, ei sisääntuloa. Aallot paikallaan, yläjuova piilossa. Alasiirtymä #v2-loppu ennallaan. go: Ville 30.11.2026 klo 14.53.
 */
 
 /* 1. Merkit paikallaan. Oletus piilossa, alla 8 merkin kiinteä valikoima. */

@@ -2,6 +2,13 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+30.11.2026  Hallabit-2026-11-30-siivous
+- Kommenttien siivous: bottien nimet ja sisäiset kansiopolut on poistettu koodin ja sivupohjien kommenteista. Kommenttien asiasisältö on ennallaan. Sivujen toimintaan ja ulkoasuun ei tule muutoksia.
+- HallaSportin heron tyylitiedoston kommenttiin on merkitty go 30.11.2026 klo 14.53.
+- Tämän tiedoston kahteen 30.11.2026 merkintään (aalto v5c2 ja HallaTalent mobiili kärjet) on täydennetty go-aika 13.36.
+- Muutetut tiedostot: _data/hallasport_v7_alisivut.yml, _includes/sport-artikkeli.html, hallalink/index.html, en/hallalink/index.html, hallalink/shared/hallalink-aallot_v6b.css, shared/hallabit-aalto_v4.css, shared/hallabit-aalto_v4.js, hallasport/shared/hallasport_v3_tiivistys.css, hallasport/shared/hallasport_v4_hero_liike.css, hallasport/shared/hallasport_v7_alisivu.css, hallasport/shared/hallasport_v7c.css, hallasport/shared/utuaalto_v2.css sekä MUUTOKSET.txt.
+go: Ville 30.11.2026 klo 15.41
+
 30.11.2026  Hallabit-2026-11-30-yhdistetyt-korjaukset
 - HallaTalentin kohtaavien polkujen nuolenkärjet tulevat esiin vasta, kun viiva on lähes perillä: kärki alkaa 100 ms ennen viivan loppua ja häivyttyy esiin 250 ms. Koskee suomea ja englantia.
 - HallaTalentin hakijan puhelinvideo ja rekrytoijan läppärivideo looppaavat ilman taukoa: alun ja lopun paikallaanolot on leikattu pois ja videot koodattu uudelleen silmukkaa varten. Videoihin on lisätty preload auto ja webkit-playsinline.
@@ -15,13 +22,13 @@ go: Ville 30.11.2026 klo 14.53
 - Koodisade näkyy isolla näytöllä vain sisällön levyisellä alueella keskellä ja häivyttyy pehmeästi sivuja kohti, myös HallaLinkin markkinointisivulla. Puhelimessa ja kapeassa ikkunassa sade on koko levyinen kuten ennen.
 - Aaltojen alareunan utu, johon sade liukenee, on edelleen koko levyinen ja liikkuu kuten ennen.
 - Muutetut tiedostot: uudet shared/hallabit-aalto_v5.css, shared/hallabit-aalto_v5.js ja kansio shared/hallabit-aalto_v5/ (30 kuvaa), viittaukset index.html, en/index.html, hallatalent/index.html, en/hallatalent/index.html, hallatalent/tyonantajalle/index.html, hallatalent/toimialat/index.html, hallalink/index.html, en/hallalink/index.html sekä MUUTOKSET.txt.
-go: ei vielä
+go: Ville 30.11.2026 klo 13.36
 
 30.11.2026  Hallabit-2026-11-30-HallaTalent-mobiili-karjet
 - HallaTalentin etusivulla (suomi ja englanti) kohtaavien polkujen nuolenkärjet jäävät puhelimen leveydellä vain viivoihin, jotka tulevat Rekrytointi onnistunut -korttiin.
 - Muut kärjet on poistettu. Ilotulitteiden tila pysyy ennallaan. Leveä näkymä pysyy ennallaan.
 - Muutetut tiedostot: hallatalent/index.html, en/hallatalent/index.html ja MUUTOKSET.txt.
-go: ei vielä
+go: Ville 30.11.2026 klo 13.36
 
 29.11.2026  Hallabit-2026-11-29-HallaTalent-mobiili-ilotulitteet
 - HallaTalentin etusivulla (suomi ja englanti) kohtaavien polkujen alimman Rekrytointi onnistunut -kortin yläpuolelle on lisätty tilaa puhelimen leveydellä, jotta ilotulitteet näkyvät kokonaan eivätkä peity edellisen rivin korttien alle.

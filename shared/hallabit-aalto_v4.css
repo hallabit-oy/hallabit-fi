@@ -60,7 +60,7 @@ prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän 
 /* v4: sumea sisarkangas (JS luo), merkit tarkentuvat yläreunassa ja sumenevat alareunan utuun */
 .hb4-sade-sumea { filter: blur(2.2px); }
 
-/* v7c (Kehari 27.11.2026, HAL-26): kaksi uutta vyöhykettä vaaleasta navyyn (Villen pyyntö klo 23.07).
+/* v7c (27.11.2026, HAL-26): kaksi uutta vyöhykettä vaaleasta navyyn (Villen pyyntö klo 23.07).
    Tausta on hb4-matrixin oma liuku käänteisenä; vaalea pää korjattu naapuriosion tarkkaan väriin painottamalla
    korjausta liukuvärin vaaleusosuudella, joten reunoilla on tasan naapuriosion väri (0 px sauma).
    .hb4-mika-tiimi: #mika #F3F6F5 > #tiimi #0B2A5B, nauhat peilattu vaakasuunnassa (eri muoto kuin hb4-matrix).
