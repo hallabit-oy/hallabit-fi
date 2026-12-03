@@ -1,5 +1,3 @@
-/* v7: kartta on osiossa #piirteet. Toiminta tulee HallaLinkin net_v8.js:sta.
-   Avoimen solmun leveys on HallaLinkin net.css (--ow 260 / core 280), ei v3:n 410 px. */
 #piirteet .net { min-height: 600px; }
 #piirteet .net .n { overflow-wrap: anywhere; }
 #piirteet .more p { margin: .5em 0 .25em; }
@@ -10,9 +8,6 @@
   #piirteet .net.pino.has-open .n:not(.open) { filter: none; opacity: 1; }
 }
 
-/* v17: #paiva-geometria ja --pk-vaihevali tulevat HallaLinkin pk.css:sta
-   ja html-elementin inline-tyylista (--pk-vaihevali-tp / --pk-vaihevali-mob).
-   v16:n compact- ja vaihevali-ohitukset on poistettu, jotta kierto on sama kuin HallaLinkissa. */
 #paiva .pk-pending {
   display: grid;
   place-items: center;

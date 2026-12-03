@@ -9,13 +9,14 @@ description: "Näe lasten treenit ja pelit useasta joukkueesta, tunnista tapahtu
 lead: "Perheen yhteinen kalenteri harrastuksille auttaa erityisesti iltoina, jolloin yhden lapsen harjoitus päättyy toisen pelin alkaessa. HallaSport kokoaa eri lasten ja seurojen tapahtumia samaan näkymään. Valmentaja ylläpitää joukkueen tapahtumaa ja perhe näkee, mitä viikko tuo tullessaan."
 category: "ominaisuus"
 order: 5
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Perheen ja joukkueen kalenteri","path":"/hallasport/kalenteri/"}]
 image: "/hallasport/kalenteri/jakokuva.jpg"
 product: "HallaSport"
 faq: [{"q":"Voiko vanhempi nähdä eri seurojen tapahtumat yhdessä?","a":"Voi, kun huoltajalla on asianmukainen yhteys lapsiin ja heidän joukkueisiinsa HallaSportissa. Aloita tarkistamalla, että kunkin lapsen seuraava tuttu harjoitus löytyy."},{"q":"Tarkoittaako merkintä omassa kalenterissa ilmoittautumista?","a":"Kalenteritilaus välittää tapahtumatietoa. Joukkueelle annettava osallistumisvastaus tehdään HallaSportin tapahtumassa. Näin valmentaja saa käyttöönsä oikean osallistujamäärän."},{"q":"Miksi oma kalenteri näyttää toisinaan vanhan paikan?","a":"Ulkoisen kalenterin sovellus päättää, milloin tilaus päivittyy. Kiireellisessä muutoksessa tarkista joukkueen tapahtuma HallaSportista. Ryhmälle kannattaa myös lähettää muutoksesta viesti."}]
 related: ["/hallasport/ilmoittautumiset-ja-lasnaolo/","/hallasport/viestinta/","/hallasport/huoltajalle/"]
-editorial_notes: ["TODO: Täydennä omistajan hyväksymillä, henkilötiedottomilla puhelin- ja työpöytäkuvilla sekä vaihekuvilla."]
+screen: {"src": "/hallasport/img/ominaisuudet/kalenteri.webp", "width": 499, "height": 575, "alt": "Kalenterin kuukausinäkymä, jossa harjoitusten kellonajat näkyvät päivien kohdalla.", "caption": "Valmentaja voi vaihtaa viikko- ja kuukausinäkymän välillä."}
+product_reason: "Huoltaja näkee lasten tapahtumat joukkueittain ja voi tilata ne myös perheen omaan kalenteriin."
 ---
 
 ## Katso viikon kokonaisuutta ennen yksittäistä treeniä
@@ -59,7 +60,3 @@ Koulun loma voi katkaista toistuvan harjoitusrytmin juuri silloin, kun perhe suu
 ## Kenelle toiminto sopii?
 
 [Huoltaja](/hallasport/huoltajalle/) sovittaa lasten harrastukset perheen viikkoon. Valmentaja ylläpitää harjoituksen varsinaista aikaa ja paikkaa, joihin perheen näkymä perustuu.
-
-## Miksi HallaSport?
-
-Sisarusten aikatauluja voi lukea samassa yhteydessä. Oma kalenteritilaus helpottaa harrastuksen sovittamista työvuoroon ilman, että tapahtuman tiedot pitää kirjoittaa käsin joka kerta.

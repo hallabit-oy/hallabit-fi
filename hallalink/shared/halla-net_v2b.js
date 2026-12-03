@@ -1,7 +1,3 @@
-/* HallaLink- (.n.core) ja HallaBit-solmuilla (.n.kt) on yksi yhteinen liukuväri, sama kuin sivun --frost
-   (v2b-paletti: #0B2A5B vasemmalla, vaaleampi sininen oikealla). Tausta mitoitetaan molempien solmujen yhteiseen alueeseen ja
-   kumpikin solmu näyttää siitä oman kohtansa, joten väri jatkuu saumatta laatikosta toiseen.
-   Ajetaan net.js:n jälkeen; lasketaan uudelleen koon muuttuessa ja solmun avautuessa. */
 (function () {
   var IMG = 'linear-gradient(100deg,#0B2A5B 0%,#154A8A 55%,#2E6FB5 100%)';
   document.querySelectorAll('.net').forEach(function (net) {

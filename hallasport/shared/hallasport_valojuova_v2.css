@@ -1,12 +1,3 @@
-/*
-HallaSport valojuova v2, 29.11.2026. Luonnos, go: ei vielä.
-Lähde: hallasport/shared/hallasport_v4_hero_liike.css (live ja v7f6, md5 d7040a2e)
-rivit 71 ja 75 välillä (kerros-juova) sekä maskin animaatio samasta tiedostosta.
-Vain ala-aalto #v2-loppu. Yläaallon juova ja hallasport_v4_hero_liike.css ennallaan.
-Maskin kesto 70 s ja viive -9 s, sama tahdi kuin .siirtyma-loppu .hs-silmukka-valo.
-Juovan 12 s pyyhkäisy ja värit (#C9F7DF, #B8F2D2, #EFFFF7) lähteenä.
-Reduced motion: lähteen rivit 100 ja 113 (opacity 0) koskevat jo luokkaa .hs4-juova.
-*/
 .hs-siirtyma.siirtyma-loppu .kerros-juova {
   filter: blur(8px);
   opacity: 1;

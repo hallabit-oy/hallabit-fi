@@ -10,7 +10,7 @@
   <circle cx="268" cy="44" r="4.5" fill="#0B2A5B"/><text x="278" y="48" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4A5A64">Tulot</text>
   <circle cx="322" cy="44" r="4.5" fill="#5CCB8A"/><text x="332" y="48" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4A5A64">Saldo</text>
 
-  <!-- Vaakaviivat -->
+
   <g stroke="#EDF2F0" stroke-width="1">
     <line x1="46" y1="100" x2="362" y2="100"/>
     <line x1="46" y1="140" x2="362" y2="140"/>
@@ -18,7 +18,7 @@
   </g>
   <line x1="46" y1="210" x2="362" y2="210" stroke="#C5D0CD" stroke-width="1.2"/>
 
-  <!-- Joukkuepalkit U13, U11, U9 -->
+
   <rect class="col c1" x="68" y="96" width="24" height="114" rx="5" fill="#0B2A5B"/>
   <rect class="col c2" x="98" y="132" width="24" height="78" rx="5" fill="#5CCB8A"/>
   <text x="95" y="229" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0B2A5B" text-anchor="middle">U13</text>
@@ -31,7 +31,7 @@
   <rect class="col c6" x="290" y="156" width="24" height="54" rx="5" fill="#5CCB8A"/>
   <text x="287" y="229" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0B2A5B" text-anchor="middle">U9</text>
 
-  <!-- Budjettitoteuma kortti -->
+
   <g class="float-card">
     <rect x="234" y="76" width="160" height="50" rx="12" fill="#FFFFFF" stroke="#0B2A5B" stroke-width="1.5"/>
     <text x="250" y="97" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4A5A64">Budjettitoteuma</text>

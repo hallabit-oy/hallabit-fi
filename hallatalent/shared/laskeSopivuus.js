@@ -1,4 +1,3 @@
-/* Sama funktio kuin HallaTalent-demon sopivuuslaskennassa. */
 function laskeSopivuus(oma, vaatimus) {
   if (!oma || !vaatimus) return null;
   var n = Math.min(oma.length, vaatimus.length);

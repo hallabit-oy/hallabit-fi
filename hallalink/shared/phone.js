@@ -1,4 +1,3 @@
-/* Vieritys valitsee vaiheen. Uusi kuva tulee päälle, vanha pysyy peittävänä kunnes uusi on valmis. */
 (function () {
   document.querySelectorAll('.story').forEach(function (story) {
     var shots = story.querySelectorAll('.body img'), steps = story.querySelectorAll('.steps article'), dotsBox = story.querySelector('.dots');

@@ -2,19 +2,29 @@
 layout: "sisalto"
 lang: "fi"
 permalink: "/hallasport/oppaat/peliaika-junioreille/"
-title: "Juniorien peliaika lajeittain | HallaSport"
-heading: "Tasainen peliaika junioreille eri lajeissa"
-label: "Juniorien peliaika lajeittain"
-description: "Juniorien peliaikaa suunnitellessa täytyy tietää ikäluokka, pelimuoto ja oman sarjan ohje."
-lead: "Juniorien peliaikaa suunnitellessa täytyy tietää ikäluokka, pelimuoto ja oman sarjan ohje. Ottelun kokonaiskesto ja yksittäiselle pelaajalle annettava aika ovat eri asioita. Näin löydät oikean lähtökohdan kolmessa lajissa."
+title: "Tasainen peliaika junioreille – suositukset lajeittain"
+heading: "Miten tasainen peliaika järjestetään junioreille eri lajeissa?"
+label: "Tasainen peliaika junioreille"
+description: "Tasainen peliaika junioreille riippuu sarjasta ja pelimuodosta. Tarkista lajiliittojen ohjeet ja katso, miten suunnittelet vaihdot joukkueen pelipäivään."
+lead: "Tarkista ensin kilpailun pelimuoto ja vasta sitten pelaajien vuorot. Lyhyt turnausottelu, pienpeli ja tavallinen sarjaottelu voivat vaatia samalta joukkueelta erilaisen vaihtosuunnitelman."
 category: "opas"
 order: 3
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Juniorien peliaika lajeittain","path":"/hallasport/oppaat/peliaika-junioreille/"}]
 image: "/hallasport/img/og-hallasport-fi-v3.jpg"
 product: "HallaSport"
 related: ["/hallasport/peliaika/","/hallasport/valmentajalle/","/hallasport/lajit/jalkapallo/","/hallasport/lajit/jaakiekko/","/hallasport/lajit/salibandy/"]
+faq: [{"q": "Tarkoittaako tasainen peliaika samaa minuuttimäärää jokaisessa pelissä?", "a": "Tarkista sarjan ohje ja sopikaa valmennuksessa tarkastelujakso. Eri ikäluokkien ja pelimuotojen säännöt poikkeavat toisistaan."}, {"q": "Miten huomioimme vain osan pelipäivästä mukana olleen lapsen?", "a": "Merkitse, mihin peleihin hän osallistui ja kuinka kauan hän oli käytettävissä. Käy lapsen kanssa läpi hänen omat pelivuoronsa."}, {"q": "Kenen puoleen huoltaja kääntyy?", "a": "Sopikaa joukkueessa peluutuksesta vastaava valmentaja. Yksittäistä ottelua on helpompi käsitellä, kun huoltaja kertoo, missä pelissä ja jaksossa kysymys syntyi."}]
+product_reason: "Kun peluutuksen periaatteet on sovittu, valmennus voi verrata toteutuneita pelaajakohtaisia minuutteja usean ottelun ajalta."
 ---
+
+## Näin tarkistat joukkueen peliajan
+
+1. Etsi kilpailun nimi, ikäluokka ja kausi otteluohjelmasta. Tarkista kilpailun järjestäjän säännöistä ottelun kesto ja vaihtotapa.
+2. Selvitä erikseen, mitä kyseisen sarjan ohjeessa sanotaan yksittäisen lapsen mahdollisuudesta pelata. Pelin kesto ei yksin kerro pelaajan minuuttimäärää.
+3. Sopikaa valmennuksessa, miten seuraatte vaihtoja päivän aikana ja milloin kerrotte peluutuksen periaatteet pelaajille sekä huoltajille.
+
+Lajiliittojen alla linkitetyt lähteet tarkistettu 3.12.2026.
 
 ## Jalkapallo
 
@@ -26,13 +36,13 @@ Tee vaihtosuunnitelma kentälle tulevien pelaajien nimillä. Jos vain ensimmäin
 
 Jääkiekkoliiton kauden 2026-2027 lasten pelaamisen ohjeessa U11- ja U12-pienpelien valmentajalle annetaan vastuu tasapuolisesta peluuttamisesta. Ohjeessa kuvataan myös lentävät vaihdot. Vaihtoaition työnjako on siksi olennainen osa toteutusta. Kuka seuraa milloin seuraava ryhmä lähtee ja kuka huomaa, jos yksi lapsi joutuu toistuvasti odottamaan ylimääräisen vaihdon?
 
-Tarkista vanhempien ikäluokkien sarjat erikseen. Merkitse maalivahdin vuorot erilleen kenttäpelaajien vaihdoista ja sopikaa, miten kesken tapahtuman vaihtunut rooli kirjataan. [Jääkiekkoliiton lasten pelaamisen ohjeistus 2026-2027](https://www.finhockey.fi/index.php/ajankohtaista/sarjatoiminta/item/download/3411_58486bd29b317a972f7ed86d6da4f958).
+Tarkista vanhempien ikäluokkien sarjat erikseen. Merkitse maalivahdin vuorot erilleen kenttäpelaajien vaihdoista ja sopikaa, miten kesken tapahtuman vaihtunut rooli kirjataan. [Jääkiekkoliiton lasten pelaamisen ohjeistus 2026-2027](https://www.finhockey.fi/ajankohtaista/sarjatoiminta/2026/03/11/lasten-pelaamisen-ohjeistukset-kaudelle-2026-2027).
 
 ## Salibandy
 
 Pelimaailman säännöissä kaudelle 2026-2027 korostuvat osallistuminen ja pelipäivä, joka voi sisältää useita lyhyitä pelejä. Tarkista kuuluuko joukkue Pelimaailmaan vai Säbäkipinään ja avaa juuri sen kilpailun ohjeet. Sovi ennen matkaan lähtöä kentällisten jaosta sekä siitä, kuka seuraa päivän aikana pelaajien vuoroja. Jos kokoonpano muuttuu pelien välissä, päivitä myös vaihtoihin liittyvä suunnitelma.
 
-Keskustelkaa päivän jälkeen pienestä toteutettavasta muutoksesta seuraavaan tapahtumaan. Säilyttäkää myös tieto siitä, osallistuiko lapsi kaikkiin peleihin vai vain osaan. [Salibandyliiton alueellisten sarjojen säännöt](https://salibandy.fi/info-2/saannot/alueellisten-sarjojen-saannot/).
+Keskustelkaa päivän jälkeen pienestä toteutettavasta muutoksesta seuraavaan tapahtumaan. Säilyttäkää myös tieto siitä, osallistuiko lapsi kaikkiin peleihin vai vain osaan. [Salibandyliiton lasten pelimuotojen säännöt 2026–27](https://salibandy.fi/lasten-pelimuotojen-saannot-ja-uudistukset-kaudelle-2026-27/).
 
 ## Yhteinen kysymys valmennukselle
 
@@ -55,6 +65,6 @@ Kun huoltaja kysyy peliajasta, pyydä häntä kertomaan tilanteesta mahdollisimm
 
 Käy keskustelu rauhassa ja puhu lapsen omasta kokemuksesta. Pyydä häntä kertomaan yksi tilanne, jossa hän halusi kokeilla oppimaansa. Katso sitten, löytyykö seuraavan harjoituksen tai ottelun suunnitelmasta mahdollisuus siihen. Valmennuksen seurannan ei tarvitse päättyä lukutaulukkoon. Siitä voi syntyä konkreettinen päätös, että seuraavassa pelissä lapsi aloittaa tutussa roolissa ja saa myöhemmin kokeilla toista tehtävää.
 
-Tämän oppaan lajilähteet on tarkistettu 26.11.2026. Sarjaa tai kautta vaihdettaessa tarkista myös oman kilpailun uudet määräykset ennen kuin kopioit aiemman kauden käytännön.
+Sarjaa tai kautta vaihdettaessa tarkista myös oman kilpailun uudet määräykset ennen kuin kopioit aiemman kauden käytännön.
 
 Varaa seuraavalle valmentajapalaverille aikaa sopia, kuka tarkistaa lähteet kauden vaihtuessa. Silloin toimintatavan päivitys ei jää sen varaan, muistaako joku aiemman sarjan yksittäisen kohdan oikein.

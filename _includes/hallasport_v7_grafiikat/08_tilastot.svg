@@ -10,7 +10,7 @@
   <rect x="278" y="34" width="84" height="20" rx="10" fill="#E6F7ED"/>
   <text x="320" y="48" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#0B2A5B" text-anchor="middle">18 ottelua</text>
 
-  <!-- 3 tunnuslukua -->
+
   <rect x="46" y="78" width="96" height="50" rx="10" fill="#F3F6F5"/>
   <text x="58" y="96" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#4A5A64">Harjoitukset</text>
   <text x="58" y="118" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#0B2A5B">42</text>
@@ -23,7 +23,7 @@
   <text x="274" y="96" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0B2A5B">Aktiivisuus</text>
   <text x="274" y="118" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#0B2A5B">92 %</text>
 
-  <!-- Kevyt pylväs + trendiviiva -->
+
   <g fill="#E9EFF6">
     <rect x="54" y="182" width="28" height="44" rx="4"/>
     <rect x="104" y="170" width="28" height="56" rx="4"/>

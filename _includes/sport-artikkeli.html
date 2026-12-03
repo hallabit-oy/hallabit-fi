@@ -39,6 +39,7 @@ Sivukohtaiset tiedot: _data/hallasport_v7_alisivut.yml (avain = permalink). {% e
 </section>
     <div class="artikkelin-sarakkeet wrap">
       <div class="artikkeliteksti">
+        {% if page.lastmod %}<p>Päivitetty <time datetime="{{ page.lastmod }}">{{ page.lastmod | date: "%-d.%-m.%Y" }}</time></p>{% endif %}
         <p>{{ page.lead | escape }}</p>
         {% if page.screen %}
           <figure>
@@ -46,7 +47,7 @@ Sivukohtaiset tiedot: _data/hallasport_v7_alisivut.yml (avain = permalink). {% e
             <figcaption>{{ page.screen.caption | escape }}</figcaption>
           </figure>
         {% endif %}
-        {{ content }}
+        {{ content | replace: '<table>', '<div class="artikkelitaulukko" role="region" aria-label="Taulukko" tabindex="0"><table>' | replace: '</table>', '</table></div>' }}
         {% if page.faq %}
           <section class="kysymykset" id="usein-kysyttya">
             <h2>Usein kysyttyä</h2>
@@ -83,7 +84,11 @@ Sivukohtaiset tiedot: _data/hallasport_v7_alisivut.yml (avain = permalink). {% e
 {% include sport-artikkeli-v7-alaaalto.html %}
   <aside class="sport-yhteys" id="esittely">
     <div class="wrap">
-      <div><h2 class="sport-yhteys-otsikko"><span class="sport-yhteys-halla">Halla</span>Sport seurallesi</h2><p class="sport-yhteys-hinnat"><span>8,90 € / joukkue / kk + alv</span> <span>89,90 € / joukkue / vuosi + alv</span></p></div>
+      <div>
+        <h2 class="sport-yhteys-otsikko">{% if page.product_reason %}Miksi HallaSport?{% else %}<span class="sport-yhteys-halla">Halla</span>Sport seurallesi{% endif %}</h2>
+        {% if page.product_reason %}<p>{{ page.product_reason | escape }} HallaSport toimii selaimessa.</p>{% endif %}
+        <p class="sport-yhteys-hinnat"><span>8,90 € / joukkue / kk + alv</span> <span>89,90 € / joukkue / vuosi + alv</span></p>
+      </div>
       <a href="mailto:info@hallabit.fi?subject=HallaSport-esittely">Pyydä esittely</a>
     </div>
   </aside>

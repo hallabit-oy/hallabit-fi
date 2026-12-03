@@ -3,63 +3,59 @@ layout: "sisalto"
 lang: "fi"
 permalink: "/hallasport/seuran-kotisivut/"
 title: "Kotisivut urheiluseuralle | HallaSport"
-heading: "Kotisivut urheiluseuralle uuden harrastajan näkökulmasta"
-label: "Seuran kotisivut"
-description: "Esittele joukkueet, julkaise seuran uutisia ja ohjaa kannattajat fanikauppaan ja lipunmyyntiin. Tutustu seuran kotisivupohjaan ja pyydä esittely."
-lead: "Urheiluseuran kotisivut ovat usein ensimmäinen paikka, josta uusi perhe etsii sopivaa joukkuetta. HallaSportin kotisivupohja tarjoaa seuralle paikan esitellä toimintaa ja kertoa, miten mukaan pääsee. Kannattajalle samalla sivustolla tärkeitä ovat ottelut, uutiset, fanikauppa ja lipunmyynti."
+heading: "Kotisivut urheiluseuralle – joukkueet, ottelut ja fanikauppa samassa"
+label: "Kotisivut urheiluseuralle"
+description: "Kotisivut urheiluseuralle kokoavat joukkueet, uutiset ja ottelut samalle sivustolle. Tutustu kotisivupohjaan, Niili-fanikauppaan ja joukkueen hintaan."
+lead: "Seuran kotisivut palvelevat jo ennen ensimmäistä harjoitusta ja vielä katsomossa. Samasta osoitteesta perhe löytää uuden joukkueen ja kannattaja seuraavan kotiottelun. Joukkueen sisäiseen asiointiin huoltaja siirtyy omaan HallaSport-näkymäänsä."
 category: "ominaisuus"
 order: 11
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Seuran kotisivut","path":"/hallasport/seuran-kotisivut/"}]
 image: "/hallasport/seuran-kotisivut/jakokuva.jpg"
 product: "HallaSport"
-faq: [{"q":"Mitä aloittelevan harrastajan pitäisi löytää ensimmäiseksi?","a":"Sopiva ryhmä, tieto harjoituspaikasta ja henkilö tai osoite, jonka kautta voi kysyä mukaan pääsemisestä. Seuran sisäiset ryhmätunnukset kannattaa avata myös tavallisella kielellä."},{"q":"Miten fanikauppa ja lipunmyynti tuodaan esiin?","a":"Ohjaa kävijä tapahtuman tai uutisen yhteydestä oikeaan ostamisen paikkaan. Kerro mistä ottelusta, tuotteesta tai ajankohdasta on kyse. Tarkista linkin kohde aina tapahtuman vaihtuessa."},{"q":"Mistä tiedän, mitä tietoja voin julkaista?","a":"Seura päättää ja selvittää julkaisun perusteet omassa toiminnassaan. Julkiseen joukkue-esittelyyn voi yleensä suunnitella hyödyllisen sisällön jo harjoitusryhmän, toiminnan kuvauksen ja seuran yhteystiedon varaan."}]
-related: ["/hallasport/viestinta/","/hallasport/jasenrekisteri/","/hallasport/joukkueenjohtajalle/","/hallasport/lajit/"]
+faq: [{"q": "Tarvitseeko perhe tunnukset nähdäkseen joukkueen esittelyn?", "a": "Joukkueen julkista esittelyä voi lukea selaimessa ennen seuraan liittymistä. Osallistumisvastaukset, henkilökohtaiset maksut ja joukkueen sisäiset viestit hoidetaan omassa näkymässä."}, {"q": "Mitä kotisivupohjan hintaan kuuluu?", "a": "Kotisivupohja, fanikauppa ja lipunmyynti sisältyvät HallaSportin joukkuekohtaiseen hintaan. Fanikauppa ja lipunmyynti tulevat Niili-lisäosana."}, {"q": "Paljonko vuosimaksulla säästää?", "a": "Yhdelle joukkueelle kaksitoista kuukausimaksua maksavat 106,80 € + alv. Vuosimaksu on 89,90 € + alv, joten säästö on 16,90 € ennen arvonlisäveroa."}, {"q": "Voiko kotisivuihin tutustua ennen päätöstä?", "a": "Kyllä. Pyydä esittelyä osoitteesta info@hallabit.fi ja kerro, haluatteko nähdä esimerkiksi joukkueen esittelyn, kotiottelun lipunmyynnin vai kannattajan reitin fanikauppaan."}]
+related: ["/hallasport/viestinta/","/hallasport/joukkueenjohtajalle/","/hallasport/lajit/"]
 editorial_notes: ["TODO: Täydennä omistajan hyväksymillä, henkilötiedottomilla puhelin- ja työpöytäkuvilla sekä vaihekuvilla."]
+product_reason: "Seura saa joukkueiden hallinnan rinnalle kotisivupohjan ja hintaan sisältyvän Niili-lisäosan fanikauppaa ja lipunmyyntiä varten."
 ---
 
-## Aloita kysymyksestä, jonka uusi perhe oikeasti esittää
+## Mitä seuran kotisivuihin kuuluu
 
-Lapsi haluaisi tulla kokeilemaan lajia, mutta huoltaja ei vielä tiedä kuuluuko hän ikänsä vai aikaisemman kokemuksensa perusteella tiettyyn ryhmään. Etusivun tärkein tehtävä on auttaa perhettä seuraavaan askeleeseen. Kerro minkä ikäisille ja millaiseen lähtötasoon ryhmä on tarkoitettu sekä keneen kannattaa olla yhteydessä epäselvässä tilanteessa. Sisäpiirille tuttu joukkueen lempinimi voi olla hyvä lisä, mutta se ei yksin auta uutta kävijää löytämään sopivaa harjoitusta.
+HallaSportin kotisivupohjalla seura saa julkisen paikan joukkueiden esittelyille, uutisille ja otteluille. Uusi harrastaja voi tutustua ryhmään ennen kuin hänellä on tunnuksia joukkueen palveluun. Joukkueen esittelystä hän voi tarkistaa, kenelle ryhmä on tarkoitettu, missä se harjoittelee ja miten kokeilukerrasta sovitaan. Kun seuralla on monta saman lajin joukkuetta, ikäryhmä ja harjoituspaikka auttavat perhettä löytämään oikean yhteyshenkilön.
 
-Myös jo toiminnassa mukana olevan perheen läheinen voi käydä sivuilla vain kerran kaudessa. Hän saattaa haluta katsoa ensimmäisen kotiottelun, ostaa lipun tai hankkia seuran tuotteen lahjaksi. Tälle kävijälle merkityksellisiä ovat tapahtuman nimi, oikea osoite ja toimiva reitti ostamiseen. Joukkueen ilmoittautumisohjeet tai valmennuksen sisäiset tiedot kuuluvat toiseen paikkaan. Mieti sivun rakennetta näiden kahden vierailijan kautta ennen pitkän esittelytekstin kirjoittamista.
+Otteluun tulijalle sama sivusto vastaa eri kysymykseen. Hän etsii pelin päivää, alkamisaikaa, vastustajaa ja paikkaa. Seura voi koota nämä tiedot ottelun yhteyteen ja ohjata katsojan lipunmyyntiin. Uutisessa on tilaa kertoa esimerkiksi siitä, mistä sisäänkäynnistä yleisö tulee halliin tai milloin päivän ensimmäinen ottelu alkaa. Vierasjoukkueen kannattajalle voi silloin lähettää yhden julkisen osoitteen.
 
-## Näin se toimii
+| Kävijä | Mitä hän löytää kotisivulta? | Mitä hän voi tehdä seuraavaksi? |
+| --- | --- | --- |
+| Harrastusta etsivä perhe | Sopiva joukkue ja ohje ensimmäiseen harjoitukseen | Ottaa yhteyttä joukkueeseen |
+| Otteluun tuleva katsoja | Pelipaikka, ajankohta ja lipunmyynnin linkki | Tarkistaa ottelun ja siirtyä ostamaan lippua |
+| Seuran kannattaja | Seuran uutiset ja reitti fanikauppaan | Tutustua toimintaan tai ostaa fanituotteen |
 
-### Esittele joukkue sen omilla sanoilla
+## Fanikauppa ja lipunmyynti Niili-lisäosana
 
-HallaSportin kotisivupohjalla seura voi esitellä joukkueitaan ja toimintaansa. Hyvä joukkuekuvaus kertoo yhdellä lyhyellä kappaleella ketkä harjoittelevat ja missä toimitaan. Kerro sen jälkeen ajankohtainen tapa kysyä mukaan. Jos seura ottaa uusia harrastajia vain tiettynä aikana, päivämäärä tai seuraava yhteydenottoajankohta helpottaa perhettä. Vanhentunut kehotus tulla suoraan harjoituksiin aiheuttaa helposti ylimääräisen matkan sekä pettymyksen lapselle, joka odottaa pääsevänsä jo saman tien mukaan.
+Niili tuo fanikaupan ja lipunmyynnin osaksi seuran palvelua. Molemmat sisältyvät HallaSportin hintaan. Kotisivu esittelee ottelun tai tuotteen, ja ostamista varten kävijä siirtyy Niiliin. Katsoja voi esimerkiksi tulla ottelu-uutiseen perheeltä saamastaan linkistä, tarkistaa että kyseessä on oikea päivä ja jatkaa siitä kyseisen tapahtuman lipunmyyntiin.
 
-### Anna uutiselle selkeä kohdeyleisö
+Fanikauppaan voi ohjata myös muulloin kuin pelipäivänä. Jos seura kertoo uutisessa uudesta kannattajatuotteesta, tuotteen ostamisesta kiinnostunut löytää tien kauppaan uutisen yhteydestä. Kauden ohjelmaa selaava katsoja taas tarvitsee linkin juuri valitsemansa ottelun lippuihin. Esittelyssä nämä kaksi reittiä voi käydä läpi erikseen ja tarkistaa, mihin kävijä päätyy puhelimellaan.
 
-Seuran uutinen voi kertoa tulevasta turnauksesta, avoimesta harjoituksesta tai vapaaehtoisten perehdytyksestä. Nimeä tapahtuma niin, että otsikosta selviää myös kenelle se on tarkoitettu. Jos uutinen koskee vain yhden ryhmän kyytejä, joukkueen oma viesti on usein toimivampi tapa hoitaa asia. Julkinen uutinen kannattaa kirjoittaa niin, että sen ymmärtää myös pelaajan isovanhempi, uusi yhteistyökumppani tai vasta paikkakunnalle muuttanut perhe.
+Seuran kannalta hyödyllinen ero on siinä, kuinka pitkään kävijä tarvitsee kutakin tietoa. Kotiottelun lippulinkki kuuluu nimetylle ottelulle. Seuran fanikauppaa taas voi etsiä myös pelikauden päätyttyä, kun kannattaja haluaa ostaa lahjan. Yksi pysyvä reitti kauppaan ja tapahtumakohtaiset reitit lippuihin palvelevat näitä kahta tarvetta samalla julkisella sivustolla.
 
-### Yhdistä ottelut, liput ja kannattajan palvelut
+## Miten kotisivu liittyy HallaSportin joukkuehallintaan
 
-Kotipelin esittelyssä kerro vastustaja, tapahtumapaikka ja yleisölle olennainen alkamisaika. Lisää linkki seuran lipunmyyntiin siihen kohtaan, jossa katsoja tekee lähtöpäätöksen. Fanikauppa puolestaan palvelee myös silloin, kun seuraavasta ottelusta ei vielä ole tietoa. Sijoita sille pysyvä ja ymmärrettävä linkki. Testaa molemmat reitit puhelimella kävijänä, joka ei tunne seuran taustajärjestelmiä eikä ole kirjautunut joukkueen jäseneksi.
+Seuran julkisella sivulla ottelu on yleisötapahtuma. Joukkueen [omassa kalenterissa](/hallasport/kalenteri/) samaan päivään voi kuulua myös pelaajien kokoontuminen ja lämmittely. Valmentaja tarvitsee tiedon osallistujista, kun taas vieras katsoja tarvitsee osoitteen ja alkamiskellonajan. HallaSportissa joukkue hoitaa ilmoittautumiset, sisäiset viestit ja pelaajamaksut omissa näkymissään. Perhe voi siis etsiä ensimmäisen harjoituksen julkiselta sivulta ja hoitaa myöhemmät osallistumisvastaukset huoltajan näkymässä.
 
-### Nimeä henkilö, joka tarkistaa vanhenevan sisällön
+Jos kotiottelun aika muuttuu, joukkueenjohtaja tarkistaa muutoksen vaikutuksen sekä katsomoon että vaihtopenkille. Julkisella sivulla yleisö näkee uuden aloitusajan. Joukkueelle hän päivittää kokoontumistiedon ja kertoo muutoksesta [joukkueen viestissä](/hallasport/viestinta/). Jos seura järjestää samana päivänä kaksi peliä eri ikäryhmille, joukkueen nimi erottaa yleisölle tarkoitetut tiedot toisistaan. Pelaajien nimet, maksut ja perheiden vastaukset kuuluvat joukkueen omaan asiointiin.
 
-Yksittäisen uutisen julkaiseminen on pieni tehtävä verrattuna koko kauden tietojen ylläpitoon. Sopikaa, kuka tarkistaa harjoituspaikat kauden vaihtuessa ja miten muuttunut yhteyshenkilö saadaan päivitettyä. Kirjaa vastuuhenkilö seuran sisäiseen työnjakoon. Kaikkien ylläpitäjien nimiä ei tarvitse julkaista kävijöille. Tarkistuskierroksella voi käydä läpi pääsivun, joukkueiden esittelyt, lähimmän ottelun, fanikaupan ja mukaan tulemisen ohjeet järjestyksessä.
+## Mitä sivusto maksaa
 
-## Julkinen tieto ja joukkueen oma arki
+Kotisivupohja kuuluu HallaSportin joukkuekohtaiseen hintaan. Kuukausivaihtoehto maksaa 8,90 € / joukkue / kk + alv. Vuosivaihtoehto maksaa 89,90 € / joukkue / vuosi + alv. Molempiin sisältyvät myös Niili-fanikauppa ja lipunmyynti. Kuukausi- ja vuosivaihtoehdot voi tarkistaa [HallaSportin hinnastosta](/hallasport/#hinnasto).
 
-Pelaajaryhmän harjoitusajat ja kokoontumispaikat voivat olla tarpeen mukana oleville perheille, mutta tiedon sopiva tarkkuus voi olla erilainen seuran julkisella sivulla. Sopikaa etukäteen mitä kerrotaan kaikille ja mitkä ohjeet annetaan vasta ryhmään liittymisen jälkeen. Älä kopioi jäsenrekisterin tietoja sellaisenaan joukkueen esittelyyn. Kuvien ja nimien julkaisemisessa seura tarkistaa omat käytäntönsä ennen aineiston käyttöä. Mukaan pääsyn voi kuvata selkeästi myös ilman lasten henkilökohtaisia tietoja.
+Yhden joukkueen kaksitoista kuukausimaksua ovat yhteensä 106,80 € + alv. Vuosimaksu säästää samalla ajalla 16,90 € joukkuetta kohden ennen arvonlisäveroa. Jos seura laskee budjettia kolmelle joukkueelle, kuukausivaihtoehto on yhteensä 26,70 € kuukaudessa + alv ja vuosivaihtoehto 269,70 € vuodessa + alv. Vertailussa ratkaisee palvelua käyttävien joukkueiden määrä. Uutisten lukijat tai katsomoon tulevien perheiden määrä eivät ole tämän joukkuekohtaisen laskelman yksiköitä.
 
-## Testaa sivua aidolla kävijätehtävällä
+Kun vertailette vaihtoehtoja hallituksessa, merkitkää tarjouksen rinnalle sama vertailujakso ja sama joukkuemäärä. Esimerkiksi yhden joukkueen vuosihinta ja kolmen joukkueen kuukausihinta vastaavat eri kysymyksiin. Käytännöllinen tapa valmistella päätös on näyttää yhdellä rivillä koko seuran vuosikustannus ja toisella kunkin joukkueen osuus. Näin myös joukkueen rahastonhoitaja näkee, mistä hänen budjettiinsa tuleva summa muodostuu.
 
-Pyydä seuran toimintaa entuudestaan tuntematonta aikuista etsimään lapselle kokeilukerta. Anna hänelle vain ikäryhmä ja laji. Katso mistä hän aloittaa, mitä tietoa hän jää kaipaamaan ja osaako hän lopuksi kertoa kenelle ottaisi yhteyttä. Toisessa kokeessa kävijä etsii lippua seuraavaan kotiotteluun. Jos molemmat löytävät perille nopeasti mutta pelipaikan nimi jää epäselväksi, seuraava parannus on todennäköisesti osoitteen täsmentäminen eikä kokonaan uuden sivun rakentaminen.
+## Näin pääsette alkuun
 
-Esittelyä varten seura voi valita yhden joukkueen, yhden uutisen ja yhden tapahtuman, jotka se haluaisi näyttää ulospäin. Niiden avulla on helppo käydä läpi kotisivupohja, kannattajan polku ja ylläpidon työnjako. Kun sisällön tarkoitus on selvillä, sivusto palvelee samalla sekä uutta harrastajaa että pitkäaikaista kannattajaa.
-
-## Arvioi julkinen sivu myös kauden jälkeen
-
-Kotiturnauksen päätyttyä katso mitä uutisessa kannattaa säilyttää. Tapahtuman ajankohta ja tulokset voivat yhä kiinnostaa, mutta vanha lippulinkki ei enää auta seuraavaan peliin tulevaa vierasta. Päivitä menneen tapahtuman luonne lukijalle selväksi ja tarkista mihin ajankohtaisia otteluita etsivä pääsee siitä eteenpäin. Varusteiden ennakkotilausta koskeva uutinen tarvitsee samanlaisen tarkistuksen, jos tilausaika sulkeutuu ennen kauden päättymistä. Näin tuttu sivusto pysyy uskottavana myös silloin, kun sitä käyttää vain muutaman kerran vuodessa.
-
-## Kenelle toiminto sopii?
-
-[Joukkueenjohtaja](/hallasport/joukkueenjohtajalle/) tuntee tapahtumat ja tunnistaa, mikä niistä kuuluu julkiselle sivulle. Seuran viestinnästä vastaava sopii päivitysten tekijät ja tarkistusajat.
-
-## Miksi HallaSport?
-
-Seura voi koota julkisen uutisen, ottelun ja tiedon siitä, miten uusi harrastaja pääsee mukaan, samaan asiointiin. Nykyisten jäsenten yksityiskohdat voidaan kertoa erikseen joukkueen omassa viestinnässä.
+1. Valitkaa esittelyyn yksi joukkue. Ottakaa mukaan sen nimi, harjoituspaikka ja yhteystieto, josta kiinnostunut perhe voi kysyä mukaan. Niillä näette, miten perhe löytää ryhmän ja mitä tietoa se saa ennen ensimmäistä käyntiään.
+2. Valitkaa yksi tuleva kotiottelu. Käykää läpi katsojan reitti ottelun tiedoista lipunmyyntiin ja pelaajan perheen reitti kokoontumisaikaan. Näette samalla, mitkä tiedot seura haluaa näyttää julkisesti ja mitä joukkue kertoo omille jäsenilleen.
+3. Valitkaa yksi fanituote tai seuran uutinen. Kokeilkaa, mistä kannattaja siirtyisi ostoksille ja miten hän palaisi tutustumaan joukkueisiin. Sopikaa, kuka vastaa seuran uutisista ja kuka tarkistaa ottelun muutokset ennen pelipäivää.
+4. [Pyytäkää esittelyä](mailto:info@hallabit.fi?subject=HallaSportin%20kotisivut) ja kertokaa, kuinka monelle joukkueelle suunnittelette palvelua. Voitte verrata yhdessä kuukausi- ja vuosihintaa sekä katsoa seuran, joukkueenjohtajan ja huoltajan näkymät samalla selaimella.

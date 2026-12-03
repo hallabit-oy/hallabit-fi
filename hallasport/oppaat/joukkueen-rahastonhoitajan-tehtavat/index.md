@@ -2,21 +2,30 @@
 layout: "sisalto"
 lang: "fi"
 permalink: "/hallasport/oppaat/joukkueen-rahastonhoitajan-tehtavat/"
-title: "Rahastonhoitajan muistilista | HallaSport"
+title: "Joukkueen rahastonhoitajan tehtävät | HallaSport"
 heading: "Joukkueen rahastonhoitajan tehtävät kauden aikana"
-label: "Rahastonhoitajan muistilista"
-description: "Rahastonhoitajan tehtävät alkavat ennen ensimmäistä laskua ja päättyvät siihen, että seuraaja saa selvän kuvan joukkueen rahoista."
-lead: "Rahastonhoitajan tehtävät alkavat ennen ensimmäistä laskua ja päättyvät siihen, että seuraaja saa selvän kuvan joukkueen rahoista. Tämä muistilista auttaa sopimaan, mitä joukkue tekee itse ja mitä seuran yhteinen taloushallinto hoitaa."
+label: "Joukkueen rahastonhoitajan tehtävät"
+description: "Joukkueen rahastonhoitajan tehtäviin kuuluvat budjetti, maksujen seuranta ja tositteet. Ota käyttöön kauden tehtävätaulukko ja kopioi budjettipohja."
+lead: "Aloita edellisen kauden toteumasta ja tulevan kauden sitoumuksista. Kokoa niiden perusteella arvio joukkueen tuloista ja menoista sekä päivät, joina rahat tarvitaan."
 category: "opas"
 order: 1
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Rahastonhoitajan muistilista","path":"/hallasport/oppaat/joukkueen-rahastonhoitajan-tehtavat/"}]
 image: "/hallasport/img/og-hallasport-fi-v3.jpg"
 product: "HallaSport"
 related: ["/hallasport/rahastonhoitajalle/","/hallasport/kausimaksut/","/hallasport/kulukorvaukset/","/hallasport/seuran-talous/"]
+faq: [{"q": "Kuka päättää kausimaksun määrästä?", "a": "Seura ja joukkue noudattavat omaa päätöksentekotapaansa. Rahastonhoitaja laatii laskelman ja toimittaa hyväksytyt erät tiedoksi perheille."}, {"q": "Mitä kuukausittain tarkistetaan?", "a": "Vertaa tilin tapahtumia odotettuihin maksuihin ja hyväksyttyihin menoihin. Selvitä myös tositteet, jotka puuttuvat jo maksetuista hankinnoista."}, {"q": "Miten vastuu siirretään kesken kauden?", "a": "Sopikaa katkaisupäivä ja käykää yhdessä läpi sen saldo, puuttuvat suoritukset ja seuraava eräpäivä. Seura järjestää uudelle henkilölle tarvittavat oikeudet."}]
+product_reason: "Joukkueen maksutilanne, kuitit ja kustannuspaikat ovat rahastonhoitajan käytettävissä saman palvelun kautta."
 ---
 
-## Ennen kauden alkua
+## Tehtävät kauden aikana
+
+| Ajankohta | Tehtävä | Mitä jää seuraavalle käsittelijälle? |
+| --- | --- | --- |
+| Ennen kautta | Kokoa talousarvio ja vahvista maksuerät | Päätös perheiden maksuista ja sovitut eräpäivät |
+| Joka kuukausi | Täsmäytä suoritukset ja selvitä puuttuvat tositteet | Tarkistetun jakson aineisto ja luettelo avoimista eristä |
+| Turnauksen jälkeen | Vertaa laskuja osallistuneisiin ja sovittuun kulujakoon | Tositteet sekä joukkueelle kuuluva osuus |
+| Luovutuksessa | Käy saldot ja keskeneräiset tehtävät läpi seuraajan kanssa | Lähtötilanne, yhteystiedot ja seuraava toimituspäivä |
 
 Pyydä edellisen kauden toteuma, tieto maksetuista ennakoista ja luettelo menoista, joihin seura on jo sitoutunut. Sali- tai jäävuorojen sopimus voi jatkua, vaikka joukkueen nimi vaihtuu ikäluokan mukana. Tarkista seuran vastuuhenkilön kanssa, mitä vanhan joukkueen saldolle tapahtuu ja mitä kuluja uuteen kauteen saa siirtää. Sovittu lähtötilanne helpottaa ensimmäisen budjettiversion tekemistä.
 
@@ -24,6 +33,18 @@ Pyydä edellisen kauden toteuma, tieto maksetuista ennakoista ja luettelo menois
 - Sovi milloin joukkueen budjetti käsitellään ja kuka vahvistaa perittävät erät.
 - Merkitse kalenteriin kauden suuret maksupäivät. Kenttävuoro voi erääntyä ennen kuin perheiltä kerätään seuraava erä.
 - Kerro perheille, mihin kausimaksu käytetään ja keneen poikkeustilanteissa otetaan yhteyttä.
+
+## Budjettipohja joukkueelle
+
+Alla olevat summat ja eräpäivät ovat kuvitteellisia. Kopioi rivit omaan budjettiin ja vaihda niihin joukkueen päätösten mukaiset luvut.
+
+| Erä | Tulo | Meno | Eräpäivä | Vastuuhenkilö |
+| --- | ---: | ---: | --- | --- |
+| Kausimaksun ensimmäinen erä | 1 800 € | – | 15.1. | Rahastonhoitaja |
+| Harjoitusvuoro | – | 650 € | 31.1. | Rahastonhoitaja |
+| Turnauksen osallistumismaksu | – | 240 € | 15.2. | Joukkueenjohtaja |
+
+Merkitse toteutuneet summat omaan sarakkeeseensa, kun maksu näkyy tilillä. Jos arvio muuttuu, kirjaa syy alkuperäisen suunnitelman viereen. Näin erotat kauden päätteeksi kallistuneen vuoron ja laskun, jonka maksupäivä vain siirtyi.
 
 ## Joka kuukausi
 
@@ -40,7 +61,6 @@ Vertaa osallistujilta kerättyä summaa todellisiin kuluihin. Käy läpi myös p
 Valitse yksi kuukauden aineisto ja käykää se seuraajan kanssa läpi tapahtumasta tositteeseen. Luovuttakaa tehtävässä tarvittavat käyttöoikeudet seuran menettelyllä. Henkilökohtaisia salasanoja ei tarvitse siirtää ihmiseltä toiselle. Kirjaa auki olevista asioista yhteyshenkilö, sovittu toimenpide ja seuraava tarkistuspäivä.
 
 Jos seura käyttää HallaSportia, [rahastonhoitajan näkymä](/hallasport/rahastonhoitajalle/) ja [kulukorvausten käsittely](/hallasport/kulukorvaukset/) yhdistävät osan näistä työvaiheista samaan paikkaan.
-
 
 ## Mitä ensimmäisellä tapaamisella kannattaa selvittää?
 
@@ -59,3 +79,5 @@ Kerro kauden välikatsauksessa, mihin päivään asti kirjaukset on käyty läpi
 Perehdytyksessä uusi rahastonhoitaja voi harjoitella yksinkertaisen esimerkin avulla. Yksi maksu puuttuu, yhdellä ostolla on kaksi eri kustannuspaikkaa ja yhdelle laskulle on jo sovittu uusi eräpäivä. Pyydä seuraajaa kertomaan, mistä hän selvittäisi tilanteen ja keneltä hän kysyisi päätöstä. Esimerkissä voi käyttää kuvitteellisia summia ja tunnistamattomia tapahtumia. Todellisen perheen taloustietoja ei tarvita työnkulun harjoitteluun.
 
 Lopeta luovutus tarkistamalla yhdessä seuraavan kuukauden ensimmäinen määräaika. Kun seuraaja tietää mistä aloittaa, perehdytys palvelee arkista työtä. Samalla seura saa tiedon mahdollisesta käyttöoikeudesta tai aineistosta, joka vielä puuttuu ennen vastuun todellista siirtymistä.
+
+Lue myös [urheiluseuran kirjanpidon ja tilinpäätöksen valmistelu](/hallasport/seuran-talous/) sekä [matka- ja kululaskujen käsittely](/hallasport/oppaat/kulukorvaukset-yhdistyksessa/).

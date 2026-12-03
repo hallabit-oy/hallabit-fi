@@ -1,6 +1,3 @@
-/* HAL-23 v6 (27.11.2026): HallaSportin alatunnisteen Evästeasetukset-painike.
-   Painike avaa hb-suostumus_v1.js:n evästeasetukset (data-hbs-avaa).
-   Ulkoasu samaksi kuin alatunnisteen linkeillä (shared/sport-valikko.css: footer.f a). */
 footer.f .f-linkit button.hbs-avaa {
   display: flex;
   align-items: center;
@@ -24,11 +21,6 @@ footer.f .f-linkit button.hbs-avaa {
 }
 footer.f .f-linkit button.hbs-avaa:focus-visible { outline: 2px solid white; outline-offset: 2px; border-radius: 2px; }
 
-/* 30.11.2026: tietokoneella alatunnisteen linkkien riviväli sama kuin vasemmassa
-   sarakkeessa (16 px, rivikorkeus 26 px). Puhelimessa (enintään 600 px) säilyy
-   näkyvä 44 px korkeus (HAL-23). Kosketusalue pysyy 44 px:nä myös tietokoneella
-   päällekkäisen paddingin ja negatiivisen marginin avulla, sama malli kuin
-   hallabit.fi:n f-kosketus-v1:ssä. */
 @media (min-width: 601px) {
   footer.f { line-height: 26px; }
   footer.f a,

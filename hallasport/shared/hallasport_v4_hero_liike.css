@@ -1,13 +1,4 @@
-/*
-HallaSport v4, HAL-23 27.11.2026. Villen palaute klo 18.42: enemmän liikettä heroon ja välillä valojuova menemään.
-v5b 30.11.2026: Ville, kenttäkuva paikallaan (ei zoomia, ei skaalausta, ei siirtymiä).
-Pelimerkit liikkuvat kuten ennen v4:ää (hs4-merkki, 16 s kierros, näkyvissä noin 13 kerrallaan).
-Yläsiirtymä #v1-alku paikallaan, yläjuova piilossa. Alasiirtymä #v2-loppu ennallaan.
-go: Ville 30.11.2026 klo 15.49.
-*/
 
-/* 1. Kelluvat merkit. Alkuperäinen hs4-merkki. Viiveet tulevat merkkien
-   omasta animation-delay-arvosta, joten kerrallaan näkyy noin 13 merkkiä. */
 .herobg .iso-nodes { --hs4-nousu: 1; }
 @media (max-width: 860px) {
   .herobg .iso-nodes { --hs4-nousu: 1.6; }
@@ -28,7 +19,6 @@ go: Ville 30.11.2026 klo 15.49.
   100% { opacity: 0; transform: translate3d(0, calc(var(--hs4-nousu) * -10px), 0) scale(0.94); }
 }
 
-/* 2. Kenttäkuva ja merkkikerros ilman skaalausta. */
 .herobg > picture > img,
 .herobg .iso-nodes {
   transform-origin: 50% 60%;
@@ -37,10 +27,6 @@ go: Ville 30.11.2026 klo 15.49.
   will-change: transform;
 }
 
-/* 3. Yläsiirtymä #v1-alku täysin paikallaan: pystyhengitys, vaakasilmukka, sumennus ja juova pois.
-   Lepotransform on kerrosten perusarvo translate3d(0, 0, 0).
-   will-change jätetään utuaalto_v2.css:n arvoon, jotta sommittelu pysyy samana.
-   Näitä sääntöjä ei sovelleta alasiirtymään #v2-loppu. */
 .hs-siirtyma.siirtyma-alku .kerros-huntu,
 .hs-siirtyma.siirtyma-alku .kerros-paa,
 .hs-siirtyma.siirtyma-alku .kerros-valo,
@@ -63,7 +49,6 @@ go: Ville 30.11.2026 klo 15.49.
   will-change: transform, opacity;
 }
 
-/* 4. Ala-aallon #v2-loppu juova ennallaan (määritelmät säilytetään, koska valojuova_v2.css nojaa niihin). */
 .hs4-juova-maskisilmukka {
   transform: translate3d(0, 0, 0);
   animation: hs4-juova-maskisilmukka 44s linear infinite normal;
@@ -88,7 +73,6 @@ go: Ville 30.11.2026 klo 15.49.
   100%    { opacity: 0;    transform: translate3d(2375px, 0, 0); }
 }
 
-/* 5. Vähennetty liike: merkkien liike pois, kenttä paikallaan, sama 8 merkin valikoima. */
 @media (prefers-reduced-motion: reduce) {
   .iso-nodes .ib,
   .iso-nodes .ibd,

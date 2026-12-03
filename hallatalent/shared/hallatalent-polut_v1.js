@@ -1,8 +1,3 @@
-/* HallaTalent roolipolut v1 (29.11.2026). Kaksi kelattavaa polkua (.ht-polku) ja kohtaavat polut (.vp).
-   Vierityksen mekaniikka on tiedostosta hallasport/shared/pk.js (v3r): apufunktiot cl ja seg (rivit 26-27), geo (rivit 94-95),
-   stale (rivi 98), scrollPos (rivit 100-101), progress (rivi 102), tekstien häivytys ja vaiheen valinta (rivit 171-174),
-   tapahtumat (rivit 189-194) sekä pallurat (rivit 198-202). Muutokset: osioita on kaksi, vaiheita viisi, ja laite pysyy paikallaan (kiertoa ja muotoa ei käytetä).
-   Kohtaavien polkujen viivat: hallabit.fi index.html rivi 772 sellaisenaan alempana. */
 (function(){
   var secs=[].slice.call(document.querySelectorAll('.ht-polku'));
   if(!secs.length||!secs[0].querySelector('.pk-track'))return;
@@ -13,8 +8,6 @@
   function pinchOn(){var vv=window.visualViewport; return !!(vv&&Math.abs(vv.scale-1)>0.02);}
   function cl(x){return x<0?0:x>1?1:x}
   function seg(p,a,b){return cl((p-a)/(b-a))}
-  /* Yläpalkin korkeus näyttämön yläreunaksi. Arvo päivitetään vain kiinnittyvästä palkista. Kapealla palkki on hetken staattinen,
-     kunnes valikkoskripti on ajettu (shared/sport-valikko.css rivi 137); silloin CSS:n oletus 69px pysyy, jotta lohkojen korkeus ei muutu latauksen aikana. */
   function palkki(){var h=document.querySelector('header.top'), v=0;
     if(h){var cs=getComputedStyle(h); if(cs.position==='sticky'||cs.position==='fixed')v=Math.round(h.getBoundingClientRect().height);}
     if(v>0&&root.style.getPropertyValue('--ht-palkki')!==v+'px')root.style.setProperty('--ht-palkki',v+'px');}
@@ -30,7 +23,6 @@
     o.progress=function(){if(o.stale())o.geo(); if(!(o.G.span>0))return 0; var p=(scrollPos()-o.G.top)/o.G.span; return isFinite(p)?cl(p):0};
     o.frame=function(){
       var p=o.progress(), N=o.steps.length, j, wv=[];
-      /* Vaihe j näkyy edistymän välillä j/N ja (j+1)/N; häivytys F:n matkalla rajan molemmin puolin. Ensimmäinen ja viimeinen pysyvät näkyvissä reunoilla. */
       for(j=0;j<N;j++){var a=j/N, b=(j+1)/N, sis=j===0?1:seg(p,a,a+F), ulos=j===N-1?1:1-seg(p,b-F,b); wv[j]=sis*ulos;}
       for(j=0;j<N;j++){var s=o.steps[j]; s.style.opacity=wv[j].toFixed(3); s.style.transform='translateY('+((1-wv[j])*10).toFixed(1)+'px)'; s.style.visibility=wv[j]<.01?'hidden':'visible';}
       var k=Math.min(N-1,Math.floor(p*N));
@@ -62,9 +54,7 @@
   window.addEventListener('load',reset);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(reset);
   if(window.visualViewport)window.visualViewport.addEventListener('resize',onZoomResize);
-  /* Muutos pk.js:n riviin 194: reset ajetaan seuraavassa ruudussa, jotta tyylimuutos ei osu ResizeObserverin kierrokseen (WebKit). */
   if('ResizeObserver' in window){var lastBH=0;new ResizeObserver(function(){var h=document.body.offsetHeight; if(h!==lastBH){lastBH=h;requestAnimationFrame(reset);}}).observe(document.body);}
   if(mq.addEventListener)mq.addEventListener('change',reset);
 })();
-/* hallabit.fi index.html rivi 772, sellaisenaan */
 (function(){var v=document.querySelector('.vp');if(!v||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;v.classList.add('anim');var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){v.classList.add('nakyy');o.disconnect();}},{threshold:.3});o.observe(v);})();

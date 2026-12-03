@@ -2,20 +2,21 @@
 layout: "sisalto"
 lang: "fi"
 permalink: "/hallasport/kulukorvaukset/"
-title: "Kulukorvaukset urheiluseurassa kuitteineen | HallaSport"
-heading: "Kulukorvaukset urheiluseurassa kuitista hyväksyntään"
-label: "Kulukorvaukset kuitteineen"
-description: "Valmentaja liittää kuitin kuluhakemukseen, hyväksyjä tarkistaa hankinnan ja rahastonhoitaja kohdistaa menon oikealle joukkueelle. Pyydä esittely."
-lead: "Kulukorvaukset urheiluseurassa alkavat usein kaupan kassalta. Valmentaja ostaa turnauspäiväksi kylmäpusseja omalla rahallaan ja tarvitsee tavan kertoa rahastonhoitajalle, mitä hankittiin, mihin tarkoitukseen ja minkä joukkueen käyttöön."
+title: "Kulukorvausten käsittely urheiluseurassa | HallaSport"
+heading: "Kulukorvausten käsittely HallaSportissa kuitista hyväksyntään"
+label: "Kulukorvausten käsittely"
+description: "Kulukorvauksen käsittely yhdistää kuitin, hyväksynnän ja oikean joukkueen kustannuspaikan. Katso, miten hakija ja rahastonhoitaja käsittelevät hankinnan."
+lead: "Kuluhakemuksen käsittely alkaa ostoksen selitteestä. Kirjaa, mitä hankittiin, mihin joukkueen tapahtumaan ostos kuuluu ja mikä osuus kuitista korvataan."
 category: "ominaisuus"
 order: 2
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Kulukorvaukset kuitteineen","path":"/hallasport/kulukorvaukset/"}]
 image: "/hallasport/kulukorvaukset/jakokuva.jpg"
 product: "HallaSport"
 faq: [{"q":"Voiko hakija hyväksyä oman hankintansa?","a":"HallaSportissa hakija ja oman hakemuksen hyväksyjä ovat eri henkilöitä. Sopikaa joukkueelle varahyväksyjä myös niitä kertoja varten, jolloin tavallinen hyväksyjä teki itse ostoksen."},{"q":"Miten samalla kuitilla olevat omat ostokset käsitellään?","a":"Hae korvausta vain seuran osuudesta. Selosta mitkä rivit kuuluvat joukkueelle ja miten hakemuksen summa muodostuu. Selvintä on maksaa henkilökohtaiset ostokset erikseen jo kassalla."},{"q":"Onko kuitin hyväksyminen sama asia kuin maksaminen?","a":"Hyväksyntä kertoo, että seura on tarkastanut menon. Rahastonhoitaja huolehtii maksamisesta seuran sovitulla tavalla ja tarkistaa, ettei sama suoritus lähde kahdesti."}]
 related: ["/hallasport/seuran-talous/","/hallasport/kausimaksut/","/hallasport/rahastonhoitajalle/","/hallasport/oppaat/kulukorvaukset-yhdistyksessa/"]
 editorial_notes: ["TODO: Täydennä omistajan hyväksymillä, henkilötiedottomilla puhelin- ja työpöytäkuvilla sekä vaihekuvilla."]
+product_reason: "Kuitti ja hankinnan selite seuraavat samaa kuluhakemusta hyväksyntään ja joukkuekohtaiseen käsittelyyn."
 ---
 
 ## Sovi pelisäännöt ennen ensimmäistä ostosta
@@ -25,6 +26,10 @@ Pienessäkin joukkueessa hankintoja voi tehdä moni. Huoltaja hoitaa vieraspelin
 Sopikaa käytäntö myös silloin, kun yhtä tilausta käyttää useampi joukkue. Turnausta varten hankittu yhteinen opastepaketti saattaa palvella koko seuraa, vaikka sen nouti yhden ikäluokan huoltaja. Kulun käsittelevä rahastonhoitaja ei voi tietää tätä kuitin myyjän nimestä. Lyhyt kuvaus käyttäjistä ja käyttötarkoituksesta auttaa tekemään saman ratkaisun myös seuraavan vastaavan hankinnan kohdalla.
 
 ## Näin se toimii
+
+1. Yhdistä selite ja kuitti samaan hakemukseen.
+2. Tarkista haettu summa ja hyväksynnästä vastaava henkilö.
+3. Vahvista kustannuspaikka ennen maksua.
 
 ### Ota kuitista luettava kuva heti
 
@@ -60,6 +65,4 @@ Kauden lopussa kannattaa verrata muutamaa samaa tapahtumaa koskevaa hakemusta ke
 
 [Rahastonhoitaja](/hallasport/rahastonhoitajalle/) seuraa hyväksyttyjä kuluja. Myös varusteita ostava huoltaja ja vieraspelin järjestävä joukkueenjohtaja hyötyvät siitä, että kuitti kulkee hakemuksen mukana.
 
-## Miksi HallaSport?
-
-Kun hakemus ja sen hyväksyntä liittyvät samaan tositteeseen, hyväksyjän kysymys kohdistuu oikeaan ostokseen. Joukkueen vaihtaessa rahastonhoitajaa selvitystyö ei jää edeltäjän puhelimeen.
+Katso myös [matka- ja kululaskujen opas, verovapaat määrät ja mallimatkalasku](/hallasport/oppaat/kulukorvaukset-yhdistyksessa/).

@@ -1,5 +1,3 @@
-/* Solmut asetellaan kokonaisille pikseleille kerran ja koon muuttuessa (ei murtopikseleitä, joten teksti ja reunat pysyvät terävinä).
-   Liike: kaksi erillistä akselia eri jaksolla (.nw = y, .n = x), sinikäyrämäinen ease-in-out, ei pysähdyksiä. Kaikki CSS:ää. */
 (function () {
   var DUR = [[9.3, 12.1], [10.7, 8.9], [8.1, 11.3], [12.7, 9.7], [9.9, 13.1], [11.1, 8.3], [10.3, 12.9]];
   document.querySelectorAll('.net').forEach(function (net) {
@@ -9,7 +7,6 @@
     var nd = parseFloat(getComputedStyle(net).getPropertyValue('--nd')) || 1;
     ring.forEach(function () { var l = document.createElement('i'); l.className = 'ln'; net.insertBefore(l, first); lines.push(l); });
     nodes.forEach(function (n, i) {
-      /* .more-sisältö on valmiiksi omassa div-kääreessään (rivin korkeus 0fr -> 1fr) */
       var w = document.createElement('div'); w.className = 'nw'; net.insertBefore(w, n); w.appendChild(n);
       var d = DUR[i % DUR.length]; n.style.setProperty('--dx', (d[0] * nd).toFixed(1) + 's'); n.style.setProperty('--ox', (-i * 2.3).toFixed(1) + 's');
       w.style.setProperty('--dy', (d[1] * nd).toFixed(1) + 's'); w.style.setProperty('--oy', (-i * 3.1).toFixed(1) + 's');
@@ -55,7 +52,6 @@
       n.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') open(n); });
       n.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') close(n); });
       n.addEventListener('focus', function () { if (n.matches(':focus-visible')) open(n); }); n.addEventListener('blur', function () { close(n); });
-      /* kosketus: napautus avaa ja sulkee (hover puuttuu, eikä Safari kohdista div-elementtiä napautuksella) */
       n.addEventListener('pointerdown', function (e) { n._pt = e.pointerType; });
       n.addEventListener('click', function () { if (n._pt === 'mouse') return; if (n.classList.contains('open')) close(n); else open(n); });
     });
@@ -64,7 +60,6 @@
   });
 })();
 
-/* Tekijäkortit: paikallaan oleva ruudukko, kortti kasvaa auki hoverilla, kohdistuksella tai napautuksella */
 (function () {
   document.querySelectorAll('.tgrid').forEach(function (g) {
     var cs = [].slice.call(g.querySelectorAll('.tc'));

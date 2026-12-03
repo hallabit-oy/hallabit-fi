@@ -40,7 +40,6 @@ html { scroll-padding-top: 80px; }
 }
 .artikkelin-alku nav span[aria-hidden] { padding-inline: 4px; }
 .artikkelin-alku nav a:hover { color: var(--sport-navy); }
-/* HAL-23: murupolun linkit vähintään 44 px korkeiksi kosketusalueiksi. */
 .artikkelin-alku nav a { display: inline-flex; align-items: center; min-height: 44px; }
 .artikkelin-esittely { max-width: 65%; }
 .artikkelin-esittely h1 { font-size: clamp(36px, 4.3vw, 60px); }
@@ -61,7 +60,6 @@ html { scroll-padding-top: 80px; }
     mask-composite: intersect;
   }
 }
-/* HAL-23 v6 27.11.2026: heron alareunan vihreä raita (.artikkelin-alku::after) poistettu. Tilalla matala väriaalto, ks. hallasport_v6_artikkeliaalto.css. */
 .artikkelin-sarakkeet {
   display: grid;
   grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
@@ -124,4 +122,21 @@ html { scroll-padding-top: 80px; }
   .artikkelin-sarakkeet { grid-template-columns: minmax(0, 1fr); }
   .sport-artikkeli { font-size: 17px; }
   .aihelinkit { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+}
+
+.artikkelitaulukko {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.25rem 0 1.75rem;
+}
+.artikkelitaulukko table { width: 100%; border-collapse: collapse; }
+.artikkelitaulukko :is(th, td) {
+  padding: .65rem .8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--sport-reuna);
+}
+.artikkelitaulukko th { background: var(--sport-tausta); color: var(--sport-navy); }
+@media (max-width: 600px) {
+  .artikkelitaulukko table { min-width: 30rem; font-size: 1rem; }
 }

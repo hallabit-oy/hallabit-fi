@@ -1,4 +1,3 @@
-/* HallaTalent roolipolut ajo6: vaiheiden vaakakaruselli. Kopio Työpaikat-karusellin tpKaruselli-funktiosta sellaisenaan; poistettu vain kortin napautus (vaiheissa ainoa linkki on Lue lisää). Lisätty nuolipainikkeet ja näppäimet saman demon ohjauksesta. */
 (function(){
   function tpVahennetty() {
     return (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) || !!(window.khVaihto && window.khVaihto.reduce && window.khVaihto.reduce());
@@ -85,7 +84,6 @@
     };
     asetaAlku();
   }
-  /* Nuolet: kytkeNuolet sellaisenaan. Askel viimeisestä eteenpäin vierii kloonikorttiin, jonka jälkeen tasaa hyppää ensimmäiseen. */
   function kytkeNuolet(o, askel){
     o.addEventListener('click', function(ev){
       var b = ev.target.closest && ev.target.closest('.kh-nuoli'); if (!b) return;

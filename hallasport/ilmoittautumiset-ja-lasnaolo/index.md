@@ -9,13 +9,14 @@ description: "Huoltaja ilmoittaa lapsen treeneihin. Valmentaja näkee vastausmä
 lead: "Ilmoittautuminen treeneihin antaa valmentajalle aikaa suunnitella harjoitus oikealle ryhmälle. Kentällä kuitattu läsnäolo kertoo puolestaan, ketkä lopulta osallistuivat. HallaSportissa molemmat tiedot liittyvät samaan harjoitukseen."
 category: "ominaisuus"
 order: 4
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Ilmoittautumiset ja läsnäolot","path":"/hallasport/ilmoittautumiset-ja-lasnaolo/"}]
 image: "/hallasport/ilmoittautumiset-ja-lasnaolo/jakokuva.jpg"
 product: "HallaSport"
 faq: [{"q":"Onko vastaamatta jättänyt pelaaja poissa?","a":"Vastaus puuttuu, joten osallistuminen on vielä auki. Jos pelaajamäärä ratkaisee harjoituksen toteutumisen, muistuta vastaamattomia ja kerro mihin mennessä tarvitset tiedon."},{"q":"Mitä tehdään, jos lapsi sairastuu vastauksen jälkeen?","a":"Perhe päivittää osallistumistiedon joukkueen ohjeen mukaan. Jos lähtö on aivan käsillä, tieto kannattaa välittää myös harjoituksesta vastaavalle henkilölle sovittua kanavaa pitkin."},{"q":"Miksi lopullista osallistumista seurataan?","a":"Valmennus voi vertailla suunniteltuja ja toteutuneita ryhmäkokoja. Kun poissaoloja tarkastellaan jakson yli, joukkue pystyy pohtimaan harjoitusajan, paikan ja muun kuormituksen käytännön vaikutuksia."}]
 related: ["/hallasport/kalenteri/","/hallasport/peliaika/","/hallasport/valmentajalle/","/hallasport/huoltajalle/"]
-editorial_notes: ["TODO: Täydennä omistajan hyväksymillä, henkilötiedottomilla puhelin- ja työpöytäkuvilla sekä vaihekuvilla."]
+screen: {"src": "/hallasport/img/ominaisuudet/ilmoittautumiset-ja-lasnaolo.webp", "width": 315, "height": 216, "alt": "Valmentajan ilmoittautumisnäkymässä osallistujat jakautuvat tulossa oleviin, poissa oleviin ja vastaamattomiin.", "caption": "Valmentaja näkee vastaustilanteen ennen harjoitusta ja voi muistuttaa vastaamattomia."}
+product_reason: "Valmentaja näkee ennen harjoitusta vastaukset ja voi kirjata saman tapahtuman toteutuneen läsnäolon kentällä."
 ---
 
 ## Tee vastaamisesta helppoa perheelle
@@ -59,7 +60,3 @@ Vanhempainillassa ilmoittautumista kannattaa harjoitella yhden oikean tulevan tr
 ## Kenelle toiminto sopii?
 
 [Valmentaja](/hallasport/valmentajalle/) tarvitsee määrän ennen harjoituksen suunnittelua. Huoltaja antaa lapsensa vastauksen, ja paikalla oleva aikuinen tarkistaa toteutuneen läsnäolon.
-
-## Miksi HallaSport?
-
-Ilmoittautuminen ja paikallaolon tarkistus kuvaavat saman tapahtuman eri hetkiä. Kun molemmat ovat joukkueen käytössä, harjoitusmäärän selvittäminen jälkikäteen on helpompaa.

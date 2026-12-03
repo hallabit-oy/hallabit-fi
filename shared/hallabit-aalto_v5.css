@@ -1,28 +1,9 @@
-/*
-HallaBit aalto v5, 30.11.2026. Luonnos, go: ei vielä.
-Pohja: hallabit-aalto_v4.css sellaisenaan (rivit 1-80 kopioitu), muutokset Villen päätöksellä 30.11.2026 klo 9.22 ja 9.23:
-  1. Esisumennus: aaltokerrokset (.v4-huntu, .v4-paa, .v4-valo) ovat valmiiksi sumennettuja WebP-kuvia
-     (hallabit-aalto_v5/, v4:n SVG + blur 30/16/10 ja mobiilissa 22/12/8 renderöity kerran). Live filter: blur on pois.
-     Opasiteetit, koot (136 %), keinun kestot, easing ja keyframet ovat v4:n arvot sellaisenaan. Liike on vain transform.
-  2. Ruudun ulkopuolella aaltojen animaatio pysähtyy ja will-change vapautuu (.hb5-tauko, hallabit-aalto_v5.js).
-  3. Koodisade piirretään vain sisältöalueen levyiseen keskitettyyn kankaaseen (sisällön max-leveys 1120 px,
-     HallaTalentin etusivulla 1180 px), ja se häivytetään sivuja kohti enintään 120 px matkalla.
-  4. v5c: alareunan utu on omassa koko levyisessä kankaassa (canvas.hb5-utu), joten se ei katoa sivuilta.
-v4:n alkuperäinen kuvaus:
-Saumaton utuaalto #tiimi #0B2A5B > #connect #EEF4FB ja pystysuora koodisade ylhäältä alas.
-Rakenne (periaate otettu HallaSportin utuaalto_v2.css:stä, polut ja värit omia):
-  1. vyöhykkeen tausta: 33 pysähdyksen smootherstep-liuku, reunoilla tasan naapuriosion väri (0 px sauma)
-  2. .v4-kehys: pystymaski häivyttää sumennetut jäänsiniset nauhat nollaan ennen ylä- ja alareunaa
-  3. canvas.hb4-sade (hallabit-aalto_v4.js): kaksi syvyystasoa putoavia merkkijonoja, kirkas kärkimerkki
-     ja hiipuva häntä, alareunassa aaltomainen utu, johon sade liukenee. Oma pystymaski.
-prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän pysäytyskuvan.
-*/
 .v4-vyohyke {
   position: relative;
   display: block;
   width: 100%;
   height: clamp(250px, 27vw, 390px);
-  margin: -1px 0; /* 1 px limitys: reunarivit ovat naapuriosion värisiä, joten alipikselirakoa ei synny */
+  margin: -1px 0;
   overflow: hidden;
   pointer-events: none;
   line-height: 0;
@@ -47,22 +28,16 @@ prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän 
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   transform: translate3d(0, 0, 0);
-  background-repeat: no-repeat; /* v5: esisumennettu kuva venyy kerroksen kokoiseksi kuten v4:n SVG (preserveAspectRatio none) */
+  background-repeat: no-repeat;
   background-size: 100% 100%;
 }
-/* v5: inline-SVG jää sivulle muuttumattomana, mutta sitä ei piirretä. Kuva korvaa sen. */
 .v4-kerros svg { display: none; }
-/* v5: v4 rivit 43-45 ilman filter: blur -arvoa (sumennus on kuvassa). Opasiteetti ja animaatio sellaisenaan. */
 .v4-huntu { opacity: .66; animation: hb4-keinu-a 24s cubic-bezier(.45,.05,.55,.95) infinite alternate; }
 .v4-paa   { opacity: .62; animation: hb4-keinu-b 20s cubic-bezier(.45,.05,.55,.95) infinite alternate; }
 .v4-valo  { opacity: .50; animation: hb4-keinu-c 28s cubic-bezier(.45,.05,.55,.95) infinite alternate; }
 @keyframes hb4-keinu-a { 0% { transform: translate3d(-4.2%, 4px, 0) scaleY(.96); } 50% { transform: translate3d(.6%, -5px, 0) scaleY(1.05); } 100% { transform: translate3d(4.4%, 2px, 0) scaleY(.98); } }
 @keyframes hb4-keinu-b { 0% { transform: translate3d(4.8%, -3px, 0) scaleY(1.04); } 50% { transform: translate3d(-.4%, 5px, 0) scaleY(.95); } 100% { transform: translate3d(-5%, -4px, 0) scaleY(1.03); } }
 @keyframes hb4-keinu-c { 0% { transform: translate3d(-3.4%, -2px, 0) scaleY(1.03); } 100% { transform: translate3d(3.8%, 4px, 0) scaleY(.97); } }
-/* v5: esisumennetut kuvat. Kuvasarja valitaan leveyden mukaan, koska v4:n blur on kiinteä px-arvo:
-   390 (enint. 600 px), 1280 (601-1599 px), 1920 (1600-2239 px), 2560 (2240-3199 px), 3840 (vähintään 3200 px).
-   Sarja a: index.html rivien 560-562 SVG:t (etusivun kolme vyöhykettä ja HallaTalentin ht4-hero-polku, sama SVG).
-   Sarja b: hallatalent/index.html rivien 616-618 SVG:t (ht4-kohtaavat-oppaat). */
 .v4-huntu { background-image: url("hallabit-aalto_v5/hb5-a-huntu-1920.webp"); }
 .v4-paa   { background-image: url("hallabit-aalto_v5/hb5-a-paa-1920.webp"); }
 .v4-valo  { background-image: url("hallabit-aalto_v5/hb5-a-valo-1920.webp"); }
@@ -101,7 +76,6 @@ prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän 
   .ht4-kohtaavat-oppaat .v4-paa { background-image: url("hallabit-aalto_v5/hb5-b-paa-390.webp"); }
   .ht4-kohtaavat-oppaat .v4-valo { background-image: url("hallabit-aalto_v5/hb5-b-valo-390.webp"); }
 }
-/* v5: ruudun ulkopuolella tauko (hallabit-aalto_v5.js asettaa luokan IntersectionObserverilla). Näkyvä vyöhyke ei muutu. */
 .v4-vyohyke.hb5-tauko .v4-kerros { animation-play-state: paused; will-change: auto; }
 
 .hb4-sade {
@@ -113,10 +87,6 @@ prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän 
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, transparent 2%, rgba(0,0,0,.5) 9%, #000 18%, #000 84%, rgba(0,0,0,.5) 92%, transparent 98%, transparent 100%);
   mask-image: linear-gradient(180deg, transparent 0%, transparent 2%, rgba(0,0,0,.5) 9%, #000 18%, #000 84%, rgba(0,0,0,.5) 92%, transparent 98%, transparent 100%);
 }
-/* v5: sade vain sisältöalueen kohdalla (Ville 30.11.2026 klo 9.23). Kangas on sisällön max-levyinen ja keskitetty.
-   --hb5-sisalto: index.html rivi 19 ja hallatalent-artikkeli_v1i.css rivi 37 .wrap leveys enintään 1120px; HallaTalentin etusivu hallatalent/index.html rivi 69 .wrap max-width 1180px.
-   Häivytys sivuja kohti: enintään 120 px, mutta vain sen verran kuin näkymässä on tilaa sisällön ulkopuolella, joten
-   enintään 1120 px leveällä (myös mobiili 390) kangas on koko levyinen ilman häivytystä kuten v4:ssä. Rampin muoto smoothstep. */
 .hb4-sade {
   --hb5-sisalto: 1120px;
   --hb5-hv: clamp(0px, (100vw - var(--hb5-sisalto)) / 2, 120px);
@@ -132,9 +102,6 @@ prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän 
   mask-composite: intersect;
 }
 .ht4-hero-polku .hb4-sade, .ht4-kohtaavat-oppaat .hb4-sade { --hb5-sisalto: 1180px; }
-/* v5c: alareunan utu koko levyisenä sateen päällä (hallabit-aalto_v5.js). Kangas kattaa vyöhykkeen alaosan 45 % - 100 %.
-   Pystymaski on .hb4-saden maski (v4 rivi 57) muunnettuna tämän kankaan koordinaatteihin: (p - 45) / 55,
-   eli 84 % > 70.909 %, 92 % > 85.455 %, 98 % > 96.364 %. Yläosan pysähdykset 2 - 18 % jäävät kankaan yläpuolelle. */
 .hb5-utu {
   position: absolute;
   left: 0;
@@ -146,21 +113,14 @@ prefers-reduced-motion: reduce: 0 CSS-animaatiota, JS piirtää yhden terävän 
   mask-image: linear-gradient(180deg, #000 0%, #000 70.909%, rgba(0,0,0,.5) 85.455%, transparent 96.364%, transparent 100%);
 }
 
-/* v4: sumea sisarkangas (JS luo), merkit tarkentuvat yläreunassa ja sumenevat alareunan utuun */
 .hb4-sade-sumea { filter: blur(2.2px); }
 
-/* v7c (27.11.2026, HAL-26): kaksi uutta vyöhykettä vaaleasta navyyn (Villen pyyntö klo 23.07).
-   Tausta on hb4-matrixin oma liuku käänteisenä; vaalea pää korjattu naapuriosion tarkkaan väriin painottamalla
-   korjausta liukuvärin vaaleusosuudella, joten reunoilla on tasan naapuriosion väri (0 px sauma).
-   .hb4-mika-tiimi: #mika #F3F6F5 > #tiimi #0B2A5B, nauhat peilattu vaakasuunnassa (eri muoto kuin hb4-matrix).
-   .hb4-yhteys-ala: #yhteys #E6ECEA > footer.f #0B2A5B. */
 .hb4-mika-tiimi { background: linear-gradient(180deg, #F3F6F5 0%, #F3F6F5 3.12%, #F3F6F5 6.25%, #F2F5F5 9.38%, #F0F4F4 12.5%, #ECF2F4 15.62%, #E6EFF3 18.75%, #DEEBF2 21.88%, #D2E4F2 25%, #C2DBEF 28.12%, #B0D0EA 31.25%, #9BC0E3 34.38%, #81ACD7 37.5%, #6695C9 40.62%, #4C7FBA 43.75%, #3A6EAB 46.88%, #2C5F9A 50%, #23518C 53.12%, #1B467F 56.25%, #153E75 59.38%, #11386E 62.5%, #0F3368 65.62%, #0D3063 68.75%, #0C2D60 71.88%, #0C2C5E 75%, #0B2B5D 78.12%, #0B2B5C 81.25%, #0B2B5C 84.38%, #0B2A5B 87.5%, #0B2A5B 90.62%, #0B2A5B 93.75%, #0B2A5B 96.88%, #0B2A5B 100%); }
 .hb4-yhteys-ala { background: linear-gradient(180deg, #E6ECEA 0%, #E6ECEA 3.12%, #E6ECEA 6.25%, #E5EBEA 9.38%, #E3EAE9 12.5%, #DFE8E9 15.62%, #D9E5E9 18.75%, #D1E1E8 21.88%, #C6DBE8 25%, #B7D2E5 28.12%, #A6C8E1 31.25%, #91B9DB 34.38%, #79A6D0 37.5%, #5F90C3 40.62%, #477BB5 43.75%, #356AA7 46.88%, #295C98 50%, #204F8A 53.12%, #19457E 56.25%, #143D74 59.38%, #10376D 62.5%, #0F3367 65.62%, #0D3063 68.75%, #0C2D60 71.88%, #0C2C5E 75%, #0B2B5D 78.12%, #0B2B5C 81.25%, #0B2B5C 84.38%, #0B2A5B 87.5%, #0B2A5B 90.62%, #0B2A5B 93.75%, #0B2A5B 96.88%, #0B2A5B 100%); }
 .hb4-peili .v4-kehys { transform: scaleX(-1); }
 
 @media (max-width: 600px) {
   .v4-vyohyke { height: clamp(230px, 62vw, 280px); }
-  /* v5: v4:n mobiiliblur 22/12/8 (v4 rivit 74-76) on 390-kuvasarjassa. */
 }
 @media (prefers-reduced-motion: reduce) {
   .v4-huntu, .v4-paa, .v4-valo { animation: none !important; }

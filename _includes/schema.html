@@ -38,13 +38,13 @@
           "@type": "Offer", "url": "{{ canonical }}#hinnasto",
           "name": {% if page.lang == 'en' %}"Monthly plan per team"{% else %}"Kuukausihinta joukkueelle"{% endif %},
           "price": "8.90", "priceCurrency": "EUR",
-          "priceSpecification": {"@type": "UnitPriceSpecification", "price": "8.90", "priceCurrency": "EUR", "unitCode": "MON"}
+          "priceSpecification": {"@type": "UnitPriceSpecification", "price": "8.90", "priceCurrency": "EUR", "valueAddedTaxIncluded": false, "unitCode": "MON"}
         },
         {
           "@type": "Offer", "url": "{{ canonical }}#hinnasto",
           "name": {% if page.lang == 'en' %}"Annual plan per team"{% else %}"Vuosihinta joukkueelle"{% endif %},
           "price": "89.90", "priceCurrency": "EUR",
-          "priceSpecification": {"@type": "UnitPriceSpecification", "price": "89.90", "priceCurrency": "EUR", "unitCode": "ANN"}
+          "priceSpecification": {"@type": "UnitPriceSpecification", "price": "89.90", "priceCurrency": "EUR", "valueAddedTaxIncluded": false, "unitCode": "ANN"}
         }
       ]
       {% endif %}

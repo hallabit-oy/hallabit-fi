@@ -1,9 +1,4 @@
-/* HallaTalent v7f5 (28.11.2026): ylä- ja alapalkki HallaSportin mallin mukaan.
-   Rakenne ja pohjatyylit tulevat tiedostosta shared/sport-valikko.css (ladataan ennen tätä tiedostoa).
-   Tässä tiedostossa vain HallaTalentin värit ja kaksi pientä säätöä.
-   v7f6: logon korkeus 36 px yläpalkissa. */
 
-/* Muuttujat samat kuin hallatalent-artikkeli_v1i.css rivit 4 ja 9 välillä, jotta etusivulla ja alasivuilla on samat arvot. */
 :root {
   --sport-navy: #0b2a5b;
   --sport-sininen: #0b2a5b;
@@ -13,16 +8,11 @@
   --sport-reuna: #c9d8ea;
 }
 
-/* Yläpalkki: HallaTalentin entinen korkeus 68 px ja ohut jääsininen alareuna. */
 header.top { border-bottom-color: rgba(124, 192, 255, .18); }
 header.top .wrap { min-height: 68px; }
 
-/* Logo v1d P: korkeus 36 px kuten viitesivulla ja HallaSportin yläpalkissa. */
 .top .wm img { width: auto; height: 36px; }
 
-/* ajo8c (Ville 29.11. klo 16.55): logolinkin hover- ja focus-visible-korostukselle samat pyöristetyt reunat ja vaakapadding kuin muilla yläpalkin linkeillä.
-   Arvot kopioitu tiedostosta shared/sport-valikko.css: rivit 39 ja 40 (padding 0 10px, border-radius 6px), 44 (hover-tausta #ffffff20) ja 46 (focus-visible-ääriviiva 2px valkoinen, etäisyys 2px).
-   Korostus piirretään ::before-pseudoelementtiin, joka ulottuu 10 px logon kummallekin puolelle, joten logon ja palkin sijainti ja koko eivät muutu. */
 .top .wm { position: relative; z-index: 0; }
 .top .wm::before { content: ""; position: absolute; top: 0; right: -10px; bottom: 0; left: -10px; z-index: -1; border-radius: 6px; pointer-events: none; }
 .top a.wm:hover { background-color: transparent; }
@@ -30,7 +20,6 @@ header.top .wrap { min-height: 68px; }
 .top .wm:focus-visible { outline: none; }
 .top .wm:focus-visible::before { outline: 2px solid white; outline-offset: 2px; }
 
-/* Alatunnisteen Evästeasetukset-painike: kopioitu tiedostosta hallasport/shared/hallasport_v6_evasteet.css. */
 footer.f .f-linkit button.hbs-avaa {
   display: flex;
   align-items: center;
@@ -54,11 +43,6 @@ footer.f .f-linkit button.hbs-avaa {
 }
 footer.f .f-linkit button.hbs-avaa:focus-visible { outline: 2px solid white; outline-offset: 2px; border-radius: 2px; }
 
-/* 30.11.2026: tietokoneella alatunnisteen linkkien riviväli sama kuin vasemmassa
-   sarakkeessa (16 px, rivikorkeus 26 px). Puhelimessa (enintään 600 px) säilyy
-   näkyvä 44 px korkeus (HAL-23). Kosketusalue pysyy 44 px:nä myös tietokoneella
-   päällekkäisen paddingin ja negatiivisen marginin avulla, sama malli kuin
-   hallabit.fi:n f-kosketus-v1:ssä ja HallaSportin hallasport_v6_evasteet.css:ssä. */
 @media (min-width: 601px) {
   footer.f { line-height: 26px; }
   footer.f a,
@@ -85,8 +69,6 @@ footer.f .f-linkit button.hbs-avaa:focus-visible { outline: 2px solid white; out
   }
 }
 
-/* HallaTalent mobiili v1 vaihtoehto A: alatunniste vain alle 720 px. Levea nakyma ennallaan (shared/sport-valikko.css).
-   Kosketusalue 44 px pysyy (sport-valikko.css rivi 159 ja tama tiedosto rivit 34-51). */
 @media (max-width:719px){
   footer.f{padding:32px 0 calc(32px + env(safe-area-inset-bottom))}
   footer.f .flogo{margin-bottom:8px}

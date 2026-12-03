@@ -1,18 +1,3 @@
-/* v7 vari-kaanto: erillinen ylikirjoitus, ei muuta net_v8.js / net.css / halla-net_v2b.js.
-   Lahde: livesivu https://hallabit.fi/hallalink/ (curl 23.11.2026 14.04 EET, MD5 tasmasi
-   paikalliseen 01_Sivu/hallalink/ kopioon, ks. 06_Mittaukset/live_hallalink_md5.txt).
-
-   1) Varien kaanto. HallaLinkin kartta on vaalealla osiolla: tavalliset solmut
-      background:var(--bg) / color:var(--ink) / border:var(--ink). HallaSportin kartta
-      on navy-osiossa #piirteet.section.alt, jossa merkit on jo kaannetty
-      (--ink:#F3F6F5, --bg:#24527F, --soft:#C9D6E6, tausta #143A6B). Siksi net.css:n
-      var(--bg)/var(--ink) -saannot tuottavat tassa osiossa vaalean tekstin ja reunan
-      tummalla taytolla ilman erillista solmutason varien vaihtoa.
-
-   2) HallaSport-ydin (.n.core) ja HallaBit (.n.kt): vihrea #5CCB8A, teksti navy #0B2A5B
-      (kontrasti 6,93:1, WCAG AA). halla-net_v2b.js asettaa niille --frost-liukuvan
-      taustakuvan; tama tiedosto poistaa sen (!important), koska vari ei ole HallaLinkin
-      sininen liuku. */
 
 #piirteet .net .n.core,
 #piirteet .net .n.kt{
@@ -41,8 +26,6 @@
   background:#5CCB8A;
 }
 
-/* 44 px kosketuskohde (HallaLinkin solmut ovat jo suurimmat osin yli taman;
-   varmistus kapeassa pinossa ja lyhyilla otsikoilla). */
 #piirteet .net .n{
   min-height:44px;
   box-sizing:border-box;
@@ -60,7 +43,6 @@
 @media (max-width: 359px) {
   html #piirteet .net .n { --ow: 250px; }
 }
-/* Lähde: 01_Sivu/hallalink/index.html, rivit 391-393 (v3x). */
 #piirteet .net .n{display:flex;flex-direction:column;justify-content:center;align-items:stretch;text-align:center}
 #piirteet .net .n>b,#piirteet .net .n>span{text-align:center}
 #piirteet .net .n .more{text-align:left}

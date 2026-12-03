@@ -1,19 +1,3 @@
-/*
-HallaBit aalto v4, HAL-25 27.11.2026 (Halla). Luonnos, go: ei vielä.
-Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvuuksia.
-- kaksi syvyystasoa: taaempi himmeä pienempi merkistö ja etummainen terävämpi
-- jokaisella jonolla kirkas jäänvalkoinen kärkimerkki ja tasaisesti hiipuva häntä
-- merkit pysyvät sarakkeen riveillä ja vaihtuvat välillä, kärki liukuu portaattomasti
-- sade syttyy navy-yläreunasta ja liukenee alareunan aaltomaiseen utuun
-- prefers-reduced-motion: reduce piirtää yhden pysäytyskuvan, ei animaatiosilmukkaa
-- v4 (Ville 27.11.2026 klo 22.05): ylä- ja alareunassa merkit tulevat esiin ja liukenevat pehmeästi sumeina.
-  Jokainen merkki jaetaan kahdelle kankaalle: terävälle ja sen alla olevalle sumealle (CSS blur).
-  Osuus sumealle kasvaa yläreunaa ja alareunan aaltoutua kohti, joten merkki tarkentuu tullessaan ja sumenee lähtiessään.
-- v7c (27.11.2026, HAL-26): kaikki canvas.hb4-sade-kankaat alustetaan (querySelectorAll), jokaisella oma
-  IntersectionObserver ja oma .hb4-sade-sumea-sisarkangas. Vyöhykekohtaiset asetukset canvas-elementin data-attribuuteista:
-  data-utu="r,g,b;r,g,b;r,g,b" (alareunan utuliuku, oletus vaalea #EEF4FB kuten ennen) ja data-siemen (eri sadekuvio).
-  prefers-reduced-motion: reduce pysäyttää kaikki vyöhykkeet.
-*/
 (function () {
   'use strict';
   var kankaat = document.querySelectorAll('canvas.hb4-sade');
@@ -35,7 +19,6 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
   }
   function sstep(a, b, x) { var t = (x - a) / (b - a); t = t < 0 ? 0 : t > 1 ? 1 : t; return t * t * (3 - 2 * t); }
 
-  /* koko px, rako = sarakeväli, rivi = rivikorkeus, v = nopeus px/s, hanta = hännän pituus riveinä */
   var TASOT = [
     { koko: 10, rako: 12, rivi: 12, v: [22, 40], hanta: [8, 16], a: 0.36, karki: [188, 218, 250], vari: [92, 144, 206], tasa: [66, 114, 180] },
     { koko: 12, rako: 17, rivi: 15, v: [38, 70], hanta: [9, 19], a: 0.64, karki: [214, 234, 254], vari: [118, 176, 236], tasa: [78, 132, 200] },
@@ -44,14 +27,12 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
 
   function Sade(kangas) {
     this.c = kangas; this.ctx = kangas.getContext('2d');
-    /* v4: sumea sisarkangas terävän alle */
     var su = document.createElement('canvas');
     su.className = 'hb4-sade hb4-sade-sumea';
     su.setAttribute('aria-hidden', 'true');
     kangas.parentNode.insertBefore(su, kangas);
     this.cs = su; this.ctxS = su.getContext('2d');
     this.W = 0; this.H = 0; this.tasot = []; this.nakyy = true; this.kaynnissa = false;
-    /* v7c: vyöhykekohtainen utuväri ja siemen */
     this.utu = ['rgb(214,231,248)', 'rgb(230,239,250)', 'rgb(238,244,251)'];
     var du = kangas.getAttribute('data-utu');
     if (du) { var osat = du.split(';'); if (osat.length === 3) this.utu = osat.map(function (x) { return 'rgb(' + x.trim() + ')'; }); }
@@ -103,7 +84,6 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
     s.y = alku ? (r() * (H * 1.5 + s.hanta * T.rivi) - H * 0.4) : -(r() * H * 0.35) - T.rivi;
     s.viimeRivi = Math.floor((s.y - s.siirto) / T.rivi);
   };
-  /* Alareunan aaltomainen uturaja: sade liukenee tähän, utu peittää sen alle */
   Sade.prototype.utuRaja = function (x, t) {
     var H = this.H, W = this.W;
     var l1 = Math.max(W * 0.9, 560), l2 = Math.max(W * 0.38, 260);
@@ -170,7 +150,6 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
           var hanta = 1 - ika / (s.hanta + 1);
           if (hanta <= 0) continue;
           var verho = sstep(H * 0.01, H * 0.27, y) * (1 - sstep(raja - H * 0.26, raja + H * 0.03, y));
-          /* sumeus 0..1: yläreunan 25 %:n vyöhyke ja alareunan aaltoudun edessä oleva vyöhyke */
           var sumeus = Math.max(1 - sstep(H * 0.05, H * 0.27, y), sstep(raja - H * 0.30, raja - H * 0.04, y));
           var al = T.a * Math.pow(hanta, 1.5) * verho;
           if (al < 0.012) continue;
@@ -216,7 +195,6 @@ Pystysuora koodisade utuaallon sisällä, ylhäältä alas. Ei ulkoisia riippuvu
     });
     for (i = 0; i < sateet.length; i++) ro.observe(sateet[i].c);
   }
-  /* v7c: IntersectionObserver on nyt jokaisella Sade-oliolla omansa (konstruktorissa). */
   document.addEventListener('visibilitychange', kaikki);
   if (mq) { if (mq.addEventListener) mq.addEventListener('change', kaikki); else if (mq.addListener) mq.addListener(kaikki); }
   kaikki();

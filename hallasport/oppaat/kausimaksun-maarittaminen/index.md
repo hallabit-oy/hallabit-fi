@@ -5,15 +5,17 @@ permalink: "/hallasport/oppaat/kausimaksun-maarittaminen/"
 title: "Mitä kausimaksu sisältää ja miten se lasketaan | HallaSport"
 heading: "Mitä kausimaksuun sisältyy ja miten se lasketaan?"
 label: "Kausimaksun laskeminen"
-description: "Rakenna kausimaksu kustannuksista, muista tuloista ja maksavien osallistujien määrästä. Lue laskuesimerkki ja ohje perheille viestimiseen."
+description: "Kausimaksun laskeminen alkaa yhteisistä kuluista ja varmistuneista tuloista. Vertaa taulukosta 18 ja 16 maksajan vuosiosuutta ja laske joukkueesi maksu."
 lead: "Kausimaksu kertoo perheelle sen osuuden, jonka joukkue tarvitsee yhteisen toimintansa rahoittamiseen. Laskelma kannattaa rakentaa kauden todellisista hankinnoista ja sitoumuksista. Edellisen vuoden maksu antaa vertailukohdan, mutta harjoitusvuorojen tai pelaajamäärän muutos voi tehdä vanhasta summasta harhaanjohtavan."
 category: "opas"
 order: 5
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Kausimaksun laskeminen","path":"/hallasport/oppaat/kausimaksun-maarittaminen/"}]
 image: "/hallasport/img/og-hallasport-fi-v3.jpg"
 product: "HallaSport"
 related: ["/hallasport/kausimaksut/","/hallasport/rahastonhoitajalle/","/hallasport/seuran-talous/"]
+faq: [{"q": "Miten kausimaksu lasketaan?", "a": "Vähennä yhteisistä kuluista varmistuneet muut tulot. Jos päätös on jakaa jäljelle jäävä osuus tasan, jaa summa maksavien pelaajien määrällä."}, {"q": "Lasketaanko suunniteltu talkootulo tuloksi?", "a": "Pidä epävarmat tulot erillään varmistuneista. Ilmoita perheille, milloin summa tarkistetaan ja miten toteutunut tulo vaikuttaa seuraavaan erään."}, {"q": "Muuttuuko maksu aina, jos kaksi pelaajaa jää pois?", "a": "Laske ensin, mitkä yhteiset kulut säilyvät ja mitkä pienenevät osallistujamäärän mukana. Tee uusi jako tämän laskelman perusteella."}]
+product_reason: "HallaSportissa huoltaja näkee lapsensa maksuerät ja rahastonhoitaja voi seurata, mitkä erät ovat vielä auki."
 ---
 
 ## Kokoa menot toiminnan mukaan
@@ -26,7 +28,17 @@ Aiemmalta kaudelta käytettävissä olevat varat tai jo sovittu muu rahoitus voi
 
 ## Laskuesimerkki vanhempainiltaan
 
-Kuvitteellisen joukkueen yhteiset kulut ovat 9 000 euroa ja varmistuneet muut tulot 1 800 euroa. Perheiltä jää kerättäväksi 7 200 euroa. Jos kustannukset jaetaan tasan 18 maksavalle pelaajalle, osuus on 400 euroa pelaajalta. Kahdessa yhtä suuressa erässä se tarkoittaa 200 euroa erää kohti. Jos maksajia onkin 16, samalla budjetilla osuus on 450 euroa. Luvut havainnollistavat laskutapaa, ja joukkue korvaa ne omilla päätöksillään.
+Esimerkin luvut ovat kuvitteellisia. Molemmissa vaihtoehdoissa joukkueen toiminta ja varmistuneet tulot ovat samat.
+
+| Laskelman erä | 18 maksajaa | 16 maksajaa |
+| --- | ---: | ---: |
+| Yhteiset kulut | 9 000 € | 9 000 € |
+| Varmistuneet muut tulot | 1 800 € | 1 800 € |
+| Perheiltä kerättävä osuus | 7 200 € | 7 200 € |
+| Kausimaksu pelaajaa kohti | 400 € | 450 € |
+| Yksi kahdesta samansuuruisesta erästä | 200 € | 225 € |
+
+Taulukon kahden viimeisen rivin avulla perhe näkee eron koko kauden hinnan ja ensimmäisen maksun välillä. Kirjoita maksupyyntöön erän numero, jotta huoltaja tunnistaa, mikä osa kaudesta on jo maksettu.
 
 ## Ajoita erät laskujen mukaan
 
@@ -54,3 +66,5 @@ Kun turnaus kuuluu kaikille tarkoitettuun kausiohjelmaan, näytä sekin budjetis
 Kun perhe kysyy, miksi tämän kauden maksu on viimevuotista suurempi, avaa yksi tai kaksi muutoksen tärkeintä syytä. Kasvoiko harjoitusvuorojen määrä, muuttuiko sarjaan osallistuminen vai jakaantuuko sama kustannus pienemmälle joukolle? Konkreettinen selitys auttaa perhettä vertaamaan kausia. Selitä myös, mikä vielä on arvio ja milloin arvio tarkistetaan.
 
 Sopikaa lopuksi, kuka tekee laskutuksen ja kuka tarkistaa ensimmäisen maksuerän ennen sen lähettämistä. Vertaa yhden esimerkkiperheen laskua vanhempainillassa jaettuun päätökseen. Ovatko summa, eräpäivä ja maksun kuvaus samat? Yhden tapauksen tarkistaminen tässä vaiheessa säästää koko ryhmältä korjausviestin myöhemmin.
+
+Kun vertailet joukkueen kauden menoja, tarkista myös käytössä olevien palveluiden laskutuskausi. [Urheiluseuran kotisivujen ja HallaSportin hinnasta](/hallasport/seuran-kotisivut/) näet, mitä kuukausi- ja vuosivaihtoehto sisältävät.

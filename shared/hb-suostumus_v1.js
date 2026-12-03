@@ -1,10 +1,3 @@
-/* HallaBit evästesuostumus ja Meta Pixel, v1 26.10.2026.
-   Oma skripti, ei kolmannen osapuolen suostumustyökalua.
-   Metan pikseli (fbevents.js) ladataan VAIN, kun kävijä on hyväksynyt markkinointievästeet.
-   Ei noscript-kuvapikseliä. Ainoa tapahtuma on PageView kerran sivunäyttöä kohden.
-   Valinta tallennetaan localStorageen avaimella hb_consent: {"v":1,"valinta":"hyvaksytty"|"hylatty","pvm":"YYYY-MM-DD"}.
-   Valinta kysytään uudelleen 12 kuukauden kuluttua.
-   Kieli: tekstit valitaan <html lang> mukaan (fi tai en). Suomenkielinen tuloste on sama kuin ennen. */
 (function () {
   'use strict';
   var PIXEL_ID = '1134712148925126';
@@ -59,7 +52,6 @@
     return o;
   }
 
-  /* Metan virallinen peruskoodi ilman noscript-kuvaa. Ajetaan vain hyväksynnän jälkeen. */
   function lataaMarkkinointi() {
     if (pikseliLadattu) return;
     pikseliLadattu = true;
@@ -81,7 +73,6 @@
       var s = document.getElementsByTagName('script')[0];
       s.parentNode.insertBefore(t, s);
     }
-    /* Ei automaattisia lisätapahtumia (painikeklikkaukset, sivun rakennetiedot). */
     window.fbq('set', 'autoConfig', false, PIXEL_ID);
     window.fbq('consent', 'grant');
     window.fbq('init', PIXEL_ID);
@@ -164,7 +155,6 @@
       '<button type="button" data-hbs="hyvaksy">' + T.hyvaksy + '</button>' +
       '<button type="button" data-hbs="hylkaa">' + T.hylkaa + '</button>' +
       '</div>';
-    /* Ensimmäiseksi bodyyn, jotta näppäimistön käyttäjä tavoittaa sen heti. */
     document.body.insertBefore(banneri, document.body.firstChild);
 
     banneri.addEventListener('click', function (e) {

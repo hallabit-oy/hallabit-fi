@@ -1,22 +1,14 @@
-/* HAL-26 v6 (27.11.2026): HallaSport-alisivun saumaton revontuliaalto (#F3F6F5 -> #0B2A5B)
-   ja tummansininen LYHYESTI-kaista, jonka alta siisti vaihto vaaleaan artikkelitaustaan (#F3F6F5).
-   Taustaliuku (41 pysähdyksen smoothstep #F3F6F5 -> #0B2A5B), 200 % silmukka, smoothstep-kehysmaski,
-   margin -1px 0 ja prefers-reduced-motion tulevat sellaisinaan tiedostosta ./shared/utuaalto_v2.css
-   (.hs-siirtyma.vyohyke-vaalea-tummaan, rivit 342-358). */
 .hs-siirtyma.hs-art-aalto-v6 {
   height: clamp(176px, 18vw, 248px);
 }
-/* Runsaat, näkyvät HallaSportin revontulikerrokset (sama perhe kuin /hallasport/ yläaalto) */
 .hs-art-aalto-v6 .kerros-huntu { filter: blur(18px); opacity: 0.90; }
 .hs-art-aalto-v6 .kerros-paa   { filter: blur(12px); opacity: 0.95; }
 .hs-art-aalto-v6 .kerros-valo  { filter: blur(7px);  opacity: 0.88; }
 
-/* Tasapainoinen väli heron ja aallon välissä */
 .artikkelin-alku > .wrap {
   padding-bottom: clamp(10px, 1.8vw, 22px);
 }
 
-/* Tummansininen LYHYESTI-kaista heti revontuliaallon alla (#0B2A5B, 0 px sauma) */
 .lyhyesti-kaista {
   position: relative;
   z-index: 2;
@@ -80,7 +72,6 @@
   display: block;
 }
 
-/* Siisti vaihto sinisestä kaistasta vaaleaan artikkelitaustaan (#F3F6F5) */
 .lyhyesti-kaista + .artikkelin-sarakkeet {
   padding-top: clamp(32px, 4.4vw, 56px);
 }

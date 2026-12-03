@@ -1,7 +1,3 @@
-/* HallaTalent ajo7: kohtaavien polkujen piirto vaiheittain. Polut-js:n IntersectionObserver lisää luokat anim ja nakyy kuten hallabit.fi #yhteys (ennallaan).
-   Tämä asettaa viiveet: hakija ja rekrytoija vuorotellen ylhäältä alas, sitten paluuviivat; kohtaamisen hetki --vp-kohtaaminen käynnistää ilotulituksen.
-   Nuolenkärjille asetetaan --vp-karki-viive ja --vp-karki-kesto samaan suhteeseen kuin hallabit.fi #yhteys (kärki 100 ms ennen viivan loppua, kesto 250 ms).
-   Ilotulitus kerran per sivulataus: sen jälkeen luokka vp-ilo-ohi piilottaa efektin pysyvästi. Vähennetty liike: ei piirtoa eikä efektiä. */
 (function(){
   var v=document.querySelector('.ht-kohtaavat .vp'); if(!v)return;
   var VIIVA=1200, VALI=350, PALUU=2000, LIMITYS=350, ILO=3000;

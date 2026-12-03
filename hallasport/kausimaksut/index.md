@@ -3,19 +3,20 @@ layout: "sisalto"
 lang: "fi"
 permalink: "/hallasport/kausimaksut/"
 title: "Kausimaksujen laskutus urheiluseuralle | HallaSport"
-heading: "Kausimaksujen laskutus urheiluseuralle ilman erillistä maksulistaa"
+heading: "Kausimaksujen laskutus joukkueelle HallaSportissa"
 label: "Kausimaksujen laskutus"
 description: "Kokoa kausi-, leiri- ja turnausmaksut lapsikohtaisesti. Huoltaja näkee avoimet maksut ja rahastonhoitaja voi selvittää viiveet. Pyydä esittely."
-lead: "Kausimaksujen laskutus alkaa usein yhdestä luvusta vanhempainillan esityksessä. Rahastonhoitajan työ alkaa siitä, kun summa täytyy kohdistaa oikeille pelaajille, huoltajille kertoa eräpäivä ja mahdolliset poikkeukset selvittää luottamuksellisesti."
+lead: "Rahastonhoitaja kohdistaa kausi-, leiri- ja turnausmaksut pelaajille. Huoltaja näkee, mitä lapsen maksu koskee, mikä sen eräpäivä on ja näkyykö suoritus jo maksettuna."
 category: "ominaisuus"
 order: 1
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Kausimaksujen laskutus","path":"/hallasport/kausimaksut/"}]
 image: "/hallasport/kausimaksut/jakokuva.jpg"
 product: "HallaSport"
 faq: [{"q":"Miten kahden sisaruksen maksut erottaa toisistaan?","a":"Huoltaja tarkistaa maksun lapsen kohdalta. Nimeä myös maksukausi ja joukkue niin, että perhe tunnistaa kumman lapsen syksyn harjoituksista tai turnauksesta on kyse."},{"q":"Pitääkö leirimaksu sisällyttää kausimaksuun?","a":"Seura sopii tämän talousarviossaan. Jos leirille ilmoittaudutaan erikseen, oma maksu auttaa näyttämään perheelle, mihin osallistumiseen summa liittyy."},{"q":"Mitä teen, jos maksu näkyy avoimena maksamisen jälkeen?","a":"Tarkista ensin saaja, summa, päivä ja käyttämäsi viite. Lähetä tiedot seuran nimeämälle yhteyshenkilölle yksityisesti. Odota selvitystä ennen kuin maksat saman erän uudelleen."}]
 related: ["/hallasport/kulukorvaukset/","/hallasport/seuran-talous/","/hallasport/rahastonhoitajalle/","/hallasport/oppaat/kausimaksun-maarittaminen/"]
-editorial_notes: ["TODO: Täydennä omistajan hyväksymillä, henkilötiedottomilla puhelin- ja työpöytäkuvilla sekä vaihekuvilla."]
+editorial_notes: ["TODO: Vahvista tuetut verkkomaksutavat ennen niiden nimeämistä."]
+product_reason: "Lapsikohtaiset maksut ja niiden maksutilanne näkyvät huoltajalle ja rahastonhoitajalle heidän omissa näkymissään."
 ---
 
 ## Erittele, mitä perheeltä veloitetaan
@@ -25,6 +26,10 @@ Harjoitusvuorot ja valmennus voivat kuulua kaikkien pelaajien yhteiseen kausimak
 HallaSportissa kausi-, leiri- ja turnausmaksut voidaan kohdistaa lapsikohtaisesti. Tämä on tärkeää myös saman perheen sisällä. Nuorempi sisarus voi käydä harjoituksissa koko kauden, kun vanhempi lähtee ensimmäistä kertaa kolmipäiväiseen turnaukseen. Maksun tarkoituksen pitää olla ymmärrettävissä vielä tiliotetta tarkistettaessa. Lyhyt nimi toimii, kun saman joukkueen viestinnässä käytetään johdonmukaisesti samoja sanoja.
 
 ## Näin se toimii
+
+1. Valitse joukkue, kausi ja pelaaja, jolle maksu kuuluu.
+2. Tarkista huoltajalle näkyvä maksun nimi, eräpäivä ja summa.
+3. Vertaa suoritusta avoimeen erään ja selvitä poikkeama ennen muistutusta.
 
 ### Rajaa maksajat ennen lähettämistä
 
@@ -46,7 +51,7 @@ Rahastonhoitaja ja joukkueenjohtaja voivat kauden aikana verrata keskenään mak
 
 Ajatellaan perhettä, jonka lapsi vaihtaa harjoitusryhmää kesken syksyn. Vanhan joukkueen viimeinen erä on saattanut olla jo maksettu, vaikka uuden joukkueen ensimmäinen maksu näkyy avoimena. Huoltajan kannalta tärkein kysymys on, laskutetaanko samasta ajasta kahdesti. Seuran vastaus kannattaa rakentaa päivämääristä ja maksun sisällöstä. Eri joukkueiden tilikaudet tai erilaiset kilpailukulut eivät välttämättä ole perheelle entuudestaan tuttuja.
 
-Verkossa maksaessa huoltajan kannattaa tarkistaa valitun lapsen nimi ja maksun tarkoitus ennen maksun vahvistamista. Maksutavan yksityiskohdat näkee maksun yhteydessä. Jos maksun joutuu keskeyttämään, avoimien maksujen näkymästä voi aloittaa tilanteen tarkistamisen. Epäselvästä suorituksesta kannattaa kysyä yhdeltä henkilöltä. Samaa kuittia ei ole tarpeen kierrättää valmentajan, joukkueenjohtajan ja koko hallituksen kautta.
+Ennen maksua huoltaja tarkistaa lapsen, joukkueen ja maksuerän. Jos maksu näkyy edelleen avoimena, vertaa tilitapahtuman summaa ja viitettä maksupyyntöön. Lähetä epäselvästä suorituksesta tiedot suoraan joukkueen rahastonhoitajalle, jotta samaa maksua ei peritä kahdesti.
 
 ## Tee tehtävästä siirrettävä seuraavalle rahastonhoitajalle
 
@@ -59,7 +64,3 @@ Kun maksukierros on päättynyt, kokoa seuraavaa kertaa varten lyhyt huomio siit
 ## Kenelle toiminto sopii?
 
 [Rahastonhoitaja](/hallasport/rahastonhoitajalle/) kohdistaa maksun oikealle pelaajalle. Huoltaja tarvitsee maksusta selitteen ja eräpäivän, joiden perusteella hän tunnistaa perheelle kuuluvan veloituksen.
-
-## Miksi HallaSport?
-
-Sama joukkuehinta pätee, vaikka mukana olisi monta eri maksua hoitavaa vapaaehtoista. Huoltajan näkymässä saman perheen lasten eri maksut on helpompi erottaa toisistaan.

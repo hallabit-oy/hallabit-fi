@@ -5,15 +5,17 @@ permalink: "/hallasport/lajit/salibandy/"
 title: "Salibandyseuran ja joukkueen sovellus | HallaSport"
 heading: "HallaSport salibandyseuran pelipäiviin"
 label: "Salibandy"
-description: "HallaSport salibandyseuran pelipäiviin. Tutustu joukkueen aikatauluihin, pelipäivän työnjakoon ja oman lajipohjan rakentamiseen."
+description: "Salibandyjoukkueen pelipäivä kokoaa pelaajat, kentälliset ja toimitsijat samaan halliin. Katso, miten hoidat ohjelman ja ilmoittautumiset HallaSportissa."
 lead: "Salibandyjoukkueen viikonloppuun voi mahtua useampi lyhyt peli sekä toimitsija- ja järjestelyvuoro. Joukkueenjohtajalle tärkeää on nähdä, mihin halliin perheet tulevat, milloin kentälliset muuttuvat ja kuka vastaa seuraavan ottelun valmisteluista."
 category: "laji"
 order: 4
-lastmod: "2026-11-26"
+lastmod: "2026-12-03"
 crumbs: [{"name":"HallaBit","path":"/"},{"name":"HallaSport","path":"/hallasport/"},{"name":"Lajit","path":"/hallasport/lajit/"},{"name":"Salibandy","path":"/hallasport/lajit/salibandy/"}]
 image: "/hallasport/img/og-hallasport-fi-v3.jpg"
 product: "HallaSport"
 related: ["/hallasport/ilmoittautumiset-ja-lasnaolo/","/hallasport/viestinta/","/hallasport/oppaat/joukkueenjohtajan-tehtavat/","/hallasport/tilastot/"]
+faq: [{"q": "Mistä tiedän, kuuluuko ryhmä Pelimaailmaan vai Säbäkipinään?", "a": "Tarkista järjestäjän antama sarjanimi, ikäluokka ja alue. Avaa sen jälkeen kyseisen kilpailun sääntötaulukko."}, {"q": "Miten samassa hallissa pelaavat kaksi ryhmää erottaa?", "a": "Kirjaa tapahtuman nimeen ryhmä ja merkitse pelikenttä sekä kokoontumispaikka. Tarkista osallistumiset molemmista ryhmistä."}, {"q": "Mistä huoltaja löytää oman toimitsijavuoronsa ohjeen?", "a": "Sopikaa joukkueen viestinnässä vuoron aika, paikka ja perehdyttäjä. Pelaajan ilmoittautuminen peliin on eri tieto kuin aikuisen järjestelytehtävä."}]
+product_reason: "HallaSportin joukkuekalenteri ja ilmoittautumiset auttavat valmentajaa kokoamaan ryhmät usean pelin turnauspäivään."
 ---
 
 ## Rakenna pelipäivä kentällisten ympärille
@@ -22,7 +24,11 @@ Kun päivän ensimmäinen peli päättyy ja seuraava alkaa toisella kentällä, 
 
 ## Pelimaailma ja Säbäkipinä
 
-Salibandyliitto julkaisee Pelimaailman ja Säbäkipinän säännöt erikseen. Pelimaailman kauden 2026-2027 ohjeessa suositellaan pelipäivää, johon voi kuulua useita lyhyempiä pelejä. Joukkueen on hyödyllistä tarkastella osallistumista koko päivän tasolla ja seurata samalla, kuinka ensimmäinen vaihto ja viimeisen pelin loppu jakautuvat lasten kesken. Tarkista oma ikäluokka, sarja ja sovellettavat säännöt ennen tapahtumaa. Lähde tarkistettu 26.11.2026. [Salibandyliiton alueellisten sarjojen säännöt](https://salibandy.fi/info-2/saannot/alueellisten-sarjojen-saannot/).
+Pelimaailman kauden 2026–27 säännöt kattavat poikien U11–U14- ja tyttöjen U12–U14-ikäluokkia. Säbäkipinän säännöt kuvaavat lasten pienpelisarjoja, esimerkiksi tyttöjen U10-sarjan kolmen kenttäpelaajan peliä. Alueiden pelimuodoissa on eroja ja ikäluokat voivat limittyä. Valitse joukkueen kilpailu sarjan nimen ja alueen perusteella. Lähteet tarkistettu 3.12.2026. [Salibandyliiton Pelimaailman säännöt](https://salibandy.fi/wp-content/uploads/2026/10/Pelimaailman_saannot__121026.pdf) ja [Säbäkipinän sarjakohtaiset säännöt](https://salibandy.fi/wp-content/uploads/2026/04/Sabakipina_saannot_202627.pdf).
+
+1. Varmista turnausohjelmasta ryhmän sarja ja ensimmäinen peliaika.
+2. Tarkista kyseisen sarjan säännöistä pelimuoto ja pelin kesto. Jaa ohjaajien tehtävät sen mukaan, onko ryhmiä samanaikaisesti usealla pelialueella.
+3. Merkitse joukkueen tapahtumaan erikseen kokoontuminen, pelit ja mahdollinen järjestelyvuoro. Yhden kentällisen pelaaja ja toimitsijavuorossa oleva aikuinen saattavat tarvita eri saapumisajan.
 
 ## Tilastointi sivurajan tuntumassa
 
@@ -31,7 +37,6 @@ Kirjuri tarvitsee oikean kokoonpanon sekä tiedon siitä, kumpaa peliä hän seu
 ## Kuka hoitaa hallivuoron?
 
 Kotiturnauksen järjestelyt ja pelaajien osallistuminen ovat kaksi eri tehtävää. Mukana oleva pelaaja ei automaattisesti tarkoita käytettävissä olevaa aikuista toimitsijapöytään. Lähetä vuorosta oma selkeä viesti, jossa näkyvät tehtävä, aloitusaika ja henkilö, jolta sijainen saa perehdytyksen. Jos hallivuoro tai turnausmaksu peritään erikseen, ilmoita kustannus ja kenelle se kuuluu jo kutsussa.
-
 
 ## Erota ottelun aloitus ja joukkueen kokoontuminen
 

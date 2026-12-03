@@ -1,21 +1,9 @@
-/*
-HallaLink aallot v5, HAL-25 27.11.2026 (Halla). Luonnos, go: ei vielä.
-Kaksi saumatonta utuaaltoa HallaLinkin jäänsinisessä ja navy-paletissa:
-  .hl5-yla  hero #F3F6F5 > karuselli #0B2A5B
-  .hl5-ala  #hinnasto #F3F6F5 > #kokeile #143A6B
-Rakenne (periaate otettu HallaSportin utuaalto_v2.css:stä, polut ja värit omia):
-  1. vyöhykkeen tausta: 33 pysähdyksen smootherstep-liuku, reunoilla tasan naapuriosion väri (0 px sauma)
-  2. .v5-kehys: pystymaski häivyttää kaikki sumennetut nauhat nollaan ennen ylä- ja alareunaa
-  3. nauhat: runko, huntu, pää ja valo, kukin oma sumennus ja oma rytmi (translate3d, GPU)
-v5 (Ville 27.11.2026: "ota pois nodet"): solmuverkko, canvas ja JS poistettu. Pelkkä CSS.
-prefers-reduced-motion: reduce: 0 CSS-animaatiota, nauhat jäävät paikoilleen.
-*/
 .v5-vyohyke {
   position: relative;
   display: block;
   width: 100%;
   height: clamp(210px, 21vw, 310px);
-  margin: -1px 0; /* 1 px limitys: reunarivit ovat naapuriosion värisiä, joten alipikselirakoa ei synny */
+  margin: -1px 0;
   overflow: hidden;
   pointer-events: none;
   line-height: 0;

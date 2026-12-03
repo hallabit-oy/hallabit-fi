@@ -26,7 +26,7 @@
 
 "/hallasport/peliaika/":
   tunniste: "Ominaisuus · Peliaika"
-  johdanto: "Seuraa pelaajien minuutteja ja tarkastele otteluita yhdessä valmennuksen kanssa ennen seuraavaa peliä."
+  johdanto: "HallaSportin peliaikojen seurannassa valmentaja ja joukkueenjohtaja näkevät pelaajakohtaiset minuutit ottelun jälkeen ja voivat verrata niitä usean pelin ajalta."
   lyhyesti:
     - "Ottelun jälkeen valmentaja ja joukkueenjohtaja voivat tarkastella pelaajakohtaisia minuutteja."
     - "Toistuvat erot peliajassa erottuvat, kun otteluita katsotaan pidemmältä jaksolta."
@@ -35,7 +35,7 @@
 
 "/hallasport/kulukorvaukset/":
   tunniste: "Ominaisuus · Talous"
-  johdanto: "Valmentaja liittää kuitin kuluhakemukseen, hyväksyjä tarkistaa hankinnan ja rahastonhoitaja kohdistaa menon."
+  johdanto: "HallaSportissa hakija liittää ostokuitin kuluhakemukseen, hyväksyjä tarkistaa hankinnan ja rahastonhoitaja kohdistaa menon oikealle joukkueelle."
   lyhyesti:
     - "Valmentaja liittää kuitin kuluhakemukseen ja kertoo, mitä hankittiin ja mihin tarkoitukseen."
     - "Hyväksyjä tarkistaa hankinnan ennen maksua."
@@ -53,7 +53,7 @@
 
 "/hallasport/seuran-talous/":
   tunniste: "Ominaisuus · Talous"
-  johdanto: "Seuraa joukkueiden kustannuspaikkoja, kohdista viitemaksuja ja kokoa CSV-vienti kirjanpitoon."
+  johdanto: "Urheiluseuran kirjanpito kokoaa joukkueiden tulot ja menot samalta pankkitililtä. Urheiluseuran tilinpäätös perustuu tähän aineistoon sekä selvityksiin tilikauden avoimista eristä."
   lyhyesti:
     - "Joukkueiden tulot ja menot pysyvät erillään, vaikka seuralla on yksi yhteinen pankkitili."
     - "Viitemaksut kohdistetaan pankin aineistosta oikealle joukkueelle."
@@ -80,11 +80,11 @@
 
 "/hallasport/seuran-kotisivut/":
   tunniste: "Ominaisuus · Kotisivut"
-  johdanto: "Esittele joukkueet, julkaise seuran uutisia ja ohjaa kannattajat fanikauppaan ja lipunmyyntiin."
+  johdanto: "HallaSportin kotisivupohjalla seura julkaisee joukkueet, uutiset ja ottelut. Hintaan sisältyvä Niili-lisäosa tuo rinnalle fanikaupan ja lipunmyynnin."
   lyhyesti:
     - "Kotisivupohjalla seura voi esitellä joukkueitaan ja kertoa, miten mukaan pääsee."
     - "Uusi perhe löytää sopivan joukkueen jo ennen ensimmäisiä harjoituksia."
-    - "Kannattajalle samalla sivustolla ovat ottelut, uutiset, fanikauppa ja lipunmyynti."
+    - "Fanikauppa ja lipunmyynti tulevat seuran käyttöön hintaan sisältyvällä Niili-lisäosalla."
   grafiikka: "10_seuran_kotisivut.svg"
 
 "/hallasport/lajit/jaakiekko/":
@@ -119,7 +119,7 @@
   johdanto: "Kesäkauden aikataulut, pelinjohtajan ja valmentajan työnjako sekä oma lajipohja pesäpalloseuralle."
   lyhyesti:
     - "Kesän sarjapelit, talven hallivuorot ja leiriviikot pysyvät samassa kalenterissa."
-    - "Ulkopelipaikat ja lyöntijärjestys päivittyvät läsnäolotietojen pohjalta ennen ottelua."
+    - "Pelinjohtaja tarkistaa läsnäolot ennen kuin vahvistaa ulkopelipaikat ja lyöntijärjestyksen."
     - "Kenttä- ja tuomarikulut sekä leirimaksut ja talkoot kulkevat joukkueen mukana läpi kauden."
   grafiikka: "19_pesapallo_kentta.svg"
 
@@ -134,7 +134,7 @@
 
 "/hallasport/rahastonhoitajalle/":
   tunniste: "Rooli · Rahastonhoitaja"
-  johdanto: "Seuraa pelaajamaksuja, tarkista kuitit ja kokoa kirjanpitoaineisto samassa paikassa."
+  johdanto: "Rahastonhoitaja tarkistaa HallaSportissa pelaajamaksut, käsittelee kuluhakemukset ja kokoaa joukkueen tapahtumat kirjanpitäjälle."
   lyhyesti:
     - "Pelaajamaksut näkyvät, ja kahdesti näkyvä maksu on helpompi selvittää."
     - "Valmentajan toimittama kuitti tarkistetaan ennen korvausta."
@@ -143,7 +143,7 @@
 
 "/hallasport/joukkueenjohtajalle/":
   tunniste: "Rooli · Joukkueenjohtaja"
-  johdanto: "Tarkista ilmoittautumiset, tavoita puuttuvat vastaajat ja pidä valmennus ajan tasalla ennen pelipäivää."
+  johdanto: "Joukkueenjohtaja päivittää tapahtuman tiedot, tarkistaa puuttuvat osallistumisvastaukset ja välittää perheille pelipäivän ohjeet HallaSportissa."
   lyhyesti:
     - "Muuttunut pelipaikka päivitetään siihen tapahtumaan, josta perheet katsovat ajan."
     - "Ilmoittautumiset tarkistetaan ennen kokoonpanon viimeistelyä."
@@ -152,7 +152,7 @@
 
 "/hallasport/valmentajalle/":
   tunniste: "Rooli · Valmentaja"
-  johdanto: "Suunnittele treenit osallistujamäärän mukaan, kirjaa läsnäolot ja seuraa pelaajien minuutteja."
+  johdanto: "Valmentaja suunnittelee harjoituksen ilmoittautumisten perusteella, kuittaa läsnäolot kentällä ja tarkistaa ottelun jälkeen pelaajakohtaiset minuutit."
   lyhyesti:
     - "Harjoitusta voi muokata osallistujamäärän mukaan jo ennen lähtöä."
     - "Paikallaolijat tarkistetaan ennen ensimmäistä harjoitetta."
@@ -161,7 +161,7 @@
 
 "/hallasport/huoltajalle/":
   tunniste: "Rooli · Huoltaja"
-  johdanto: "Katso sisarusten harjoitukset, vastaa oikean lapsen puolesta ja tarkista avoimet maksut."
+  johdanto: "Huoltaja näkee HallaSportissa lapsensa tapahtumat, vastaa ilmoittautumisiin ja tarkistaa lapselle kohdistetut maksut."
   lyhyesti:
     - "Lasten tapahtumat voi koota yhteen, vaikka sisaruksilla on harjoitukset eri halleissa."
     - "Vastaat osallistumisesta sen lapsen puolesta, jota tapahtuma koskee."
@@ -170,7 +170,7 @@
 
 "/hallasport/oppaat/joukkueen-rahastonhoitajan-tehtavat/":
   tunniste: "Opas · Rahastonhoitaja"
-  johdanto: "Muistilista rahastonhoitajan tehtäviin ennen kauden alkua, joka kuukausi, turnauksen jälkeen ja tehtävän vaihtuessa."
+  johdanto: "Rahastonhoitaja valmistelee budjetin, seuraa maksuja ja toimittaa tositteet seuralle. Tehtävätaulukko näyttää työt kauden alusta luovutukseen."
   lyhyesti:
     - "Tehtävät alkavat ennen ensimmäistä laskua, ja kauden suuret maksupäivät merkitään kalenteriin."
     - "Joukkue sopii, mitä se tekee itse ja mitä seuran yhteinen taloushallinto hoitaa."
@@ -179,16 +179,16 @@
 
 "/hallasport/oppaat/joukkueenjohtajan-tehtavat/":
   tunniste: "Opas · Joukkueenjohtaja"
-  johdanto: "Muistilista joukkueenjohtajan tehtäviin ennen vanhempainiltaa, viikon aikana ja pelipäivänä."
+  johdanto: "Joukkueenjohtaja kokoaa kausisuunnitelman, seuraa ilmoittautumisia, tiedottaa perheille ja järjestää pelipäivän yhdessä joukkueen muiden aikuisten kanssa."
   lyhyesti:
     - "Joukkueenjohtaja pitää ihmiset, aikataulut ja käytännön järjestelyt samassa suunnassa."
-    - "Tehtävän rajat kannattaa sopia kirjallisesti."
+    - "Kirjaa ennen kauden alkua, kuka ilmoittaa sarjaan ja kuka hyväksyy hankinnat."
     - "Turnauskutsu käsitellään ennen kuin se lähetetään perheille."
   grafiikka: "18_opas_muistilista_jojo.svg"
 
 "/hallasport/oppaat/peliaika-junioreille/":
   tunniste: "Opas · Peliaika"
-  johdanto: "Lähtökohdat juniorien tasaiseen peliaikaan jalkapallossa, jääkiekossa ja salibandyssä."
+  johdanto: "Tasaisen peliajan suunnittelu alkaa oman lajin, ikäluokan ja sarjan ohjeesta. Valmentaja sovittaa vaihtovuorot ottelun kestoon ja käytettävissä olevaan kokoonpanoon."
   lyhyesti:
     - "Peliaikaa suunnitellessa täytyy tietää ikäluokka, pelimuoto ja oman sarjan ohje."
     - "Ottelun kokonaiskesto ja yksittäiselle pelaajalle annettava aika ovat eri asioita."
@@ -197,7 +197,7 @@
 
 "/hallasport/oppaat/kulukorvaukset-yhdistyksessa/":
   tunniste: "Opas · Talous"
-  johdanto: "Erota seuran hankinta, matkalasku ja palkkio ja tarkista kulukorvauksen peruste."
+  johdanto: "Matka- ja kululaskuissa eritellään seuran puolesta tehty ostos, matkan kustannukset ja mahdollinen palkkio. Kukin käsitellään oman perusteensa mukaan."
   lyhyesti:
     - "Seuran varustehankinta, omalla autolla tehty matka ja palkkio tarvitsevat erilaisen selvityksen."
     - "Yleishyödyllisen yhdistyksen kulukorvauksen peruste tarkistetaan Verohallinnon ja Tulorekisterin ohjeista."

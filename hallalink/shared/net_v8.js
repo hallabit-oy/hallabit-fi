@@ -1,8 +1,3 @@
-/* Final-2 24.10.2026 (net_v8): himmennys kuten Toimialat-korteissa (koko kortti sumenee 1,5 px ja himmenee .6). Jotta viivat eivät silti näy himmennetyn kortin läpi, jokaisen kortin alla on peittävä taustavärinen alusta (.np), joka on kortin suljetun koon ja paikan kokoinen, leijuu samalla animaatiolla eikä sumene. Avatun kortin alusta piilotetaan.
-   Karuselli-v7 24.10.2026: yhdysviivat piirretään SVG-kerrokseen korttien alle (z-index 0). Näkyvä viiva alkaa HallaLink-laatikon reunalta, koska laatikon alue (1 px reunavaralla) on lisäksi maskattu pois viivakerroksesta, joten viivaa ei voi näkyä laatikon sisällä missään tilassa. Keskilaatikko ei leiju, jotta reuna pysyy viivan alkupisteessä.
-   Solmut asetellaan kokonaisille pikseleille kerran ja koon muuttuessa (ei murtopikseleitä, joten teksti ja reunat pysyvät terävinä).
-   Liike: kaksi erillistä akselia eri jaksolla (.nw = y, .n = x), sinikäyrämäinen ease-in-out, ei pysähdyksiä. Kaikki CSS:ää.
-   Kapeassa näkymässä (alle kahden kortin levyinen kaavio) kortit pinotaan yhteen sarakkeeseen, ks. setPino. */
 (function () {
   var DUR = [[9.3, 12.1], [10.7, 8.9], [8.1, 11.3], [12.7, 9.7], [9.9, 13.1], [11.1, 8.3], [10.3, 12.9]];
   document.querySelectorAll('.net').forEach(function (net) {
@@ -22,7 +17,6 @@
       ring.forEach(function () { var l = document.createElementNS(NS, 'line'); g.appendChild(l); lines.push(l); });
     } else { ring.forEach(function () { lines.push(null); }); }
     nodes.forEach(function (n, i) {
-      /* .more-sisältö on valmiiksi omassa div-kääreessään (rivin korkeus 0fr -> 1fr) */
       var w = document.createElement('div'); w.className = n === core ? 'nw nw-core' : 'nw'; net.insertBefore(w, n); w.appendChild(n);
       var d = DUR[i % DUR.length]; n.style.setProperty('--dx', (d[0] * nd).toFixed(1) + 's'); n.style.setProperty('--ox', (-i * 2.3).toFixed(1) + 's');
       w.style.setProperty('--dy', (d[1] * nd).toFixed(1) + 's'); w.style.setProperty('--oy', (-i * 3.1).toFixed(1) + 's');
@@ -37,7 +31,6 @@
     var W = 0, H = 0;
     function px(v) { return Math.round(v); }
     var pino = false;
-    /* Kapea näkymä (esim. puhelin 200 % zoomilla): kun kaksi korttia ei mahdu rinnakkain, kortit pinotaan yhteen sarakkeeseen (HallaLink ensin), jotta ne eivät mene päällekkäin eivätkä leikkaudu reunoilta. Viivat piilotetaan pinossa. */
     function setPino(on) {
       if (on === pino) return; pino = on; net.classList.toggle('pino', on);
       
@@ -62,29 +55,25 @@
         var g = n.cloneNode(true); g.classList.add('ghost', 'open'); g.removeAttribute('tabindex'); g.style.width = ow + 'px'; g.style.left = '0'; g.style.top = '0'; net.appendChild(g);
         n._oh = g.offsetHeight; net.removeChild(g);
       });
-      /* viivat: alku keskilaatikon reunalla (laatikon todellinen reunalaatikko), loppu kortin keskellä kortin alla (offsetLeft sisältää sivun margin-left-siirrot) */
       if (mrect && core) {
         var cl = parseFloat(core.style.left) || 0, ct = parseFloat(core.style.top) || 0, cw = core.offsetWidth, ch = core.offsetHeight, ccx = cl + cw / 2, ccy = ct + ch / 2;
         var rr = parseFloat(getComputedStyle(core).borderTopLeftRadius) || 0;
         svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
-        /* maski 1 px laatikkoa suurempi: viiva päättyy reunan ulkopuolelle, joten edes reunan reunanpehmennyspikseleissä ei ole viivaa */
         mrect.setAttribute('x', cl - 1); mrect.setAttribute('y', ct - 1); mrect.setAttribute('width', cw + 2); mrect.setAttribute('height', ch + 2); mrect.setAttribute('rx', rr + 1);
         ring.forEach(function (n, k) {
           var l = lines[k]; if (!l) return;
-          var ex = n.offsetLeft + n.offsetWidth / 2, ey = n.offsetTop + n.offsetHeight / 2, dx = ex - ccx, dy = ey - ccy, t = Math.min(dx ? (cw / 2 - rr) / Math.abs(dx) : 1e9, dy ? (ch / 2 - rr) / Math.abs(dy) : 1e9); t = Math.max(t, 0); /* alku laatikon sisällä (maskin alla), näkyvä viiva alkaa maskin reunalta */
+          var ex = n.offsetLeft + n.offsetWidth / 2, ey = n.offsetTop + n.offsetHeight / 2, dx = ex - ccx, dy = ey - ccy, t = Math.min(dx ? (cw / 2 - rr) / Math.abs(dx) : 1e9, dy ? (ch / 2 - rr) / Math.abs(dy) : 1e9); t = Math.max(t, 0);
           l.setAttribute('x1', (ccx + dx * t).toFixed(1)); l.setAttribute('y1', (ccy + dy * t).toFixed(1)); l.setAttribute('x2', ex.toFixed(1)); l.setAttribute('y2', ey.toFixed(1));
         });
       }
       plates();
     }
     function layoutPino() {
-      /* pinossa kortit ovat tavallisessa sarakevirrassa (CSS .net.pino), joten avattu kortti työntää seuraavia alas ilman laskentaa */
       W = net.clientWidth; nodes.forEach(function (n) { n.style.left = ''; n.style.top = ''; n.style.translate = ''; }); plates();
     }
     layout();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
     if ('ResizeObserver' in window) new ResizeObserver(layout).observe(net); else addEventListener('resize', layout);
-    /* Pinch-zoomin jälkeen solmut lasketaan uudelleen, kun mittakaava palaa yhteen. */
     if (window.visualViewport) {
       var nt = 0;
       window.visualViewport.addEventListener('resize', function () {
@@ -120,7 +109,6 @@
       n.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') open(n); });
       n.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') close(n); });
       n.addEventListener('focus', function () { if (n.matches(':focus-visible')) open(n); }); n.addEventListener('blur', function () { close(n); });
-      /* kosketus: napautus avaa ja sulkee (hover puuttuu, eikä Safari kohdista div-elementtiä napautuksella) */
       n.addEventListener('pointerdown', function (e) { n._pt = e.pointerType; });
       n.addEventListener('click', function () { if (n._pt === 'mouse') return; if (n.classList.contains('open')) close(n); else open(n); });
     });
@@ -129,7 +117,6 @@
   });
 })();
 
-/* Tekijäkortit: paikallaan oleva ruudukko, kortti kasvaa auki hoverilla, kohdistuksella tai napautuksella */
 (function () {
   document.querySelectorAll('.tgrid').forEach(function (g) {
     var cs = [].slice.call(g.querySelectorAll('.tc'));

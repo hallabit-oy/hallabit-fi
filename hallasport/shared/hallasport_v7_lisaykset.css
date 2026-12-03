@@ -1,7 +1,3 @@
-/* HAL-26 v7 (27.11.2026):
-   1. Heron kevyt ankkurilinkki "Lue alta lisää" (#lyhyesti, >= 44 px kosketusalue, ei painikelaatikkoa).
-   2. Artikkelin lopun saumaton HallaSport-revontuliaalto (#F3F6F5 -> #0B2A5B) suoraan
-      HallaSport seurallesi -osion (.sport-yhteys) ylle, 0 px sauma ja oma uniikki käyrä. */
 
 html {
   scroll-behavior: smooth;
@@ -50,12 +46,10 @@ html {
   scroll-margin-top: 64px;
 }
 
-/* Artikkelin lopun ja ala-aallon tasapainoinen väli */
 .artikkelin-sarakkeet {
   padding-bottom: clamp(20px, 3vw, 36px);
 }
 
-/* Saumaton revontuliaalto artikkelin lopussa (#F3F6F5 -> #0B2A5B) */
 .hs-siirtyma.hs-art-aalto-v7-loppu {
   height: clamp(168px, 17vw, 232px);
 }
@@ -63,7 +57,6 @@ html {
 .hs-art-aalto-v7-loppu .kerros-paa   { filter: blur(12px); opacity: 0.94; }
 .hs-art-aalto-v7-loppu .kerros-valo  { filter: blur(7px);  opacity: 0.86; }
 
-/* HallaSport seurallesi -osion tausta sama #0B2A5B kuin ala-aallon tumma pää -> 0 px sauma */
 .sport-yhteys {
   position: relative;
   z-index: 2;
