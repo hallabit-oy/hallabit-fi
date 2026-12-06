@@ -2,6 +2,7 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+6.12.2026 klo 09.53  HallaLink tuloslaatikko B: tuloslaatikossa navy ja valo, laatikko venyy säädinpalstan korkeuteen. go: Ville 9.37
 30.11.2026  Hallabit-2026-11-30-HallaLink-sovelluskuvat
 - HallaLinkin sovelluskuvat on uusittu hallabit.fi:n etusivun laiteryhmässä ja HallaLink-sivun Päivän kulku -kohdassa, suomeksi ja englanniksi.
 - Etusivun iMacilla näkyy Kuka missä, jossa kymmenen henkilön tunnit kuluvalta jaksolta. Kannettavalla näkyy työkohde As Oy Koivurinne, putkiremontti, jossa urakan luvut, tunnit ja kirjaukset. iPadilla etusivulla ja HallaLink-sivulla näkyy työkohde Rivitalo Honkaranta, LVI-saneeraus, jossa urakan luvut, tunnit, materiaalit ja kirjaukset. Puhelimessa näkyy Kellotus työkohteelle As Oy Koivurinne, putkiremontti.
