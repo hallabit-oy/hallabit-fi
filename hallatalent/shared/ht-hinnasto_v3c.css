@@ -1,0 +1,255 @@
+/* Muuttujat: --body ja --soft kuten .ht-polku (hallatalent-polut_v1.css rivi 77); --frost sama arvo kuin hallalink/index.html :root rivi 163 */
+.ht-hinnasto{--body:var(--head);--soft:var(--muted);--hdr:var(--navy);--hw:800;--panel:var(--line-soft);--r:8px;--frost:linear-gradient(100deg,#0B2A5B 0%,#154A8A 55%,#2E6FB5 100%);padding:clamp(56px,7vw,96px) 0}
+/* kopio: hallalink/index.html, pääsivun tyylilohko (rivit 14-170), valitut säännöt */
+.ht-hinnasto .eyebrow{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:18px}
+.ht-hinnasto .card{background:var(--bg);border:1px solid var(--line);border-radius:calc(var(--r) + 16px);padding:16px}
+.ht-hinnasto .card .in{background:var(--panel);border-radius:var(--r);padding:16px;height:100%}
+.ht-hinnasto .card h3{font-size:24px}
+.ht-hinnasto .card p{margin-top:8px;color:var(--soft);font-size:17px}
+.ht-hinnasto .tgrid .tc{position:relative;outline-offset:4px}
+.ht-hinnasto .tgrid .sz{visibility:hidden;min-width:0}
+.ht-hinnasto .tgrid .live{position:absolute;left:0;right:0;top:0;z-index:1;transition:scale var(--nt,340ms) var(--ne,cubic-bezier(.23,1,.32,1)),box-shadow var(--nt,340ms),filter var(--nt,340ms),opacity var(--nt,340ms)}
+.ht-hinnasto .tgrid .live .in{height:auto}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .tgrid .live{transition-duration:1ms}}
+.ht-hinnasto .tgrid{grid-template-columns:1fr}
+@media(min-width:480px){.ht-hinnasto .tgrid{grid-template-columns:repeat(2,1fr)}}
+.ht-hinnasto .tgrid .tc{min-width:0}
+@media(min-width:640px){.ht-hinnasto .tgrid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.ht-hinnasto .tgrid{grid-template-columns:repeat(5,1fr)}}
+.ht-hinnasto .tgrid .tc{display:flex}
+.ht-hinnasto .tgrid .sz{flex:1}
+.ht-hinnasto .tgrid .live{min-height:100%;display:flex;flex-direction:column}
+.ht-hinnasto .tgrid .live .in{flex:1}
+.ht-hinnasto .tgrid .in{text-align:center}
+.ht-hinnasto .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
+.ht-hinnasto .prices .card h3{font-size:22px}
+.ht-hinnasto .prices .amt{margin-top:10px;font:var(--hw) 38px/1 var(--head);color:var(--ink)}
+.ht-hinnasto .prices .amt small{font:500 15px var(--body);color:var(--soft)}
+.ht-hinnasto .prices ul{margin:12px 0 0;padding-left:18px;display:grid;gap:6px;color:var(--soft);font-size:16px}
+.ht-hinnasto .note{margin-top:18px;max-width:46em;color:var(--soft);font-size:16px}
+/* kopio: hallalink/index.html, tyylilohko hinnasto-kortit (rivit 191-207) */
+.ht-hinnasto .ptgrid.tgrid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
+.ht-hinnasto .ptgrid .tc{cursor:pointer;min-height:44px}
+.ht-hinnasto .ptgrid .in{text-align:left}
+.ht-hinnasto .ptgrid.has-open .tc:not(.open) .live{filter:none!important}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .ptgrid .tc.open .live{scale:none}
+.ht-hinnasto .ptgrid .live{transition:none}}
+@media(min-width:1000px) and (hover:hover){.ht-hinnasto .ptgrid .live{transition:scale var(--nt,340ms) var(--ne,cubic-bezier(.23,1,.32,1)),box-shadow var(--nt,340ms),opacity var(--nt,340ms),left var(--nt,340ms) var(--ne,cubic-bezier(.23,1,.32,1)),right var(--nt,340ms) var(--ne,cubic-bezier(.23,1,.32,1))}
+.ht-hinnasto .ptgrid .tc.open .live{left:-8px;right:-8px}}
+@media(min-width:1200px) and (hover:hover){.ht-hinnasto .ptgrid .tc.open .live{left:-44px;right:-44px}}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .ptgrid .live{transition:none!important}}
+@media(hover:none),(max-width:640px){.ht-hinnasto .ptgrid .sz{display:none}
+.ht-hinnasto .ptgrid .live{position:relative}
+.ht-hinnasto .ptgrid .tc.open .live{scale:none}}
+/* kopio: hallalink/index.html, tyylilohko hl-laskuri-v1 (rivit 401-435) */
+.ht-hinnasto .pcalc{margin-top:18px}
+.ht-hinnasto .pcalc .card .in{display:grid;gap:28px;align-items:start}
+.ht-hinnasto .pcalc .card h3{font-size:24px}
+.ht-hinnasto .pc-syotteet{display:grid;gap:22px}
+.ht-hinnasto .pc-kentta{display:grid;gap:4px}
+.ht-hinnasto .pc-rivi{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.ht-hinnasto .pc-label{font:600 17px/1.3 var(--body);color:var(--ink)}
+.ht-hinnasto .pc-arvo{font:var(--hw) 28px/1 var(--head);font-variant-numeric:tabular-nums;min-width:3ch;text-align:right;color:var(--ink)}
+.ht-hinnasto .pc-vihje{font-size:15px;line-height:1.4;color:var(--soft);margin:0;min-height:2.8em}
+.ht-hinnasto .pc-kentta input[type=range]{display:block;width:100%;min-height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y;cursor:pointer}
+.ht-hinnasto .pc-asteikko{display:flex;justify-content:space-between;font-size:14px;line-height:1.2;color:var(--soft)}
+.ht-hinnasto .pc-tulos{display:grid;gap:0;align-content:start;hyphens:none;overflow-wrap:normal}
+.ht-hinnasto .pc-tulos .eyebrow{margin-bottom:12px;min-height:2.6em}
+.ht-hinnasto .pc-nimi{font:var(--hw) 20px/1.25 var(--head);letter-spacing:-.01em;min-height:2.5em;color:var(--ink)}
+@media(max-width:759px){.ht-hinnasto .pc-nimi{min-height:3.75em}}
+.ht-hinnasto .pc-tulos .amt{margin-top:10px;font:var(--hw) 38px/1 var(--head);color:var(--ink)}
+.ht-hinnasto .pc-tulos .amt small{font:500 15px var(--body);color:var(--soft)}
+.ht-hinnasto .pc-tulos .amt.pc-hinta{margin-top:8px;min-height:1em;white-space:nowrap}
+.ht-hinnasto .pc-yksikko{margin-top:6px;font:500 15px/1.3 var(--body);color:var(--soft);min-height:1.3em}
+.ht-hinnasto .pc-erittely{margin:12px 0 0;font-size:16px;line-height:1.45;color:var(--soft);min-height:2.9em}
+@media(max-width:399px){.ht-hinnasto .pc-erittely{min-height:4.4em}}
+.ht-hinnasto .pc-vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.ht-hinnasto .ptgrid.tgrid{grid-template-columns:1fr}
+@media(min-width:720px){.ht-hinnasto .ptgrid.tgrid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.ht-hinnasto .ptgrid.tgrid{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:760px){.ht-hinnasto .pcalc .card .in{grid-template-columns:1fr 1fr;gap:48px}
+.ht-hinnasto .pc-tulos .eyebrow{min-height:1.3em}}
+@media(min-width:760px) and (max-width:1099px){.ht-hinnasto .pc-tulos .eyebrow{min-height:2.6em}}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .pc-kentta input[type=range]{transition:none}}
+.ht-hinnasto .ptgrid .amt{font-variant-numeric:proportional-nums}
+/* kopio: hallalink/index.html, tyylilohko hl-laskuri-v2 (rivit 436-468) */
+.ht-hinnasto .od{display:inline-flex;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ht-hinnasto .pc-arvo.od{justify-content:flex-end}
+.ht-hinnasto .od-ryhma{display:inline-flex;will-change:transform}
+.ht-hinnasto .od-p{position:relative;display:inline-block;overflow:hidden;height:1em;line-height:1;will-change:opacity}
+.ht-hinnasto .od-erotin{display:inline-block;will-change:opacity}
+.ht-hinnasto .od-m{display:block;visibility:hidden}
+.ht-hinnasto .od-s{position:absolute;left:0;top:0;width:100%;will-change:transform}
+.ht-hinnasto .od-s>span{display:block;height:1em;line-height:1;text-align:center}
+.ht-hinnasto .pc-tulos{position:relative;background:#fff;border:1px solid var(--line);border-radius:calc(var(--r) + 8px);padding:22px 16px 20px;text-align:center;justify-items:center}
+.ht-hinnasto .pc-tulos .eyebrow{min-height:0;margin-bottom:10px}
+.ht-hinnasto .pc-tulos .pc-nimi,.ht-hinnasto .pc-tulos .pc-erittely,.ht-hinnasto .pc-tulos .pc-kayttoonotto{width:100%}
+.ht-hinnasto .pc-tulos .amt.pc-hinta{margin-top:10px;display:flex;justify-content:center;width:100%}
+.ht-hinnasto .pc-kayttoonotto{margin:6px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+.ht-hinnasto .pc-tarjous{margin-top:16px}
+.ht-hinnasto .pc-tulos::after{content:"";position:absolute;inset:-1px;border:2px solid var(--hdr);border-radius:inherit;opacity:0;pointer-events:none;will-change:opacity}
+.ht-hinnasto .pc-tulos.pc-pulssi-a::after{animation:pc-pulssi-a 900ms cubic-bezier(.23,1,.32,1)}
+.ht-hinnasto .pc-tulos.pc-pulssi-b::after{animation:pc-pulssi-b 900ms cubic-bezier(.23,1,.32,1)}
+@keyframes pc-pulssi-a{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+@keyframes pc-pulssi-b{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+.ht-hinnasto .ptgrid .tc{transition:transform 260ms cubic-bezier(.23,1,.32,1);will-change:transform}
+.ht-hinnasto .ptgrid .tc.suositus{transform:translate3d(0,-4px,0)}
+.ht-hinnasto .ptgrid .live::before,.ht-hinnasto .ptgrid .live::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity 260ms cubic-bezier(.23,1,.32,1);will-change:opacity}
+.ht-hinnasto .ptgrid .live::before{box-shadow:0 14px 26px -18px rgba(0,0,0,.32)}
+.ht-hinnasto .ptgrid .live::after{border:2px solid var(--hdr)}
+.ht-hinnasto .ptgrid .tc.suositus .live::before,.ht-hinnasto .ptgrid .tc.suositus .live::after{opacity:1}
+.ht-hinnasto .pc-merkki{display:inline-block;margin-bottom:8px;padding:3px 8px;border-radius:999px;background:var(--hdr);color:#fff;font:600 11px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;opacity:0;transition:opacity 260ms cubic-bezier(.23,1,.32,1);will-change:opacity}
+.ht-hinnasto .ptgrid .tc.suositus .live .pc-merkki,.ht-hinnasto .ptgrid .tc.suositus .live .pc-lisa{opacity:1}
+.ht-hinnasto .ptgrid .sz .pc-merkki{opacity:0}
+.ht-hinnasto .pc-lisa{display:block;margin-top:6px;min-height:2.8em;font:600 14px/1.4 var(--body);color:var(--ink);opacity:0;transition:opacity 260ms;will-change:opacity}
+.ht-hinnasto .pc-lisa>span{display:block;white-space:nowrap;min-height:1.4em}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .ptgrid .tc,.ht-hinnasto .ptgrid .live::before,.ht-hinnasto .ptgrid .live::after,.ht-hinnasto .pc-merkki,.ht-hinnasto .pc-lisa{transition:none}
+.ht-hinnasto .pc-tulos.pc-pulssi-a::after,.ht-hinnasto .pc-tulos.pc-pulssi-b::after{animation:none}}
+/* kopio: hallalink/index.html, tyylilohko hl-liuku-v3 (rivit 469-479) */
+.ht-hinnasto .pc-liuku{--pc-liuku-suunta:tumma-vaalea;position:relative;height:44px;touch-action:pan-y}
+.ht-hinnasto .pc-raide{position:absolute;left:0;right:0;top:16px;height:12px;border-radius:6px;background:color-mix(in srgb,var(--ink) 14%,transparent);pointer-events:none}
+.ht-hinnasto .pc-taytto{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.ht-hinnasto .pc-kahva{position:absolute;left:0;top:8px;width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--hdr);pointer-events:none;will-change:transform;transform-origin:50% 50%}
+.ht-hinnasto .pc-liuku input[type=range]{position:relative;z-index:1;display:block;width:100%;height:44px;min-height:44px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;touch-action:pan-y;cursor:pointer;accent-color:auto}
+.ht-hinnasto .pc-liuku input[type=range]::-webkit-slider-runnable-track{height:44px;background:transparent;border:0}
+.ht-hinnasto .pc-liuku input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:44px;background:transparent;border:0}
+.ht-hinnasto .pc-liuku input[type=range]::-moz-range-track{height:44px;background:transparent;border:0}
+.ht-hinnasto .pc-liuku input[type=range]::-moz-range-thumb{width:28px;height:44px;background:transparent;border:0}
+/* kopio: hallalink/index.html, tyylilohko hl-laskuri-v3 (rivit 480-494) */
+.ht-hinnasto .pc-tulos .pc-nimi{height:2.5em;min-height:0;contain:size layout}
+.ht-hinnasto .pc-tulos .pc-erittely{height:2.9em;min-height:0;contain:size layout}
+.ht-hinnasto .pc-tulos .pc-kayttoonotto{height:1.4em;contain:size layout}
+.ht-hinnasto .pc-lisa{height:2.8em;min-height:0;contain:size layout}
+@media(min-width:1100px){.ht-hinnasto .pc-lisa{font-size:12px}}
+@media(min-width:1300px){.ht-hinnasto .pc-lisa{font-size:13px;letter-spacing:-.01em}}
+@media(max-width:759px){.ht-hinnasto .pc-tulos .pc-nimi{height:3.75em}}
+@media(max-width:399px){.ht-hinnasto .pc-tulos .pc-erittely{height:4.4em}}
+@media(min-width:720px){html[lang=en] .ht-hinnasto .ptgrid .amt small{display:block;margin-top:4px;line-height:1.3}}
+@media(min-width:1100px) and (max-width:1139px){html[lang=fi] .ht-hinnasto .ptgrid .amt small{display:block;margin-top:4px;line-height:1.3}}
+.ht-hinnasto .hl-nw{white-space:nowrap}
+@media(min-width:720px) and (max-width:739px){.ht-hinnasto .pc-lisa{font-size:13px;letter-spacing:-.01em}}
+@media(max-width:259px){.ht-hinnasto .pc-tulos .pc-nimi{height:6.25em}
+.ht-hinnasto .pc-tulos .pc-erittely{height:5.8em}
+.ht-hinnasto .pc-lisa{font-size:11px;height:5.6em}
+.ht-hinnasto .pc-lisa>span{white-space:normal}}
+/* kopio: hallalink/index.html, tyylilohko hl-laskuri-v3c (rivit 495-510) */
+.ht-hinnasto .ptgrid .in{display:grid;justify-items:stretch;align-items:start;align-content:start}
+.ht-hinnasto .ptgrid .pc-nimialue{display:block;width:100%}
+.ht-hinnasto .ptgrid .pc-nimialue h3{margin:0;min-height:2.16em}
+.ht-hinnasto .ptgrid .tc.suositus{transform:none}
+.ht-hinnasto .ptgrid .pc-lista{list-style:none;margin:8px 0 0;padding:0}
+.ht-hinnasto .ptgrid .pc-lista>li{position:relative;margin:0;padding-left:1.05em;font:600 14px/1.4 var(--body);color:var(--ink);hyphens:none;overflow-wrap:normal;word-break:normal}
+.ht-hinnasto .ptgrid .pc-lista>li::before{content:"";position:absolute;left:0;top:.5em;width:5px;height:5px;border-radius:50%;background:var(--ink)}
+.ht-hinnasto .ptgrid .pc-lista>li:empty::before{content:none}
+.ht-hinnasto .ptgrid .pc-lisa-rivi{opacity:0;height:1.4em;min-height:1.4em;contain:size layout}
+.ht-hinnasto .ptgrid .tc.suositus .live .pc-lisa-rivi{opacity:1}
+@media(min-width:1100px){.ht-hinnasto .ptgrid .pc-lista>li{font-size:12px}}
+@media(min-width:1300px){.ht-hinnasto .ptgrid .pc-lista>li{font-size:13px;letter-spacing:-.01em}}
+@media(min-width:720px) and (max-width:739px){.ht-hinnasto .ptgrid .pc-lista>li{font-size:13px;letter-spacing:-.01em}}
+@media(max-width:259px){.ht-hinnasto .ptgrid .pc-lista>li{font-size:11px}}
+/* kopio: hallalink/index.html, tyylilohko hl-laskuri-v3g (rivit 511-556) */
+.ht-hinnasto .pc-tulos .pc-lista{list-style:none;margin:8px auto 0;padding:0;width:100%;max-width:100%;box-sizing:border-box;text-align:center}
+.ht-hinnasto .pc-tulos .pc-lista>li{position:relative;margin:0;padding:0;font:600 14px/1.4 var(--body);color:var(--ink);hyphens:none;overflow-wrap:normal;word-break:normal;text-align:center;max-width:100%}
+.ht-hinnasto .pc-tulos .pc-lista>li::before{content:none}
+@media(min-width:1100px){.ht-hinnasto .pc-tulos .pc-lista>li{font-size:12px}}
+@media(min-width:1300px){.ht-hinnasto .pc-tulos .pc-lista>li{font-size:13px;letter-spacing:-.01em}}
+@media(min-width:720px) and (max-width:739px){.ht-hinnasto .pc-tulos .pc-lista>li{font-size:13px;letter-spacing:-.01em}}
+@media(max-width:259px){.ht-hinnasto .pc-tulos .pc-lista>li{font-size:11px}}
+.ht-hinnasto .pc-tulos .pc-tulos-rivi{overflow:hidden;white-space:normal;hyphens:none;overflow-wrap:normal;word-break:normal}
+.ht-hinnasto .pc-tulos #pc-rivi-a{min-height:1.4em;height:auto}
+.ht-hinnasto .pc-tulos #pc-rivi-w{height:0;min-height:0;margin:0;padding:0;overflow:hidden}
+.ht-hinnasto .pc-tulos #pc-rivi-w:not(:empty){height:auto;min-height:1.4em;margin:0;padding:0;overflow:hidden}
+.ht-hinnasto .pc-tulos #pc-kayttoonotto{height:1.4em;min-height:1.4em;white-space:nowrap}
+.ht-hinnasto .pc-tulos .pc-lista>li.pc-kayttoonotto{width:auto;max-width:100%;contain:none;color:var(--ink)}
+.ht-hinnasto .ptgrid .pc-kortti-tarjous{display:flex;align-items:center;justify-content:center;margin-top:12px;min-height:48px;width:100%;box-sizing:border-box}
+.ht-hinnasto .ptgrid .sz .pc-kortti-tarjous a,.ht-hinnasto .ptgrid .tc:not(.suositus) .live .pc-kortti-tarjous a{visibility:hidden;pointer-events:none}
+.ht-hinnasto .ptgrid .pc-lista>li.pc-paikat-a,.ht-hinnasto .ptgrid .pc-lista>li.pc-paikat-w,.ht-hinnasto .ptgrid .pc-lista>li.pc-kaytto{height:1.4em;min-height:1.4em;overflow:hidden;white-space:nowrap}
+.ht-hinnasto .ptgrid .pc-lista>li.pc-huom:not(:empty){height:1.4em;min-height:1.4em;overflow:hidden;white-space:nowrap}
+.ht-hinnasto .ptgrid .pc-lista>li.pc-huom:empty{height:0;min-height:0;margin:0;padding:0;overflow:hidden}
+.ht-hinnasto .ptgrid .pc-lista>li.pc-raja{height:auto;min-height:1.4em;overflow:visible;white-space:normal}
+@media(min-width:1100px){html[lang="fi"] .ht-hinnasto .ptgrid .pc-lista>li.pc-raja{min-height:2.8em}}
+.ht-hinnasto .ptgrid .tc.suositus .live .pc-merkki{opacity:0}
+.ht-hinnasto .ptgrid .tc.pc-vakio-suositus .live .pc-merkki{opacity:1}
+.ht-hinnasto .ptgrid .pc-lisana-suluissa{white-space:nowrap}
+.ht-hinnasto .ptgrid .tc{align-self:start}
+.ht-hinnasto .ptgrid .tc.open .live,.ht-hinnasto .ptgrid .tc.suositus .live{left:0;right:0;scale:none}
+.ht-hinnasto .ptgrid .pc-lisana{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line);width:100%;box-sizing:border-box}
+.ht-hinnasto .ptgrid .tc.suositus .live .pc-lisana:not([hidden]),.ht-hinnasto .ptgrid .tc.suositus .sz .pc-lisana:not([hidden]){display:block}
+.ht-hinnasto .ptgrid .pc-lisana-otsikko{margin:0 0 6px;font:600 13px/1.3 var(--body);color:var(--ink)}
+.ht-hinnasto .ptgrid .pc-lisana-lista{list-style:none;margin:0;padding:0}
+.ht-hinnasto .ptgrid .pc-lisana-lista>li{position:relative;margin:0;padding-left:1.05em;font:600 14px/1.4 var(--body);color:var(--ink);hyphens:none;overflow-wrap:normal;word-break:normal}
+.ht-hinnasto .ptgrid .pc-lisana-lista>li::before{content:"";position:absolute;left:0;top:.5em;width:5px;height:5px;border-radius:50%;background:var(--ink)}
+@media(min-width:1100px){.ht-hinnasto .ptgrid .pc-lisana-lista>li,.ht-hinnasto .ptgrid .pc-lisana-otsikko{font-size:12px}}
+@media(min-width:1300px){.ht-hinnasto .ptgrid .pc-lisana-lista>li,.ht-hinnasto .ptgrid .pc-lisana-otsikko{font-size:13px;letter-spacing:-.01em}}
+.ht-hinnasto .ptgrid .live .in{flex:1;width:100%;min-height:100%;box-sizing:border-box;display:flex;flex-direction:column}
+.ht-hinnasto .ptgrid .sz .in{flex:1;width:100%;min-height:0;box-sizing:border-box;display:flex;flex-direction:column}
+.ht-hinnasto .ptgrid .sz .pc-lista,.ht-hinnasto .ptgrid .live .pc-lista{width:100%;min-width:0;box-sizing:border-box}
+.ht-hinnasto .ptgrid .live .pc-kortti-tarjous{margin-top:auto}
+.ht-hinnasto .ptgrid .tc.suositus .live{scale:none;left:0;right:0;background:linear-gradient(100deg,#FFFFFF 0%,#E8F0FA 100%)}
+.ht-hinnasto .ptgrid .tc.suositus .live .in{background:transparent}
+.ht-hinnasto .pc-tulos .pc-nimi{height:2.5em;min-height:0}
+@media(max-width:759px){.ht-hinnasto .pc-tulos .pc-nimi{height:2.5em}}
+@media(max-width:259px){.ht-hinnasto .pc-tulos .pc-nimi{height:2.5em}}
+/* kopio: hallalink/index.html, tyylilohko hl-laskuri-v3h (rivit 557-599) */
+@property --pc-kulma { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.ht-hinnasto .ptgrid .card{border:2px solid var(--line)}
+.ht-hinnasto .ptgrid .tc,.ht-hinnasto .ptgrid .live{width:100%;max-width:100%;box-sizing:border-box}
+.ht-hinnasto .ptgrid .pc-lista>li.pc-huom,.ht-hinnasto .ptgrid .pc-lista>li.pc-huom:empty,.ht-hinnasto .ptgrid .pc-lista>li.pc-huom:not(:empty){height:1.4em;min-height:1.4em;max-height:1.4em;overflow:hidden;margin:0}
+.ht-hinnasto .ptgrid .tc{align-self:stretch;transform:none}
+.ht-hinnasto .ptgrid .live{opacity:1!important;filter:none!important;scale:none;top:0;bottom:0}
+.ht-hinnasto .ptgrid.has-open .tc:not(.open) .live,.ht-hinnasto .ptgrid.has-open .tc.open .live,.ht-hinnasto .ptgrid .tc.suositus .live,.ht-hinnasto .ptgrid .tc.open .live{opacity:1!important;filter:none!important;scale:none;left:0;right:0}
+.ht-hinnasto .ptgrid .tc.suositus .live{border-color:transparent;
+background-color:transparent;
+background-image:linear-gradient(var(--bg),var(--bg)),conic-gradient(#0B2A5B,#154A8A,#2E6FB5,#0B2A5B);
+background-origin:padding-box,border-box;
+background-clip:padding-box,border-box}
+.ht-hinnasto .ptgrid .tc.suositus .live .in{background:linear-gradient(100deg,#FFFFFF 0%,#E8F0FA 100%)}
+.ht-hinnasto .ptgrid .tc.suositus .live::after{opacity:0}
+@supports (background: conic-gradient(from var(--pc-kulma), red, blue)){.ht-hinnasto .ptgrid .tc.suositus .live{background-image:linear-gradient(var(--bg),var(--bg)),conic-gradient(from var(--pc-kulma),transparent 0 330deg,#C5DEF5 348deg,#FFFFFF 354deg,#C5DEF5 360deg),conic-gradient(#0B2A5B,#154A8A,#2E6FB5,#0B2A5B);
+background-origin:padding-box,border-box,border-box;
+background-clip:padding-box,border-box,border-box;
+animation:pc-juova-kierto 6s linear infinite}}
+@keyframes pc-juova-kierto{to{--pc-kulma:360deg}}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .ptgrid .tc.suositus .live{animation:none;
+background-image:linear-gradient(var(--bg),var(--bg)),conic-gradient(#0B2A5B,#154A8A,#2E6FB5,#0B2A5B);
+background-origin:padding-box,border-box;
+background-clip:padding-box,border-box}}
+.ht-hinnasto .ptgrid .pc-lisana,.ht-hinnasto .ptgrid .tc .live .pc-lisana,.ht-hinnasto .ptgrid .tc .sz .pc-lisana{display:block}
+.ht-hinnasto .ptgrid .pc-lisana-otsikko{min-height:2.6em;max-height:2.6em;overflow:hidden;hyphens:none}
+.ht-hinnasto .ptgrid .pc-lisana-lista>li{white-space:normal;overflow:hidden;hyphens:none;overflow-wrap:normal;word-break:normal;height:2.8em;min-height:2.8em;max-height:2.8em}
+.ht-hinnasto .ptgrid .tc.suositus .live .pc-merkki,.ht-hinnasto .ptgrid .tc.pc-vakio-suositus .live .pc-merkki{opacity:0}
+.ht-hinnasto .ptgrid .tc.pc-laskuri-suositus .live .pc-merkki{opacity:1}
+@media(hover:none),(max-width:640px){.ht-hinnasto .ptgrid .live{bottom:auto}}
+@media(min-width:1000px) and (hover:hover){.ht-hinnasto .ptgrid .live{transition:box-shadow var(--nt,340ms),left var(--nt,340ms) var(--ne,cubic-bezier(.23,1,.32,1)),right var(--nt,340ms) var(--ne,cubic-bezier(.23,1,.32,1))}
+.ht-hinnasto .ptgrid .tc.open .live{left:0;right:0;scale:none}}
+/* kopio: hallalink/index.html, tyylilohko hl-liuku-v3i (rivit 600-609) */
+.ht-hinnasto .pc-liuku{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.ht-hinnasto .pc-liuku input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;border:0;border-radius:22px;box-shadow:none;outline:none;-webkit-tap-highlight-color:transparent}
+.ht-hinnasto .pc-liuku input[type=range]::-webkit-slider-runnable-track{-webkit-appearance:none;background:transparent;border:0;box-shadow:none}
+.ht-hinnasto .pc-liuku input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;background:transparent;border:0;border-radius:50%;box-shadow:none;outline:none}
+.ht-hinnasto .pc-liuku input[type=range]::-moz-range-track{background:transparent;border:0;box-shadow:none}
+.ht-hinnasto .pc-liuku input[type=range]::-moz-range-thumb{-moz-appearance:none;appearance:none;background:transparent;border:0;border-radius:50%;box-shadow:none;outline:none}
+.ht-hinnasto .pc-liuku input[type=range]:focus:not(:focus-visible){outline:none}
+.ht-hinnasto .pc-liuku input[type=range]:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:24px}
+/* Mukautus: neljä korttia (HallaLinkissa viisi), sarakkeet 1, 2 ja 4 */
+.ht-hinnasto .ptgrid.tgrid{grid-template-columns:1fr}
+@media(min-width:720px){.ht-hinnasto .ptgrid.tgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.ht-hinnasto .ptgrid.tgrid{grid-template-columns:repeat(4,1fr)}}
+/* Otsikko ja johdanto: kopio säännöistä .ht-kohtaavat h2 ja .ht-kohtaavat-johdanto (hallatalent-polut_v1.css rivit 101-102), luokat vaihdettu */
+.ht-hinnasto .ht-h-otsikko{font:800 clamp(28px,3.4vw,38px)/1.14 var(--head);letter-spacing:-.02em;color:var(--navy);margin-top:10px}
+.ht-hinnasto .ht-h-johdanto{margin-top:12px;color:var(--muted);font-size:18px;max-width:38em}
+/* Yli ylärajan: hintaa ei näytetä, paikka pysyy varattuna */
+.ht-hinnasto .pc-tulos[data-tila="yli"] .pc-hinta,.ht-hinnasto .pc-tulos[data-tila="yli"] .pc-yksikko{visibility:hidden}
+/* v3b: kiertävän raidan ja täytön vuoto kortin ulkopuolelle.
+   Syy: valitun kortin reuna on conic-gradient border-boxissa (kopio HallaLink v3h/v3i),
+   ja .live::before on inset:-1px. Vaalea täyttö ja raidan vaalea kohta vuotavat
+   selaimen reunantasoituksessa kortin ulkopuolelle, erityisesti alareunan alle.
+   Korjaus vain tässä lohkossa, kopioituja HallaLink-sääntöjä ei muuteta.
+   clip-path leikkaa piirron kortin 24 px kaareen, ::before ei ulotu ulos. */
+.ht-hinnasto .ptgrid .tc.suositus .live{clip-path:inset(0 round calc(var(--r) + 16px))}
+.ht-hinnasto .ptgrid .tc.suositus .live::before{inset:0}
+/* v3b: Käytön mukaan -kortilta poistettu kolmas rivi, korkeus varataan silti */
+.ht-hinnasto .ptgrid .pc-lista>li.pc-raja{min-height:2.8em}
+.ht-hinnasto .ptgrid .pc-lista>li.pc-raja:empty{height:2.8em;min-height:2.8em;max-height:2.8em;padding:0}
+/* v3c: pieniin listariveihin ja laskurin tulosriveihin word-spacing 0.12em, koska v3b:n kuvissa väli näytti yhteen kirjoitetulta */
+.ht-hinnasto .ptgrid .pc-lista>li,.ht-hinnasto .ptgrid .pc-lisana-lista>li,.ht-hinnasto .pc-tulos .pc-lista>li,.ht-hinnasto .pc-tulos-rivi{word-spacing:0.12em}
