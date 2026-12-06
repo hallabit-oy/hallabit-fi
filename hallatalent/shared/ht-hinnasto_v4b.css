@@ -253,3 +253,70 @@ background-clip:padding-box,border-box}}
 .ht-hinnasto .ptgrid .pc-lista>li.pc-raja:empty{height:2.8em;min-height:2.8em;max-height:2.8em;padding:0}
 /* v3c: pieniin listariveihin ja laskurin tulosriveihin word-spacing 0.12em, koska v3b:n kuvissa väli näytti yhteen kirjoitetulta */
 .ht-hinnasto .ptgrid .pc-lista>li,.ht-hinnasto .ptgrid .pc-lisana-lista>li,.ht-hinnasto .pc-tulos .pc-lista>li,.ht-hinnasto .pc-tulos-rivi{word-spacing:0.12em}
+/* v4: HallaLinkin laskurin tuloslaatikko B ja laskurin tulosrivisaannot, kopio sellaisenaan.
+   Lahde hallalink/index.html (main 2e9a5e3). Valitsimien alkuun lisatty vain .ht-hinnasto, muuta ei muutettu.
+   Kortteja (.ptgrid) koskevia HallaLinkin sääntöjä ei kopioitu. */
+/* kopio: hallalink/index.html rivit 637-679, tyylilohko hl-laskuri-tulos-liukuvari-b-v1 */
+.ht-hinnasto .pcalc .card .in{height:auto}
+.ht-hinnasto .pcalc .pc-tulos #pc-rivi-a,
+.ht-hinnasto .pcalc .pc-tulos #pc-rivi-w,
+.ht-hinnasto .pcalc .pc-tulos #pc-rivi-w:not(:empty){min-height:2.8em;height:2.8em}
+.ht-hinnasto .pcalc .pc-tulos{display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.ht-hinnasto .pcalc .pc-tulos::before{content:"";display:block;order:5;flex:0 0 16px;width:100%;max-width:100%;pointer-events:none;background:none;border:0;box-shadow:none;filter:none}
+.ht-hinnasto .pcalc .pc-tulos .pc-tarjous{order:6;margin-top:0}
+@media(min-width:760px){
+.ht-hinnasto .pcalc .card .in{align-items:stretch}
+.ht-hinnasto .pcalc .pc-tulos{align-self:stretch}
+.ht-hinnasto .pcalc .pc-tulos::before{flex:1 1 16px;min-height:16px}
+}
+.ht-hinnasto .pcalc .pc-tulos{
+background-color:#0B2A5B;
+background-image:radial-gradient(ellipse 85% 65% at 100% 0%,rgba(124,192,255,.25) 0%,rgba(124,192,255,0) 62%),linear-gradient(100deg,#0B2A5B 0%,#154A8A 100%);
+border-color:#0B2A5B
+}
+.ht-hinnasto .pcalc .pc-tulos,
+.ht-hinnasto .pcalc .pc-tulos .eyebrow,
+.ht-hinnasto .pcalc .pc-tulos .pc-nimi,
+.ht-hinnasto .pcalc .pc-tulos .amt,
+.ht-hinnasto .pcalc .pc-tulos .amt small,
+.ht-hinnasto .pcalc .pc-tulos .pc-yksikko,
+.ht-hinnasto .pcalc .pc-tulos .pc-lista>li{color:#FFFFFF}
+.ht-hinnasto .pcalc .pc-tulos .pc-tarjous{
+background:#FFFFFF;
+background-image:none;
+border-color:#FFFFFF;
+color:#0B2A5B
+}
+@media(hover:hover){
+.ht-hinnasto .pcalc .pc-tulos .pc-tarjous:hover{
+background:#7CC0FF;
+background-image:none;
+border-color:#7CC0FF;
+color:#0B2A5B
+}
+}
+.ht-hinnasto .pcalc .pc-tulos .pc-tarjous:focus-visible{
+outline:3px solid #7CC0FF;
+outline-offset:3px
+}
+/* kopio: hallalink/index.html rivit 625-627, tyylilohko hl-laskuri-v3l, vain .pc-tulos -saannot */
+.ht-hinnasto .pc-tulos .pc-tulos-rivi{overflow:visible}
+.ht-hinnasto .pc-tulos #pc-kayttoonotto{height:auto;min-height:1.4em;white-space:normal}
+.ht-hinnasto .pc-tulos #pc-rivi-w:not(:empty){overflow:visible}
+/* kopio: hallalink/index.html rivit 633-634, tyylilohko hl-laskuri-v3m, vain .pc-tulos -valitsimet */
+.ht-hinnasto .pc-tulos,.ht-hinnasto .pc-tulos .pc-lista,.ht-hinnasto .pc-tulos .pc-lista>li,.ht-hinnasto .pc-tulos .pc-tulos-rivi{min-width:0;max-width:100%;box-sizing:border-box}
+.ht-hinnasto .pc-tulos .pc-lista>li,.ht-hinnasto .pc-tulos .pc-tulos-rivi{overflow-wrap:normal;word-break:normal;hyphens:none}
+/* v4 tumma pohja: hinnasto on sivun alaosan tummalla pohjalla (sama navy kuin Oppaat-osio ja Pyyda esittely -osio).
+   Vain varit: muuttujat ja ne kovakoodatut vaaleat arvot, jotka eivat kulje muuttujien kautta. Mitat, rakenne ja HallaLinkin kopiot ennallaan.
+   --frost on liukusaadinten poikkeus (sininen vaalean siniseen, jotta taytto nakyy tummalla raiteella). */
+.ht-hinnasto{position:relative;overflow:hidden;background:linear-gradient(180deg,#0B2A5B calc(100% - 160px),#143A6B 100%);--ink:#FFFFFF;--soft:#C9DBF2;--bg:#0D2F63;--line:#2F5E9E;--panel:#081D3F;--hdr:#2E6FB5;--frost:linear-gradient(100deg,#2E6FB5 0%,#5AA2E0 55%,#9AD0FF 100%)}
+.ht-hinnasto .wrap{position:relative;z-index:1}
+.ht-hinnasto .ht-h-otsikko{color:#FFFFFF}
+.ht-hinnasto .ht-h-johdanto{color:var(--soft)}
+.ht-hinnasto .ptgrid .tc.suositus .live .in{background:linear-gradient(100deg,#17468A 0%,#0F3470 100%)}
+.ht-hinnasto .pcalc .pc-tulos{border-color:#2E6FB5}
+.ht-hinnasto .card h3{color:var(--ink)}
+/* valitun kortin kiertava reuna: samat kolme kerrosta kuin kopioissa, vain reunan sininen vaaleammaksi tummalla pohjalla */
+.ht-hinnasto .ptgrid .tc.suositus .live{background-image:linear-gradient(var(--bg),var(--bg)),conic-gradient(#2E6FB5,#5AA2E0,#9AD0FF,#2E6FB5)}
+@supports (background: conic-gradient(from var(--pc-kulma), red, blue)){.ht-hinnasto .ptgrid .tc.suositus .live{background-image:linear-gradient(var(--bg),var(--bg)),conic-gradient(from var(--pc-kulma),transparent 0 330deg,#C5DEF5 348deg,#FFFFFF 354deg,#C5DEF5 360deg),conic-gradient(#2E6FB5,#5AA2E0,#9AD0FF,#2E6FB5)}}
+@media(prefers-reduced-motion:reduce){.ht-hinnasto .ptgrid .tc.suositus .live{background-image:linear-gradient(var(--bg),var(--bg)),conic-gradient(#2E6FB5,#5AA2E0,#9AD0FF,#2E6FB5)}}

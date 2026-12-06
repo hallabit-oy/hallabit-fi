@@ -2,6 +2,7 @@ HallaBit.fi muutokset
 Uusin merkintä ylimpänä. Vanhoja merkintöjä ei muuteta.
 Tämä tiedosto on vain repossa. Se on rajattu pois julkaisusta (_config.yml, exclude), joten hallabit.fi/MUUTOKSET.txt ei aukea.
 
+6.12.2026 klo 11.37  Yläpalkin järjestys HallaLink, HallaSport, HallaTalent. HallaTalentin hinnasto ja laskuri tummalla pohjalla (ht-hinnasto_v4b.css). Sportin ja Talentin esittelyosiot HallaLinkin mallilla, suomeksi ja englanniksi. go: Ville 11.05 ja 11.36
 6.12.2026 klo 09.53  HallaLink tuloslaatikko B: tuloslaatikossa navy ja valo, laatikko venyy säädinpalstan korkeuteen. go: Ville 9.37
 30.11.2026  Hallabit-2026-11-30-HallaLink-sovelluskuvat
 - HallaLinkin sovelluskuvat on uusittu hallabit.fi:n etusivun laiteryhmässä ja HallaLink-sivun Päivän kulku -kohdassa, suomeksi ja englanniksi.

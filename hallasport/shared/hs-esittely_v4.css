@@ -1,0 +1,3 @@
+/* v4 esittelyosio: HallaLinkin .sp-navy -saannot (lahde hallalink/index.html, main 2e9a5e3, tyylilohko liukuvari-yhteinen), valitsimiin lisatty vain osion tunniste #kokeile. */
+section.alt#kokeile h2.title .sp.sp-navy,#kokeile h1 .sp.sp-navy,#kokeile h2 .sp.sp-navy,#kokeile .sp.sp-navy{background:linear-gradient(100deg,#BFE0FF 0%,#7CC0FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media (forced-colors:active){#kokeile .sp,#kokeile .sp.sp-navy{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}

@@ -1,0 +1,35 @@
+/* v4 esittelyosio: HallaLinkin #kokeile-osion tyylisaannot, kopio sellaisenaan. Lahde hallalink/index.html (main 2e9a5e3).
+   Valitsimiin lisatty vain osion tunniste #esittely ja muuttujat (:root ja body -> section#esittely). Muuta ei muutettu. */
+/* kopio: hallalink/index.html paatyylilohko rivi 14 (:root, 2 saantoa) */
+section#esittely{--bg:#F3F6F5;--panel:#E6ECEA;--ink:#24323B;--soft:#4A5A64;--line:#C5D0CD;--acc:#2563EB;--head:'Plus Jakarta Sans',system-ui,sans-serif;--body:'Plus Jakarta Sans',system-ui,sans-serif;--wm:'Plus Jakarta Sans',system-ui,sans-serif;--hw:700;--r:8px}
+section#esittely{--acc:#1B5596;--frost:linear-gradient(100deg,#0B2A5B 0%,#154A8A 55%,#2E6FB5 100%);--frost-btn:linear-gradient(100deg,#0B2A5B,#154A8A 60%,#1E5FA6)}
+/* kopio: Linkin tyylisaannot lahdejarjestyksessa */
+#esittely h1,#esittely h2,#esittely h3{font-family:var(--head);font-weight:var(--hw);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+section#esittely{background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+#esittely :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#esittely .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:var(--r);font:600 17px/1 var(--body);text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 160ms,color 160ms}
+#esittely .btn:active{transform:scale(.97)}
+#esittely .btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+#esittely .btn.main{background:var(--frost-btn);border-color:transparent}
+#esittely .eyebrow{font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:18px}
+section.block#esittely{padding:clamp(56px,7vw,108px) 0}
+section.alt#esittely{background:var(--panel)}
+#esittely h2.title{font-size:clamp(30px,4vw,52px);max-width:16em}
+#esittely h2.title .sp{color:var(--acc)}
+#esittely .sub{margin-top:14px;color:var(--soft);max-width:36em;font-size:20px}
+#esittely .actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+#esittely h2.title .sp{background:var(--frost);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+section.alt#esittely{--ink:#F3F6F5;--soft:#C9D6E6;--line:rgba(201,214,230,.30);--panel:#1A4374;--bg:#24527F;background:#143A6B;color:var(--ink)}
+section.alt#esittely h2,section.alt#esittely h3{color:var(--ink)}
+section.alt#esittely .eyebrow{color:#7CC0FF}
+section.alt#esittely h2.title .sp{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#7CC0FF}
+#esittely h2.title .sp,#esittely h2 .sp,#esittely .sp{font-style:normal;background:var(--frost);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-box-decoration-break:slice;box-decoration-break:clone}
+section.alt#esittely h2.title .sp.sp-navy,#esittely h1 .sp.sp-navy,#esittely h2 .sp.sp-navy,#esittely .sp.sp-navy{background:linear-gradient(100deg,#BFE0FF 0%,#7CC0FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media (forced-colors:active){#esittely .sp,#esittely .sp.sp-navy{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
+#esittely .fx-nousu{transition:transform 220ms cubic-bezier(.23,1,.32,1),box-shadow 220ms ease-out,background-color 160ms,color 160ms}
+#esittely .fx-nousu:focus-visible{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(3,14,36,.75),0 4px 10px -6px rgba(3,14,36,.55)}
+@media (hover:hover) and (pointer:fine){#esittely .fx-nousu:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(3,14,36,.75),0 4px 10px -6px rgba(3,14,36,.55)}}
+#esittely .fx-nousu:active{transform:scale(.98)}
+@media (prefers-reduced-motion:reduce){#esittely .fx-nousu{transition:box-shadow 160ms,background-color 160ms,border-color 160ms,color 160ms!important}}
+@media (prefers-reduced-motion:reduce){#esittely .fx-nousu:hover,#esittely .fx-nousu:focus-visible,#esittely .fx-nousu:active{transform:none}}
+@media(prefers-reduced-motion:reduce){#esittely .btn{transition:none}}
