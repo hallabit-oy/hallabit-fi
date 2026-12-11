@@ -69,3 +69,17 @@
 #tiimi .tgrid .more ul{font-size:clamp(13px,calc(((100vw - 115px) / 3 - 54px) / 9.9),16px)}
 #tiimi .team.tgrid .card .in>p{font-size:clamp(15px,calc(((100vw - 115px) / 3 - 38px) / 9.3),17px)}
 }
+/* v1e6: osion korkeus on kiinteä, joten avattu kortti ei siirrä mitään sen alapuolella (aaltoalue, seuraava osio).
+   Piilotettu kokokortti (.sz) on nyt asettelussa ja sisältää myös avatun tilan luettelon, joten kunkin sarakkeen ja rivin korkeus on aina pisimmän avatun kortin korkeus kyseisellä leveydellä ja kielellä (laskee selain, ei JavaScriptiä).
+   Näkyvä kortti (.live) on sen päällä absoluuttisesti ylhäällä: levossa se on lepokorkeinen, eikä muita kortteja venytetä, ja avattuna se kasvaa varattuun tilaan.
+   Vain kun kortit ovat rinnakkain (480 px:stä ylöspäin). Yhdellä sarakkeella (alle 480 px) ei varata tilaa, koska jokaisen kortin alle jäisi tyhjä aukko. */
+@media(min-width:480px){
+#tiimi .tgrid .tc{pointer-events:none}
+#tiimi .tgrid .tc .live{pointer-events:auto;position:absolute;left:0;right:0;top:0;width:auto;min-height:0;flex:none}
+#tiimi .tgrid .sz{position:relative;left:auto;right:auto;top:auto;flex:1 1 100%;width:100%;pointer-events:none}
+#tiimi .tgrid .sz .more{grid-template-rows:1fr;opacity:1;margin-top:10px;transition:none}
+/* Varattu tila näkyy levossa tyhjänä kortin alla, joten osion alatäyte pienennetään (1440 px: 101 px:stä 50 px:ään, 1024 px: 72 px:stä 36 px:ään), jotta tyhjä tila ei kasva turhaan. */
+#tiimi{padding-bottom:clamp(32px,3.5vw,56px)}
+#tiimi .tgrid .tc:focus-visible{outline:none}
+#tiimi .tgrid .tc:focus-visible .live{outline:2px solid #7CC0FF;outline-offset:4px}
+}
