@@ -33,3 +33,39 @@
 #tiimi .team.tgrid .card .ph.foto{--e:1;transition:none}
 }
 @media (prefers-reduced-motion:reduce){#tiimi .team.tgrid .card .ph.foto{transition-duration:1ms}}
+/* v1e4: tiimikorttien esittelyt bulletteina. Pitkät sanat katkeavat vain tavuviivan kohdalta (ehdollinen tavuviiva tekstissä), eivät keskeltä sanaa ilman tavuviivaa. */
+#tiimi .tgrid .more li{overflow-wrap:normal;hyphens:manual}
+#tiimi .team.tgrid .card .in>p{hyphens:manual}
+/* v1e4: avattu kortti on mukana asettelussa, joten tiimiosio kasvaa kortin mukana eikä kortti ulotu osion alareunan yli. Piilossa oleva kokokortti (.sz) pois asettelusta. */
+#tiimi .tgrid .sz{position:absolute;left:0;right:0;top:0}
+#tiimi .tgrid .live{position:relative;left:auto;right:auto;top:auto}
+/* v1e5: asettelukorjaukset.
+   1) Avattu kortti ei venytä muita: rivin kortit asetetaan alkuun (align-items:start), joten muut pysyvät lepokorkeudessaan ja vain avattu kortti ja sen myötä osio kasvavat. Lepotilassa korkeus on yhtäläinen, koska roolirivillä on kiinteä vähimmäiskorkeus (rivimäärä leveyskohtaisesti alla). */
+#tiimi .team.tgrid{align-items:start}
+/* 2) Kortin leveys: live-kortti on asettelussa (position:relative) eikä enää left/right 0, joten se täyttää rivin koko leveyden myös kapealla näytöllä. */
+#tiimi .tgrid .live{flex:1 1 100%;width:100%;min-width:0}
+/* 3) Tavutus: ei automaattista tavutusta eikä ehdollisia tavuviivoja yhdessäkään tiimikortin sanassa, ellei sana mittauksessa todistettavasti ylitä alueensa leveyttä. Tässä tiedostossa on vain käsin hallittu tavutus. */
+#tiimi .tgrid,#tiimi .tgrid *{hyphens:manual}
+/* 4) Tila viidellä sarakkeella (1000 px ja ylöspäin): ilman ehdollisia tavuviivoja luettelon pisimmät sanat eivät mahdu vanhoilla reunuksilla.
+   Kortin ulkoreunus 16 -> 6 px, sisäpaneelin sivutäyte 16 -> 12 px, luettelon sisennys 18 -> 16 px (12 px leikkaisi luettelomerkin) ja korttien väli 16 -> 10 px. Luettelon kirjasinkoko pienenee vain kapeimmilla leveyksillä (16 px 1120 px:n sisältöleveydestä ylöspäin). */
+@media(min-width:1000px){
+#tiimi .team.tgrid{gap:10px}
+#tiimi .team.tgrid .card{padding:6px}
+#tiimi .team.tgrid .card .in{padding-left:12px;padding-right:12px}
+#tiimi .tgrid .more ul{padding-left:16px;font-size:clamp(13px,calc(((100vw - 95px) / 5 - 54px) / 9.9),16px)}
+}
+/* Lepotilan yhtäläinen korkeus ilman venytystä: roolirivin vähimmäiskorkeus on pisimmän roolin rivimäärä (kaksi riviä: Hallituksen puheenjohtaja ja Juuson rooli). */
+@media(min-width:480px){#tiimi .team.tgrid .card .in>p{min-height:2lh}}
+/* Viidellä sarakkeella roolirivin Juuson roolin pisin sana (17 px:llä 153 px) ei mahtuisi 1000 px:stä noin 1060 px:ään paneeliinsa, joten roolirivin kirjasinkoko pienenee vain siellä (17 px 1120 px:n sisältöleveydestä ylöspäin) eikä sanaa tavuteta. */
+@media(min-width:1000px){#tiimi .team.tgrid .card .in>p{font-size:clamp(15px,calc(((100vw - 95px) / 5 - 38px) / 9.3),17px)}}
+/* 5) Kaksi ja kolme saraketta (480 px:stä 999 px:ään): samat tiiviimmät reunukset kuin viidellä sarakkeella, jotta pisin sana (pääsovelluskehittäjä) mahtuu myös 480 ja 640 px:n leveyksillä. Kolmella sarakkeella luettelon ja roolirivin kirjasinkoko mukautuu sarakkeen leveyteen. */
+@media(min-width:480px) and (max-width:999px){
+#tiimi .team.tgrid{gap:10px}
+#tiimi .team.tgrid .card{padding:6px}
+#tiimi .team.tgrid .card .in{padding-left:12px;padding-right:12px}
+#tiimi .tgrid .more ul{padding-left:16px}
+}
+@media(min-width:640px) and (max-width:999px){
+#tiimi .tgrid .more ul{font-size:clamp(13px,calc(((100vw - 115px) / 3 - 54px) / 9.9),16px)}
+#tiimi .team.tgrid .card .in>p{font-size:clamp(15px,calc(((100vw - 115px) / 3 - 38px) / 9.3),17px)}
+}
